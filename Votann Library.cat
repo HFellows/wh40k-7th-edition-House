@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="true" id="359a-b744-765a-097d" name="Votann Library " gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="7" revision="5" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="true" id="359a-b744-765a-097d" name="Votann Library " gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="7" revision="6" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry type="model" import="true" name="Hearthkyn Warrior" hidden="false" id="3b00-886a-c26d-0403">
       <profiles>
@@ -1532,9 +1532,6 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Ironkin Steeljack" hidden="false" id="65cb-e857-742f-9cc1">
-      <constraints>
-        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="45c8-6546-812f-9aad"/>
-      </constraints>
       <profiles>
         <profile name="Ironkin Steeljack" typeId="2d6001b0-980e-46d2-bcc2-a9fc60109afd" typeName="Unit" hidden="false" id="94aa-cd17-aec4-62ba">
           <characteristics>
@@ -1974,7 +1971,7 @@
       <entryLinks>
         <entryLink import="true" name="Hearthkyn Warrior" hidden="false" id="0d24-bf4c-ac1a-94d4" type="selectionEntry" targetId="3b00-886a-c26d-0403">
           <constraints>
-            <constraint type="min" value="10" field="selections" scope="parent" shared="true" id="401a-38ae-53dd-2247"/>
+            <constraint type="min" value="9" field="selections" scope="parent" shared="true" id="401a-38ae-53dd-2247"/>
             <constraint type="max" value="20" field="selections" scope="parent" shared="true" id="4ee8-0f08-6eb2-a1da"/>
           </constraints>
         </entryLink>
@@ -2482,7 +2479,7 @@
         <entryLink import="true" name="Brokhyr Thunderkyn" hidden="false" id="48d1-4077-fa5a-b28b" type="selectionEntry" targetId="c6d9-fbb7-fae4-7f7b">
           <constraints>
             <constraint type="min" value="3" field="selections" scope="parent" shared="true" id="125d-88a6-8a00-adce"/>
-            <constraint type="min" value="10" field="selections" scope="parent" shared="true" id="1520-087c-d2f4-6ad9"/>
+            <constraint type="max" value="10" field="selections" scope="parent" shared="true" id="1520-087c-d2f4-6ad9"/>
           </constraints>
         </entryLink>
       </entryLinks>

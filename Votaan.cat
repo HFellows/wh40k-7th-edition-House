@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue library="false" id="5347-e42b-600f-c121" name="Votaan" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="10" revision="1" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink type="catalogue" name="Votann Library " id="ef56-5e82-6c82-04ff" targetId="359a-b744-765a-097d"/>
+  </catalogueLinks>
+</catalogue>
