@@ -1772,47 +1772,6 @@
         <cost name="pts" typeId="points" value="30"/>
       </costs>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Plague Colony" hidden="true" id="0ea3-1f2a-0b4c-086d" collective="false">
-      <modifiers>
-        <modifier type="set" value="false" field="hidden">
-          <conditions>
-            <condition type="equalTo" value="1" field="selections" scope="force" childId="4635-d223-be9f-4960" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
-          </conditions>
-        </modifier>
-      </modifiers>
-      <rules>
-        <rule name="Enervating Pestilential Aura" id="de6d-6eb4-4ee9-4c25" hidden="false">
-          <description>Enemy models within 7&quot; of any Plague Colony units at the start of the Fight sub-phase must reduce their I and WS by 1 for the duration of the phase. If this Formation includes the maximum number of units at the start of the battle, then enemy models within 7&quot; of any Plague Colony unit at the start of the Fight sub-phase must also reduce their T by 1 for the duration of the phase.</description>
-        </rule>
-      </rules>
-      <infoLinks>
-        <infoLink name="Fear" id="ee98-020f-229b-f76d" hidden="false" targetId="280d-1a0c-5916-3012" type="rule"/>
-      </infoLinks>
-      <selectionEntryGroups>
-        <selectionEntryGroup name="HQ" id="d2e7-26fe-9e20-998a" hidden="false" collective="false" import="true">
-          <constraints>
-            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b2bd-4059-fe44-98ee" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
-            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e747-6a44-78a0-4779" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
-          </constraints>
-          <entryLinks>
-            <entryLink import="true" name="Typhus" hidden="false" id="bc28-2b99-f184-30db" collective="false" targetId="178b-a991-19ba-d4e2" type="selectionEntry"/>
-            <entryLink import="true" name="Chaos Lord" hidden="false" id="c2e4-7d4e-e58a-c8c3" collective="false" targetId="598f-3cba-b8c5-e748" type="selectionEntry"/>
-          </entryLinks>
-        </selectionEntryGroup>
-        <selectionEntryGroup name="Plague Marines" id="000c-ae72-4275-43ae" hidden="false" collective="false" import="true" defaultSelectionEntryId="febe-592b-9ba8-40aa">
-          <constraints>
-            <constraint type="max" value="7" field="selections" scope="parent" shared="true" id="a725-27da-6969-84fd" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
-            <constraint type="min" value="3" field="selections" scope="parent" shared="true" id="9ad9-c62b-5736-d3ea" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
-          </constraints>
-          <entryLinks>
-            <entryLink import="true" name="Plague Marines" hidden="false" id="27fa-ffb8-11a4-d691" collective="false" targetId="bfbb-5f37-6875-a0ef" type="selectionEntry"/>
-          </entryLinks>
-        </selectionEntryGroup>
-      </selectionEntryGroups>
-      <costs>
-        <cost name="pts" typeId="points" value="0"/>
-      </costs>
-    </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Plague Skull of Glothila" hidden="true" id="c52f-bf41-a68c-e887" collective="false">
       <modifiers>
         <modifier type="set" value="false" field="hidden">
@@ -1852,9 +1811,6 @@
         <infoLink name="Feel No Pain" id="4bb3-9ba3-000a-f83f" hidden="false" targetId="3c7d-11d6-e265-abb4" type="rule"/>
         <infoLink name="Slow and Purposeful" id="1b03-af1c-c98e-1d80" hidden="false" targetId="e6bc-ea23-502f-5042" type="rule"/>
       </infoLinks>
-      <categoryLinks>
-        <categoryLink name="Troops" hidden="false" id="b4ad-3e4d-1844-16ac" targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" primary="true"/>
-      </categoryLinks>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Plague Zombie" hidden="false" id="2288-4965-47dd-f9ce" page="0" collective="false">
           <constraints>
@@ -2599,7 +2555,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
     <selectionEntry type="model" import="true" name="Chaos Lord (Nurgle)" hidden="false" id="38fa-6a5d-c487-6468">
       <entryLinks>
         <entryLink import="true" name="Warlord" hidden="false" id="92ac-09b2-da73-1d43" collective="false" targetId="9fdf9687-7daa-1ae2-8c3f-36e3ad3ed0dc" type="selectionEntry"/>
-        <entryLink import="true" name="Chaos Artefacts" hidden="false" id="745d-373f-7a21-cdaa" collective="false" targetId="3fef-a176-fad9-561a" type="selectionEntryGroup"/>
+        <entryLink import="true" name="Nurgle Artifacts" hidden="false" id="745d-373f-7a21-cdaa" collective="false" targetId="1f25-001e-01a2-7020" type="selectionEntry"/>
         <entryLink import="true" name="Chaos Rewards" hidden="false" id="78e7-15df-2ddd-8f2d" collective="false" targetId="93c5609d-9969-a530-9761-73c22345cd60" type="selectionEntryGroup"/>
         <entryLink import="true" name="Veterans of the Long War" hidden="false" id="8bfe-d6a3-9c5a-0b28" type="selectionEntry" targetId="4bc2-ed89-5a9b-822c"/>
         <entryLink import="true" name="Mark of Nurgle" hidden="false" id="fdc0-d533-a100-a198" type="selectionEntry" targetId="2103-2fbb-940d-b1b8"/>
@@ -4945,7 +4901,7 @@ TL Plasma Gun</description>
       </selectionEntryGroups>
       <entryLinks>
         <entryLink import="true" name="Warlord" hidden="false" id="a4ae-3e6e-8275-55f5" collective="false" targetId="9fdf9687-7daa-1ae2-8c3f-36e3ad3ed0dc" type="selectionEntry"/>
-        <entryLink import="true" name="Chaos Artefacts" hidden="false" id="557a-8d46-a7e3-cc32" collective="false" targetId="3fef-a176-fad9-561a" type="selectionEntryGroup"/>
+        <entryLink import="true" name="Nurgle Artifacts" hidden="false" id="557a-8d46-a7e3-cc32" collective="false" targetId="1f25-001e-01a2-7020" type="selectionEntry"/>
         <entryLink import="true" name="Chaos Rewards" hidden="false" id="c5c6-b3f9-8718-c5d7" collective="false" targetId="93c5609d-9969-a530-9761-73c22345cd60" type="selectionEntryGroup"/>
       </entryLinks>
       <infoLinks>
@@ -5604,7 +5560,7 @@ TL Plasma Gun</description>
       <entryLinks>
         <entryLink import="true" name="Frag and Krak Grenades" hidden="false" id="a98c-95a9-eef1-ce0d" collective="false" targetId="6f76-b208-b053-f904" type="selectionEntry"/>
         <entryLink import="true" name="Warlord" hidden="false" id="e135-db0f-9165-974f" collective="false" targetId="9fdf9687-7daa-1ae2-8c3f-36e3ad3ed0dc" type="selectionEntry"/>
-        <entryLink import="true" name="Chaos Artefacts" hidden="false" id="675d-295e-5873-80fe" collective="false" targetId="3fef-a176-fad9-561a" type="selectionEntryGroup"/>
+        <entryLink import="true" name="Nurgle Artifacts" hidden="false" id="675d-295e-5873-80fe" collective="false" targetId="1f25-001e-01a2-7020" type="selectionEntry"/>
       </entryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup name="Chaos Rewards" id="79f1-1e83-0abe-c160" hidden="false" collective="false" import="true">
@@ -6349,6 +6305,11 @@ Nominate one piece of terrain in the enemy deployment zone (that is not a purcha
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
+      <rules>
+        <rule name="Touch of Rust" id="455b-baa3-2a07-9f9d" hidden="false">
+          <description>Weapons with this special rule cause a glancing hit on an armour penetration roll of a 6, unless the roll would otherwise cause a penetrating hit.</description>
+        </rule>
+      </rules>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Plague Burst Crawler" hidden="false" id="80bd-ba7f-e5a2-2119">
       <profiles>
@@ -6458,13 +6419,6 @@ Nominate one piece of terrain in the enemy deployment zone (that is not a purcha
       </entryLinks>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Chaos Contemptor Dreadnought (Nurgle)" hidden="true" id="9bf3-2dbe-5a93-d9c7" publicationId="5af86795--pubN75711" page="0" collective="false">
-      <modifiers>
-        <modifier type="set" value="false" field="hidden">
-          <conditions>
-            <condition type="equalTo" value="1" field="selections" scope="roster" childId="caf5-714c-6faf-3ea0" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile name="Chaos Comtemptor Dreadnought" typeId="3dadd2ff-33f1-41dd-85c7-bee5a7dfa413" typeName="Walker" hidden="false" id="657a-cb31-32d6-a55e" page="0">
           <characteristics>
@@ -6933,7 +6887,7 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
         <entryLink import="true" name="Smoke Launchers" hidden="false" id="c69d-d415-997a-c981" collective="false" targetId="12ab-f49a-fc79-0e30" type="selectionEntry"/>
       </entryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="145"/>
+        <cost name="pts" typeId="points" value="150"/>
       </costs>
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Dedications of Nurgle" hidden="false" id="7dde-8cf2-1eb1-09ac">
@@ -6947,6 +6901,273 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Dark Apostle (Nurgle)" hidden="false" id="c875-a889-6d92-60f7">
+      <entryLinks>
+        <entryLink import="true" name="Frag and Krak Grenades" hidden="false" id="ffe3-c66e-d6f4-3b20" collective="false" targetId="6f76-b208-b053-f904" type="selectionEntry"/>
+        <entryLink import="true" name="Mark of Nurgle" hidden="false" id="6d8f-5af1-0926-5409" type="selectionEntry" targetId="2103-2fbb-940d-b1b8"/>
+        <entryLink import="true" name="Veterans of the Long War" hidden="false" id="4d92-880b-1105-8c9d" type="selectionEntry" targetId="4bc2-ed89-5a9b-822c"/>
+        <entryLink import="true" name="Warlord" hidden="false" id="719d-50a3-c039-2fdd" collective="false" targetId="9fdf9687-7daa-1ae2-8c3f-36e3ad3ed0dc" type="selectionEntry"/>
+        <entryLink import="true" name="Nurgle Artifacts" hidden="false" id="7366-d28c-92d0-d7c1" collective="false" targetId="1f25-001e-01a2-7020" type="selectionEntry"/>
+        <entryLink import="true" name="Chaos Rewards" hidden="false" id="59ef-055e-d547-ede8" collective="false" targetId="93c5609d-9969-a530-9761-73c22345cd60" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="Sigil of Corruption" hidden="false" id="b5a6-02a3-5bbe-5b7b" page="0" collective="false">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="ca92-d2b2-3c61-2945" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b2a8-6dcf-f5bb-d0aa" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Sigil of Corruption" id="9217-9c89-758e-fe92" hidden="false" targetId="18cbc9e8-3b34-33f1-5463-afaec221cf2f" type="profile"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="points" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Weapons" id="6492-286a-fc2a-f7ac" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="d0e3-36d1-55a3-45b9" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+            <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="d331-6d36-9a62-1f46" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Power Maul" hidden="false" id="1812-acba-ca97-f4bd" page="0" collective="false">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b448-c2b5-d88f-e281" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Power Maul" id="e5ad-4a30-0ef3-dcd0" hidden="false" targetId="ca27-e5ee-f6eb-652d" type="profile"/>
+              </infoLinks>
+              <costs>
+                <cost name="pts" typeId="points" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <entryLinks>
+            <entryLink import="true" name="Chaos Artefact Weapons" hidden="false" id="77fa-b27b-1253-82f8" collective="false" targetId="7bda-7c33-ecff-a43a" type="selectionEntryGroup"/>
+            <entryLink import="true" name="Ranged Weapon options" hidden="false" id="47ef-d80a-f97d-082f" collective="false" targetId="0c03faa1-c49d-b0f7-2e58-d86fce11656c" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b05a-ec8b-a210-9352" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <infoLinks>
+        <infoLink name="Dark Apostle" id="db29-330d-7ca9-3704" hidden="false" targetId="7ad4a563-916d-0ee9-652c-04df63630024" type="profile"/>
+        <infoLink name="Champion of Chaos" id="8980-5ca2-fe6e-c74c" hidden="false" targetId="ae970133-d0be-0936-0b4b-009985e0be18" type="rule"/>
+        <infoLink name="Independent Character" id="003f-94d5-0c0c-28f1" hidden="false" targetId="ef3b-09c6-4024-cd37" type="rule"/>
+        <infoLink name="Zealot" id="b605-0d3f-eab1-6d40" hidden="false" targetId="6fc0-ebe5-6c64-7c9f" type="rule"/>
+      </infoLinks>
+      <rules>
+        <rule name="Demagogue" id="a54e-d391-abee-4198" hidden="false" page="0">
+          <description>Friendly units within 6&quot; must use the Dark Apostle&apos;s Ld.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Blight Haulers" hidden="false" id="8116-ce43-314c-3d36">
+      <selectionEntries>
+        <selectionEntry type="model" import="true" name="Blight Haulers" hidden="false" id="d64e-694f-d7b1-82c3">
+          <profiles>
+            <profile name="Blight Hauler" typeId="3dadd2ff-33f1-41dd-85c7-bee5a7dfa413" typeName="Walker" hidden="false" id="af16-78c4-84a6-c9f9">
+              <characteristics>
+                <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">3</characteristic>
+                <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">3</characteristic>
+                <characteristic name="S" typeId="da036dbb-32c2-430a-9dd5-aa74e0c4f74b">6</characteristic>
+                <characteristic name="Front" typeId="8cdd4fef-d1ba-4007-992c-b6f93e86d43f">12</characteristic>
+                <characteristic name="Side" typeId="5f9a3780-eecb-4c70-be1d-e5bd06b06e9e">12</characteristic>
+                <characteristic name="Rear" typeId="0a9f33cb-0412-420a-89d2-20707c360bd2">10</characteristic>
+                <characteristic name="I" typeId="a558b3ef-04d0-440e-a312-bac3255bf592">3</characteristic>
+                <characteristic name="A" typeId="5dff3e7c-e024-4030-a71d-03195ec06ea7">3</characteristic>
+                <characteristic name="HP" typeId="ae95a1af-719f-4365-b951-33cd3ca9148a">3</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Walker</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Dedications of Nurgle" hidden="false" id="4795-220e-b842-1242">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0f9c-bded-19a9-730a"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="10dc-5653-c1d8-ce30"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="It Will Not Die" id="c089-eb6b-a32b-5635" hidden="false" type="rule" targetId="8de3-9e93-da02-b9dd"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Multi-Melta" hidden="false" id="72c8-cd8d-4685-44eb">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="be3b-f676-b5a4-bd05"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="968c-421b-53e8-ae62"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Multi-Melta" id="2bb4-7d47-54b5-036d" hidden="false" type="profile" targetId="1768-d7b9-37ba-f3bf"/>
+                <infoLink name="Melta" id="f17d-7371-a565-b538" hidden="false" type="rule" targetId="bc4c-234f-0293-98a7"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Missile Launcher " hidden="false" id="7a96-7e61-7bc6-c9c1">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="13a1-7e47-836e-3f23"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9ba6-d284-d60d-74e7"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Krak Missiles" id="23cf-adf6-33c4-1da7" hidden="false" type="profile" targetId="8161-3b0e-8048-0e83"/>
+                <infoLink name="Frag Missiles" id="9b87-dcd2-a5b5-855f" hidden="false" type="profile" targetId="603d-3e82-38f6-c5c3"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Daemonic Possession" hidden="false" id="f0ec-8be4-24db-bc66">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c5e3-2c5e-2b73-2b8d"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cd05-ad44-a288-78ca"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Daemonic Possession" id="555a-81b7-feb9-8aba" hidden="false" type="profile" targetId="41d92af2-6429-c745-dbae-fef1ccbe7878"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+          <entryLinks>
+            <entryLink import="true" name="Chaos Vehicle Upgrades" hidden="false" id="5720-4bca-e853-1d17" type="selectionEntryGroup" targetId="767879b7-ee12-d3c5-5523-498a308a5850"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d30a-3404-cd06-b472"/>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="2666-11a3-a89b-42da"/>
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Nurgle Artifacts" hidden="false" id="1f25-001e-01a2-7020">
+      <entryLinks>
+        <entryLink import="true" name="Poxwalker Hive" hidden="false" id="67c3-cabc-58db-a954" collective="false" targetId="dbf8-d585-70bd-a20e" type="selectionEntry"/>
+      </entryLinks>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="parent" shared="false" id="390a-04f0-9225-fc30" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f4fc-848b-7129-3e33" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+      </constraints>
+      <modifiers>
+        <modifier type="set" value="0" field="f4fc-848b-7129-3e33">
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="parent" childId="7bda-7c33-ecff-a43a" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="Horn of Nurgle&apos;s Rot" hidden="false" id="3d7b-abed-3ae8-f973" collective="false">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="3ced-5f70-58ca-b63c" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+            <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="c540-6e71-5450-3069" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+          </constraints>
+          <profiles>
+            <profile name="Horn of Nurgle&apos;s Rot" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Wargear Item" hidden="false" id="5e72-3257-8833-1c76">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">After resolving bearer&apos;s close combat attacks, add 1 model to friendly Plaguebearer units within 12&quot; of the bearer for each enemy model that was slain. Models must be placed in coherency and more than 1&quot; away from enemy models.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="pts" typeId="points" value="35"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Pandemic Staff" hidden="true" id="a1b5-a0ff-7b70-79e2" collective="false">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="30f5-fed9-e4a0-564f" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+          </constraints>
+          <profiles>
+            <profile name="Pandemic Staff" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="f235-fb9f-b54b-fea4">
+              <characteristics>
+                <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">Template</characteristic>
+                <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">1</characteristic>
+                <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">5</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1, Poison 2+</characteristic>
+              </characteristics>
+            </profile>
+            <profile name="Pandemic Staff" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="d74f-8a0c-b150-ed76">
+              <characteristics>
+                <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">-</characteristic>
+                <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">+2</characteristic>
+                <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">4</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee, Concussive, Poison 2+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink name="Poisoned" id="6906-bbf3-2432-7c88" hidden="false" targetId="a5ff-1cb1-bee4-d809" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="points" value="30"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Plague Skull of Glothila" hidden="true" id="4961-8e3e-ee70-9b7d" collective="false">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="2e8c-34d6-208c-a2be" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+          </constraints>
+          <profiles>
+            <profile name="Plague Skull of Glothila" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="b380-1c41-d9ff-5f9f">
+              <characteristics>
+                <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">8&quot;</characteristic>
+                <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">1</characteristic>
+                <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">-</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1, Large Blast, One Use Only, Poisoned (2+)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <rules>
+            <rule name="Plague Skull of Glothila" id="a0b2-8fa1-329c-5d34" hidden="false">
+              <description>Once per game, instead of firing his weapon, the bearer of the Plague Skull of Glothila can choose to make a shooting attack that uses the profile.</description>
+            </rule>
+          </rules>
+          <infoLinks>
+            <infoLink name="Poisoned" id="26a2-95e3-661f-3af9" hidden="false" targetId="a5ff-1cb1-bee4-d809" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="points" value="15"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Puscleaver" hidden="true" id="788e-2213-1264-454a" collective="false">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="3b10-9185-309c-9ad8" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+          </constraints>
+          <profiles>
+            <profile name="Puscleaver" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="784e-e422-d302-cb67">
+              <characteristics>
+                <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">-</characteristic>
+                <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">User</characteristic>
+                <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">-</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Melee, Poisoned (2+)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink name="Poisoned" id="acd8-8a1d-86eb-7518" hidden="false" targetId="a5ff-1cb1-bee4-d809" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="points" value="10"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Dolorous Knell" hidden="true" id="31e5-d80c-8103-e231" collective="false">
+          <modifiers>
+            <modifier type="set" value="false" field="hidden">
+              <conditions>
+                <condition type="equalTo" value="1" field="selections" scope="force" childId="4635-d223-be9f-4960" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="roster" shared="true" id="6ea1-2c1c-ed56-b358" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+          </constraints>
+          <profiles>
+            <profile name="Dolorous Knell" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Wargear Item" hidden="false" id="6b6a-b936-1012-715e">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">All friendly Death Guard units within 14&quot; of the bearer at the start of the Fight sub-phase have the Fear special rule for the duration of the phase. In addition, enemy units taking a Fear test against an affected unit must do so on 3D6 instead of 2D6.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink name="Fear" id="0e39-3611-2c3e-72e8" hidden="false" targetId="280d-1a0c-5916-3012" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="points" value="25"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
   </sharedSelectionEntries>
   <entryLinks>
     <entryLink import="true" name="Chaos Bikers (Nurgle)" hidden="false" id="c6a8-aa70-d3b2-d1f5" type="selectionEntry" targetId="43e4-8714-8f11-06c1">
@@ -6954,7 +7175,11 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
         <categoryLink targetId="c274d0b0-5866-44bc-9810-91c136ae7438" id="9b23-e8f1-b3fa-44d7" primary="true" name="Fast Attack"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Chaos Cultists (Nurgle)" hidden="false" id="b880-2c77-d66e-b32d" type="selectionEntry" targetId="ee9c-4c2e-d011-4c3a"/>
+    <entryLink import="true" name="Chaos Cultists (Nurgle)" hidden="false" id="b880-2c77-d66e-b32d" type="selectionEntry" targetId="ee9c-4c2e-d011-4c3a">
+      <categoryLinks>
+        <categoryLink targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" id="f7cb-e7f5-c0f6-9a31" primary="true" name="Troops"/>
+      </categoryLinks>
+    </entryLink>
     <entryLink import="true" name="Chaos Land Raider" hidden="false" id="a89a-dd85-2e21-4e24" type="selectionEntry" targetId="6c32-a48a-8855-f1f9">
       <categoryLinks>
         <categoryLink targetId="abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" id="ba58-1478-7ba0-a00f" primary="true" name="Heavy Support"/>
@@ -7075,7 +7300,11 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
         <categoryLink targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" id="ce78-d604-b380-806c" primary="true" name="HQ"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Chaos Spawn" hidden="false" id="c12e-4806-b853-9bda" type="selectionEntry" targetId="fb05-1edd-24f7-13e3"/>
+    <entryLink import="true" name="Chaos Spawn" hidden="false" id="c12e-4806-b853-9bda" type="selectionEntry" targetId="fb05-1edd-24f7-13e3">
+      <categoryLinks>
+        <categoryLink targetId="c274d0b0-5866-44bc-9810-91c136ae7438" id="23f5-3615-1649-103c" primary="true" name="Fast Attack"/>
+      </categoryLinks>
+    </entryLink>
     <entryLink import="true" name="Nurglings" hidden="false" id="3571-c25d-9f8f-4428" type="selectionEntry" targetId="533e-bf7c-69a1-5106">
       <categoryLinks>
         <categoryLink targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" id="037c-6d32-fd80-b4c3" primary="true" name="Troops"/>
@@ -7109,6 +7338,11 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
     <entryLink import="true" name="Chaos Contemptor Dreadnought (Nurgle)" hidden="false" id="5d33-6dfc-77b7-f994" type="selectionEntry" targetId="9bf3-2dbe-5a93-d9c7">
       <categoryLinks>
         <categoryLink targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" id="d532-5e9a-2160-6845" primary="true" name="Elites"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Blight Hauler" hidden="false" id="7abf-f5f1-b6d0-fe97" type="selectionEntry" targetId="8116-ce43-314c-3d36">
+      <categoryLinks>
+        <categoryLink targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" id="be5c-6451-3bb3-6cd2" primary="true" name="Elites"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
