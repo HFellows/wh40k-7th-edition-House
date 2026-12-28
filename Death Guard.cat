@@ -4702,19 +4702,6 @@ TL Plasma Gun</description>
             <entryLink import="true" name="The Drakescale Plate" hidden="false" id="e84a-7817-028e-78fb" collective="false" targetId="8b91-7e42-dd83-39fd" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Mark of Chaos" id="2a8b-c34b-77f2-19e8" hidden="false" collective="false" import="true">
-          <constraints>
-            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="129b-6100-e337-77a0" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
-            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="946b-13c0-9609-d3c8"/>
-          </constraints>
-          <entryLinks>
-            <entryLink import="true" name="Mark of Nurgle" hidden="false" id="bef6-4533-e815-8c22" collective="false" targetId="1928-7e7c-ce4d-3bef" type="selectionEntry">
-              <modifiers>
-                <modifier type="set" value="15" field="points"/>
-              </modifiers>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
         <selectionEntryGroup name="Mount / Jump pack / Chaos bike" id="c1cb-6f54-0840-474f" hidden="false" collective="false" import="true">
           <modifiers>
             <modifier type="set" value="0" field="848d-1f4f-8400-3814">
@@ -4816,13 +4803,6 @@ TL Plasma Gun</description>
         <selectionEntryGroup name="Special Issue Wargear" id="f134-bd4d-00c2-5864" hidden="false" collective="false" import="true">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Blight grenades" hidden="true" id="eeae-12aa-2619-3ff9" page="0" collective="false">
-              <modifiers>
-                <modifier type="set" value="false" field="hidden">
-                  <conditions>
-                    <condition type="equalTo" value="1" field="selections" scope="parent" childId="bef6-4533-e815-8c22" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
-                  </conditions>
-                </modifier>
-              </modifiers>
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="70bb-4763-f331-b74a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
