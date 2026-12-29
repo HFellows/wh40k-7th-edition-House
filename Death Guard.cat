@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="bd20-fbd0-60ac-5d9b" name="Death Guard" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="10" revision="12" authorName="gibbous" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="bd20-fbd0-60ac-5d9b" name="Death Guard" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="10" revision="13" authorName="gibbous" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Chaos Space Marines: Codex (2012)" id="bc56-1d38-7e02-f4a0" targetId="b823-fe32-4af1-77d0"/>
     <catalogueLink type="catalogue" name="Chaos Daemons: Codex" id="9411-ed29-1e97-83d7" targetId="3e09-cab2-8d10-14ff"/>
@@ -365,7 +365,7 @@
             </selectionEntry>
           </selectionEntries>
           <entryLinks>
-            <entryLink import="true" name="Heavy Chemical Spewer" hidden="false" id="eda8-5ec4-32c7-344d" collective="false" targetId="d765-dac7-215c-02e5" type="selectionEntry">
+            <entryLink import="true" name="Chemical Flamer" hidden="false" id="eda8-5ec4-32c7-344d" collective="false" targetId="d765-dac7-215c-02e5" type="selectionEntry">
               <modifiers>
                 <modifier type="set" value="30" field="points"/>
               </modifiers>
@@ -6901,7 +6901,7 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Dark Apostle (Nurgle)" hidden="false" id="c875-a889-6d92-60f7">
+    <selectionEntry type="model" import="true" name="Dark Apostle (Nurgle)" hidden="false" id="c875-a889-6d92-60f7">
       <entryLinks>
         <entryLink import="true" name="Frag and Krak Grenades" hidden="false" id="ffe3-c66e-d6f4-3b20" collective="false" targetId="6f76-b208-b053-f904" type="selectionEntry"/>
         <entryLink import="true" name="Mark of Nurgle" hidden="false" id="6d8f-5af1-0926-5409" type="selectionEntry" targetId="2103-2fbb-940d-b1b8"/>
@@ -7168,6 +7168,111 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry type="model" import="true" name="Herald of Nurgle" hidden="false" id="9d25-77ae-e7ae-174a">
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="Palanquin of Nurgle" hidden="false" id="e2aa-7087-15ab-2c6c" page="0" collective="false">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="6d49-1d86-06f9-4804" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <infoLinks>
+            <infoLink name="Very Bulky" id="788a-a3ae-dba9-c80b" hidden="false" targetId="20e0-3f6c-f3ac-fda2" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name="pts" typeId="points" value="40"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <entryLinks>
+        <entryLink import="true" name="Daemon of Nurgle" hidden="false" id="1f9e-6043-a75a-f0cd" collective="false" targetId="bc47ebb1-051d-12f5-85f9-a2520a661c51" type="selectionEntry"/>
+        <entryLink import="true" name="Warlord" hidden="false" id="b1f0-1010-a19e-911f" collective="false" targetId="ab06-4df6-b427-4e06" type="selectionEntry"/>
+        <entryLink import="true" name="Daemonic Rewards" hidden="false" id="c480-2b10-0328-4138" collective="false" targetId="3e48-4a3f-a971-0f19" type="selectionEntryGroup">
+          <modifiers>
+            <modifier type="set" value="30" field="maxPoints"/>
+          </modifiers>
+        </entryLink>
+        <entryLink import="true" name="Loci of Nurgle" hidden="false" id="c51d-c2ff-608a-8b32" collective="false" targetId="2be5-5df2-c36d-3728" type="selectionEntryGroup"/>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Daemonic Psyker Level" id="e30f-ebb3-28b8-12f7" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="824e-b7eb-06fd-33af" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Psyker Level 1" hidden="false" id="47af-0887-c625-19da" page="0" collective="false">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="1acf-3e4f-6517-d96a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Plague Discipline" id="1d18-86d7-3291-8e72" hidden="false" targetId="8d6f4c07-9f52-8cd7-4b85-72716d063bf4" type="rule"/>
+              </infoLinks>
+              <costs>
+                <cost name="pts" typeId="points" value="25"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Psyker Level 2" hidden="false" id="b7b8-bd83-1def-bbde" page="0" collective="false">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="45bb-a522-cc96-8935" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Plague Discipline" id="2ef7-8984-dcac-7f6b" hidden="false" targetId="8d6f4c07-9f52-8cd7-4b85-72716d063bf4" type="rule"/>
+              </infoLinks>
+              <costs>
+                <cost name="pts" typeId="points" value="50"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Hellforged Artefacts of Nurgle" id="1765-578e-499a-4462" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="580a-13d5-8a47-8ff0" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Grotti the Nurgling" hidden="false" id="7b9f-4450-b674-3be4" collective="false" targetId="806f-9bf2-b5ad-cc58" type="selectionEntry"/>
+            <entryLink import="true" name="Corruption" hidden="false" id="a5db-ce61-ac67-9e0e" collective="false" targetId="9b31-146b-abbc-344c" type="selectionEntry"/>
+            <entryLink import="true" name="Horn of Nurgle&apos;s Rot" hidden="false" id="a577-d2a4-b546-38de" collective="false" targetId="6538-5d1c-0256-5506" type="selectionEntry"/>
+            <entryLink import="true" name="Death&apos;s Head of Duke Olaks" hidden="false" id="9345-6f55-210f-c56c" collective="false" targetId="2cdb-3235-f37b-4f24" type="selectionEntry"/>
+            <entryLink import="true" name="The Doomsday Bell" hidden="false" id="fdb2-66af-02cd-a1fc" collective="false" targetId="6f54-3dec-116a-d38a" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <profiles>
+        <profile name="Herald of Nurgle" typeId="2d6001b0-980e-46d2-bcc2-a9fc60109afd" typeName="Unit" hidden="false" id="714b-7b25-a064-6307" page="0">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="c2b4b061-a0fd-499d-8a3d-6ee52587cbd5">Infantry (Character)</characteristic>
+            <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">5</characteristic>
+            <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">5</characteristic>
+            <characteristic name="S" typeId="da036dbb-32c2-430a-9dd5-aa74e0c4f74b">5</characteristic>
+            <characteristic name="T" typeId="3f9ed75c-36cd-4169-9cef-48391bb55cfd">5</characteristic>
+            <characteristic name="W" typeId="17ee558f-3014-4bd2-afc1-b474d8d2b7a8">2</characteristic>
+            <characteristic name="I" typeId="a558b3ef-04d0-440e-a312-bac3255bf592">4</characteristic>
+            <characteristic name="A" typeId="5dff3e7c-e024-4030-a71d-03195ec06ea7">3</characteristic>
+            <characteristic name="Ld" typeId="4a42059d-12cd-4c1f-a4c7-bb569d13eeea">8</characteristic>
+            <characteristic name="Save" typeId="b215fe72-dbce-4ad6-89ec-c4bb3962c39d">-</characteristic>
+          </characteristics>
+          <modifiers>
+            <modifier type="increment" value="2" field="17ee558f-3014-4bd2-afc1-b474d8d2b7a8">
+              <conditions>
+                <condition type="equalTo" value="1" field="selections" scope="parent" childId="e2aa-7087-15ab-2c6c" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" value="1" field="5dff3e7c-e024-4030-a71d-03195ec06ea7">
+              <conditions>
+                <condition type="equalTo" value="1" field="selections" scope="parent" childId="e2aa-7087-15ab-2c6c" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Plaguesword" id="b4dc-b4ce-3077-fda8" hidden="false" targetId="e20bdf1a-af78-1737-876b-d951aa7ad3eb" type="profile"/>
+        <infoLink name="Daemonic Instability" id="192c-3e51-70d8-bdd3" hidden="false" targetId="521fb0b8-870d-f3e9-6f25-483767d3b77e" type="rule"/>
+        <infoLink name="Deep Strike" id="283d-2597-f3bb-d475" hidden="false" targetId="243a-b08c-3c8c-c363" type="rule"/>
+        <infoLink name="Independent Character" id="ac87-b6ef-3734-c82f" hidden="false" targetId="ef3b-09c6-4024-cd37" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="45"/>
+      </costs>
+    </selectionEntry>
   </sharedSelectionEntries>
   <entryLinks>
     <entryLink import="true" name="Chaos Bikers (Nurgle)" hidden="false" id="c6a8-aa70-d3b2-d1f5" type="selectionEntry" targetId="43e4-8714-8f11-06c1">
@@ -7340,9 +7445,14 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
         <categoryLink targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" id="d532-5e9a-2160-6845" primary="true" name="Elites"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Blight Hauler" hidden="false" id="7abf-f5f1-b6d0-fe97" type="selectionEntry" targetId="8116-ce43-314c-3d36">
+    <entryLink import="true" name="Blight Haulers" hidden="false" id="7abf-f5f1-b6d0-fe97" type="selectionEntry" targetId="8116-ce43-314c-3d36">
       <categoryLinks>
         <categoryLink targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" id="be5c-6451-3bb3-6cd2" primary="true" name="Elites"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink import="true" name="Herald of Nurgle" hidden="false" id="77a0-5f45-a5c6-8035" type="selectionEntry" targetId="9d25-77ae-e7ae-174a">
+      <categoryLinks>
+        <categoryLink targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" id="f76b-9f62-f571-ba34" primary="true" name="HQ"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
