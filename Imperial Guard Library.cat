@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="true" id="6aad-252a-c22e-e66c" name="Imperial Guard Library" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2044" revision="31" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema" hidden="true">
+<catalogue library="true" id="6aad-252a-c22e-e66c" name="Imperial Guard Library" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2044" revision="32" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema" hidden="true">
   <sharedSelectionEntries>
     <selectionEntry type="unit" import="true" name="Hellhound Squadron" hidden="false" id="03d7-be62-f48a-bcf1" publicationId="2be8d152--pubN72426" page="54" collective="false">
       <categoryLinks>
@@ -15581,7 +15581,7 @@
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Hull-mounted Weapon" id="537d-cb33-f81b-4a07" hidden="false" collective="false" import="true" defaultSelectionEntryId="8ea838fa-0d98-3f50-fc1d-9eb5e6758681">
+        <selectionEntryGroup name="Hull-mounted Weapon" id="537d-cb33-f81b-4a07" hidden="false" collective="false" import="true" defaultSelectionEntryId="5df6-6d4f-4a4a-3d7e">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="7b34-4089-9a32-d7c6" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="9014-0950-0d04-84b3" percentValue="false" includeChildSelections="false" includeChildForces="false"/>

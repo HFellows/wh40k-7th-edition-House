@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="7eaa-4b71-7211-37ba" name="Astra Militarum: IA03.2 - Elysian Regiment Drop Troops (2013)" revision="2018" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="7eaa-4b71-7211-37ba" name="Astra Militarum: IA03.2 - Elysian Regiment Drop Troops (2013)" revision="2019" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="d5d7c4c4--pubN65858" name="Acheron.pdf"/>
     <publication id="d5d7c4c4--pubN66249" name="40k Castigator.pdf"/>
@@ -10084,13 +10084,14 @@
       </costs>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Support Sentinel Squadron" hidden="false" id="db8e-d1f0-b0be-9611">
-      <infoLinks>
-        <infoLink name="Support Sentinel" id="3367-0720-9c3a-ee2c" hidden="false" type="selectionEntry" targetId="5c7b-5943-822f-fe17"/>
-      </infoLinks>
-      <constraints>
-        <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="638f-080d-7eef-bc8c"/>
-        <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="f6e0-e784-df33-027f"/>
-      </constraints>
+      <entryLinks>
+        <entryLink import="true" name="Support Sentinel" hidden="false" id="3367-0720-9c3a-ee2c" type="selectionEntry" targetId="5c7b-5943-822f-fe17">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="638f-080d-7eef-bc8c"/>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="f6e0-e784-df33-027f"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
