@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="7eaa-4b71-7211-37ba" name="Astra Militarum: IA03.2 - Elysian Regiment Drop Troops (2013)" revision="2017" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="7eaa-4b71-7211-37ba" name="Astra Militarum: IA03.2 - Elysian Regiment Drop Troops (2013)" revision="2018" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="d5d7c4c4--pubN65858" name="Acheron.pdf"/>
     <publication id="d5d7c4c4--pubN66249" name="40k Castigator.pdf"/>
@@ -10083,7 +10083,7 @@
         <cost name="pts" typeId="points" value="20"/>
       </costs>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Support Sentinel Squadron" hidden="false" id="db8e-d1f0-b0be-9611">
+    <selectionEntry type="unit" import="true" name="Support Sentinel Squadron" hidden="false" id="db8e-d1f0-b0be-9611">
       <infoLinks>
         <infoLink name="Support Sentinel" id="3367-0720-9c3a-ee2c" hidden="false" type="selectionEntry" targetId="5c7b-5943-822f-fe17"/>
       </infoLinks>

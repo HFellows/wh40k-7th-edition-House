@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="true" id="9df5-1266-3344-f1f7" name="Tau Library" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="7" revision="4" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="true" id="9df5-1266-3344-f1f7" name="Tau Library" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="7" revision="6" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry type="unit" import="true" name="Drones" hidden="false" id="7a52-a680-ae2e-21f8" collective="false">
       <infoLinks>
@@ -188,7 +188,7 @@
       <profiles>
         <profile name="Earth Caste Pilot Array" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Wargear Item" hidden="false" id="c57c-de19-b9d8-b091">
           <characteristics>
-            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Models with battlesuits only. The model re-rolls all rolls of 1 To-Hit in the Shooting phase, and my re-roll the dice when using a Nova Reactor. However, their Weapon Skill is 1.</characteristic>
+            <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">Models with battlesuits only. The model re-rolls all rolls of 1 To-Hit in the Shooting phase. However, their Weapon Skill is 1.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -4327,17 +4327,17 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                 <infoLink name="Ion Cannon (std)" id="14fb-9161-d502-fe5c" hidden="false" targetId="ae2b-b824-a7f2-4343" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="points" value="0"/>
+                <cost name="pts" typeId="points" value="5"/>
               </costs>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="2 Twin-linked Missile Pods, Velocity Tracker [FW]" hidden="false" id="2767-c047-8d94-147d" collective="false">
+            <selectionEntry type="upgrade" import="true" name="2 Twin-linked High-yeild Missile Pods, Velocity Tracker [FW]" hidden="false" id="2767-c047-8d94-147d" collective="false">
               <infoLinks>
-                <infoLink name="Missile Pod" id="7b20-9f03-f33b-187f" hidden="false" targetId="0899-2285-06d4-4a3f" type="profile"/>
                 <infoLink name="Velocity Tracker" id="1bc7-f7df-4724-acff" hidden="false" targetId="e70a-477e-4b6f-baa0" type="profile"/>
                 <infoLink name="Twin-Linked" id="e6f3-aeb3-2187-d426" hidden="false" type="rule" targetId="3002-de38-7230-fbc6"/>
+                <infoLink name="High-yield Missile Pod" id="3140-2ca8-9524-e222" hidden="false" type="profile" targetId="3539-5697-3237-3d8c"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="points" value="0"/>
+                <cost name="pts" typeId="points" value="25"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="2 Plasma Cannon [FW]" hidden="false" id="8073-0cbd-a386-252e" collective="false">
@@ -4361,7 +4361,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                 <infoLink name="Long-barelled Burst Cannon" id="6962-68c3-426d-9c31" hidden="false" targetId="ceb0-193f-b269-58aa" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="points" value="0"/>
+                <cost name="pts" typeId="points" value="25"/>
               </costs>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Railgun with Submunitions" hidden="false" id="1b03-92bb-7a60-86e3" collective="false">
@@ -4370,7 +4370,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                 <infoLink name="Railgun (submunition)" id="bd11-6e94-293d-10d0" hidden="false" targetId="2859-b817-f4f1-31b5" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="pts" typeId="points" value="0"/>
+                <cost name="pts" typeId="points" value="25"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -4384,6 +4384,8 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
             <selectionEntry type="upgrade" import="true" name="Twin-linked Smart Missile System" hidden="false" id="4231-97a4-add9-4607" collective="false">
               <infoLinks>
                 <infoLink name="Smart Missile System" id="11ae-f6b6-6228-bd67" hidden="false" targetId="2ef5-ff2e-55fd-2232" type="profile"/>
+                <infoLink name="Homing" id="9028-d06c-13f2-0f5d" hidden="false" type="rule" targetId="a871-fa50-a470-2ee9"/>
+                <infoLink name="Tracking" id="e153-6565-79e3-3512" hidden="false" type="rule" targetId="3741-7892-e05b-f7e3"/>
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="points" value="0"/>
@@ -4820,6 +4822,11 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
             <modifier type="decrement" value="1" field="ee27-f83b-b89c-7cb2">
               <repeats>
                 <repeat value="1" repeats="1" field="selections" scope="parent" childId="d4a9-bf90-5df1-0fbe" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </repeats>
+            </modifier>
+            <modifier type="decrement" value="1" field="ee27-f83b-b89c-7cb2">
+              <repeats>
+                <repeat value="1" repeats="1" field="selections" scope="parent" childId="e6dc-9eee-72e2-32f7" shared="true" roundUp="false" childName="Support Systems"/>
               </repeats>
             </modifier>
           </modifiers>
@@ -5444,7 +5451,21 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Weapons" hidden="false" id="4ba7-cd48-b434-e1f9">
           <entryLinks>
-            <entryLink import="true" name="Ranged Weapons" hidden="false" id="1476-22df-b3ce-2ef3" type="selectionEntryGroup" targetId="98c5-3058-717e-0a24"/>
+            <entryLink import="true" name="Ranged Weapons" hidden="false" id="1476-22df-b3ce-2ef3" type="selectionEntryGroup" targetId="98c5-3058-717e-0a24">
+              <constraints>
+                <constraint type="min" value="0" field="selections" scope="parent" shared="true" id="b64e-36f4-e768-c1eb"/>
+                <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="66f0-425d-a1f0-79de"/>
+              </constraints>
+              <modifiers>
+                <modifier type="decrement" value="1" field="66f0-425d-a1f0-79de">
+                  <repeats>
+                    <repeat value="1" repeats="1" field="selections" scope="parent" childId="cabb-80ca-56f5-e8ef" shared="true" roundUp="false" childName="Support Systems"/>
+                    <repeat value="1" repeats="1" field="selections" scope="parent" childId="610f-4e62-849a-238d" shared="true" roundUp="false" childName="Ranged Weapons Twin-linked"/>
+                    <repeat value="1" repeats="1" field="selections" scope="parent" childId="5632-6adb-f4c1-7587" shared="true" roundUp="false" childName="High Output Burst Cannon"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+            </entryLink>
             <entryLink import="true" name="Ranged Weapons Twin-linked" hidden="false" id="610f-4e62-849a-238d" type="selectionEntryGroup" targetId="6456-c69e-bd98-eed4"/>
           </entryLinks>
           <selectionEntries>
@@ -5461,8 +5482,8 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
             </selectionEntry>
           </selectionEntries>
           <constraints>
-            <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="f8f9-f685-e556-47ae"/>
-            <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="b4c2-1eb8-da39-bd36"/>
+            <constraint type="min" value="0" field="selections" scope="parent" shared="true" id="f8f9-f685-e556-47ae"/>
+            <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="b4c2-1eb8-da39-bd36"/>
           </constraints>
         </selectionEntry>
       </selectionEntries>
@@ -5823,6 +5844,20 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                     </modifier>
                   </modifiers>
                 </profile>
+                <profile name="Ghostkeel Shas&apos;vre" typeId="3dadd2ff-33f1-41dd-85c7-bee5a7dfa413" typeName="Walker" hidden="false" id="c7a2-c6ab-7aa9-388e">
+                  <characteristics>
+                    <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">2</characteristic>
+                    <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">3</characteristic>
+                    <characteristic name="S" typeId="da036dbb-32c2-430a-9dd5-aa74e0c4f74b">6</characteristic>
+                    <characteristic name="Front" typeId="8cdd4fef-d1ba-4007-992c-b6f93e86d43f">12</characteristic>
+                    <characteristic name="Side" typeId="5f9a3780-eecb-4c70-be1d-e5bd06b06e9e">11</characteristic>
+                    <characteristic name="Rear" typeId="0a9f33cb-0412-420a-89d2-20707c360bd2">10</characteristic>
+                    <characteristic name="I" typeId="a558b3ef-04d0-440e-a312-bac3255bf592">2</characteristic>
+                    <characteristic name="A" typeId="5dff3e7c-e024-4030-a71d-03195ec06ea7">3</characteristic>
+                    <characteristic name="HP" typeId="ae95a1af-719f-4365-b951-33cd3ca9148a">3</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Jetpack Walker</characteristic>
+                  </characteristics>
+                </profile>
               </profiles>
               <infoLinks>
                 <infoLink name="Fire Team" id="0318-6a31-5148-9bfa" hidden="false" targetId="ae11-b89e-eef3-f5be" type="rule"/>
@@ -6053,8 +6088,8 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                   <selectionEntries>
                     <selectionEntry type="upgrade" import="true" name="Heavy Burst Cannon" hidden="false" id="9988-d19a-28f0-afd4" collective="false">
                       <infoLinks>
-                        <infoLink name="Heavy Burst Cannon (Nova)" id="dddd-27db-5116-b488" hidden="false" targetId="a7b8-47e6-2ff5-0375" type="profile"/>
-                        <infoLink name="Heavy Burst Cannon (std)" id="5cc9-ca19-c851-449a" hidden="false" targetId="bad0-e26d-db61-dd7f" type="profile"/>
+                        <infoLink name="Heavy Long-barrel Burst Cannon (Nova)" id="dddd-27db-5116-b488" hidden="false" targetId="a7b8-47e6-2ff5-0375" type="profile"/>
+                        <infoLink name="Heavy Long-barrel Burst Cannon (std)" id="5cc9-ca19-c851-449a" hidden="false" targetId="bad0-e26d-db61-dd7f" type="profile"/>
                       </infoLinks>
                       <costs>
                         <cost name="pts" typeId="points" value="0"/>
@@ -6184,6 +6219,22 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
               <costs>
                 <cost name="pts" typeId="points" value="180"/>
               </costs>
+              <profiles>
+                <profile name="Riptide Shas&apos;vre" typeId="3dadd2ff-33f1-41dd-85c7-bee5a7dfa413" typeName="Walker" hidden="false" id="407c-561b-d985-ea8d">
+                  <characteristics>
+                    <characteristic name="WS" typeId="5ee4ff0b-b244-4670-9d05-91d10f80c32e">2</characteristic>
+                    <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">3</characteristic>
+                    <characteristic name="S" typeId="da036dbb-32c2-430a-9dd5-aa74e0c4f74b">6</characteristic>
+                    <characteristic name="Front" typeId="8cdd4fef-d1ba-4007-992c-b6f93e86d43f">13</characteristic>
+                    <characteristic name="Side" typeId="5f9a3780-eecb-4c70-be1d-e5bd06b06e9e">12</characteristic>
+                    <characteristic name="Rear" typeId="0a9f33cb-0412-420a-89d2-20707c360bd2">10</characteristic>
+                    <characteristic name="I" typeId="a558b3ef-04d0-440e-a312-bac3255bf592">2</characteristic>
+                    <characteristic name="A" typeId="5dff3e7c-e024-4030-a71d-03195ec06ea7">3</characteristic>
+                    <characteristic name="HP" typeId="ae95a1af-719f-4365-b951-33cd3ca9148a">4</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Jetpack Walker</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
@@ -8693,7 +8744,7 @@ Killing Blade: Rending until the end of the current phase.</description>
       <infoLinks>
         <infoLink name="Bulky" id="819b-6142-487a-d687" hidden="false" targetId="b4c1-e1df-b875-92a6" type="rule"/>
         <infoLink name="Hammer of Wrath" id="3320-3b0e-a357-f484" hidden="false" type="rule" targetId="4628-0ada-2997-8568"/>
-        <infoLink name="Krootox" id="4d69-2b8e-05ee-fe5e" hidden="false" targetId="a58a-a5e4-7663-d6ac" type="profile"/>
+        <infoLink name="Krootox Rider" id="4d69-2b8e-05ee-fe5e" hidden="false" targetId="a58a-a5e4-7663-d6ac" type="profile"/>
       </infoLinks>
       <constraints>
         <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cd90-7385-5a7d-4903"/>
@@ -8774,7 +8825,7 @@ Killing Blade: Rending until the end of the current phase.</description>
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Flamer" hidden="false" id="a598-9b94-3842-23a8" collective="false">
           <constraints>
-            <constraint type="max" value="4" field="selections" scope="parent" shared="false" id="7172-cad2-e95f-8ec4" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="7172-cad2-e95f-8ec4" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <infoLinks>
             <infoLink name="Flamer" id="8dc3-071c-9f25-5ec9" hidden="false" targetId="cdc3-3459-a28c-a9cf" type="profile"/>
@@ -8782,10 +8833,17 @@ Killing Blade: Rending until the end of the current phase.</description>
           <costs>
             <cost name="pts" typeId="points" value="5"/>
           </costs>
+          <modifiers>
+            <modifier type="set" value="4" field="7172-cad2-e95f-8ec4">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="7f17-cd7a-8685-97d9" shared="true" childName="XV8 Commander Crisis Suit"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Burst Cannon" hidden="false" id="e72d-c2f2-bbb9-f0a4" collective="false">
           <constraints>
-            <constraint type="max" value="4" field="selections" scope="parent" shared="false" id="ca06-2287-72c1-c844" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="ca06-2287-72c1-c844" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <infoLinks>
             <infoLink name="Burst Cannon" id="0841-973d-395c-8901" hidden="false" targetId="e1e5-1804-d4e5-d48e" type="profile"/>
@@ -8793,10 +8851,17 @@ Killing Blade: Rending until the end of the current phase.</description>
           <costs>
             <cost name="pts" typeId="points" value="10"/>
           </costs>
+          <modifiers>
+            <modifier type="set" value="4" field="ca06-2287-72c1-c844">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="7f17-cd7a-8685-97d9" shared="true" childName="XV8 Commander Crisis Suit"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Missile Pod" hidden="false" id="f220-17e5-9e71-ee26" collective="false">
           <constraints>
-            <constraint type="max" value="4" field="selections" scope="parent" shared="false" id="cc6f-fa66-2e2c-6359" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="cc6f-fa66-2e2c-6359" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <infoLinks>
             <infoLink name="Missile Pod" id="84ff-ac84-69e5-410c" hidden="false" targetId="0899-2285-06d4-4a3f" type="profile"/>
@@ -8804,10 +8869,17 @@ Killing Blade: Rending until the end of the current phase.</description>
           <costs>
             <cost name="pts" typeId="points" value="15"/>
           </costs>
+          <modifiers>
+            <modifier type="set" value="4" field="cc6f-fa66-2e2c-6359">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="7f17-cd7a-8685-97d9" shared="true" childName="XV8 Commander Crisis Suit"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Fusion Blaster" hidden="false" id="55c7-d888-9a94-7e3b" collective="false">
           <constraints>
-            <constraint type="max" value="4" field="selections" scope="parent" shared="false" id="fcef-7f19-3db6-1ab9" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="fcef-7f19-3db6-1ab9" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <infoLinks>
             <infoLink name="Fusion Blaster" id="9887-3bb5-07c6-dd95" hidden="false" targetId="24d6-85ac-8b1d-acce" type="profile"/>
@@ -8815,10 +8887,17 @@ Killing Blade: Rending until the end of the current phase.</description>
           <costs>
             <cost name="pts" typeId="points" value="15"/>
           </costs>
+          <modifiers>
+            <modifier type="set" value="4" field="fcef-7f19-3db6-1ab9">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="7f17-cd7a-8685-97d9" shared="true" childName="XV8 Commander Crisis Suit"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Plasma Rifle" hidden="false" id="af45-26fb-5d7c-0457" collective="false">
           <constraints>
-            <constraint type="max" value="4" field="selections" scope="parent" shared="false" id="49ab-0d51-21c3-1559" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="49ab-0d51-21c3-1559" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <infoLinks>
             <infoLink name="Plasma Rifle" id="b73e-8109-9806-95c5" hidden="false" targetId="b715-32ca-a002-ee87" type="profile"/>
@@ -8826,6 +8905,13 @@ Killing Blade: Rending until the end of the current phase.</description>
           <costs>
             <cost name="pts" typeId="points" value="15"/>
           </costs>
+          <modifiers>
+            <modifier type="set" value="4" field="49ab-0d51-21c3-1559">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="parent" childId="7f17-cd7a-8685-97d9" shared="true" childName="XV8 Commander Crisis Suit"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Airbursting Fragmentation Projector" hidden="false" id="d1c8-76ee-7c59-d87f" collective="false">
           <infoLinks>
@@ -9282,12 +9368,19 @@ Killing Blade: Rending until the end of the current phase.</description>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Twin-linked Burst Cannon" hidden="false" id="e5dd-5711-8b6c-f046" collective="false">
           <infoLinks>
-            <infoLink name="Burst Cannon" id="9a06-f5fc-7422-336a" hidden="false" targetId="e1e5-1804-d4e5-d48e" type="profile"/>
+            <infoLink name="Burst Cannon" id="9a06-f5fc-7422-336a" hidden="false" targetId="e1e5-1804-d4e5-d48e" type="profile">
+              <modifiers>
+                <modifier type="set" value="4" field="6abee736-f8d3-498e-97ac-a5c68445609f"/>
+              </modifiers>
+            </infoLink>
             <infoLink name="Twin-Linked" id="855b-1c5b-46e3-b558" hidden="false" type="rule" targetId="3002-de38-7230-fbc6"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="points" value="0"/>
           </costs>
+          <modifiers>
+            <modifier type="set" value="Twin-linked Heavy Burst Cannon" field="name"/>
+          </modifiers>
         </selectionEntry>
         <selectionEntry type="model" import="true" name="2x MV1 Gun Drone" hidden="false" id="6352-2522-9553-f6d7" collective="false">
           <constraints>
@@ -9311,17 +9404,23 @@ Killing Blade: Rending until the end of the current phase.</description>
         <constraint type="max" value="2" field="selections" scope="parent" shared="false" id="d9a1-e45c-3c12-7b30" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
       </constraints>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Stimulant Injector" hidden="false" id="f205-42e0-2c90-54e2" collective="false">
+        <selectionEntry type="upgrade" import="true" name="Nano machine Injector" hidden="false" id="f205-42e0-2c90-54e2" collective="false">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="5d0c-1759-e80e-bcc8" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <infoLinks>
-            <infoLink name="Stimulant Injector" id="fafe-e092-7043-a3c0" hidden="false" targetId="cea3-0e90-d7aa-fa36" type="profile"/>
-            <infoLink name="Feel No Pain" id="e39c-f54d-9494-29fd" hidden="false" targetId="3c7d-11d6-e265-abb4" type="rule"/>
+            <infoLink name="It Will Not Die" id="48b9-f7da-839b-de8c" hidden="false" type="rule" targetId="8de3-9e93-da02-b9dd"/>
           </infoLinks>
           <costs>
             <cost name="pts" typeId="points" value="35"/>
           </costs>
+          <profiles>
+            <profile name="Nano machine Injector" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Wargear Item" hidden="false" id="565f-0603-12d1-1e98">
+              <characteristics>
+                <characteristic name="Description" typeId="21befb24-fc85-4f52-a745-64b2e48f8228">IWND</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Advanced Targeting System" hidden="false" id="d917-40c2-4a5c-ef62" collective="false">
           <constraints>
@@ -9459,7 +9558,9 @@ Killing Blade: Rending until the end of the current phase.</description>
     <rule name="Herd" id="d59d-a810-409f-2429" hidden="false" publicationId="24a0-49b6-pubN79032" page="168">
       <description>If, at the beginning of any of the owning player&apos;s turns, all Kroot Goads and Shapers in the unit are dead and the unit is not fleeing, then the Great Knarloc must take an immediate Morale check.</description>
     </rule>
-    <rule name="Homing" id="a871-fa50-a470-2ee9" hidden="false"/>
+    <rule name="Homing" id="a871-fa50-a470-2ee9" hidden="false">
+      <description>A weapon with this special rule may shoot out of line of sight at the cost of 1 marker light</description>
+    </rule>
     <rule name="Inspiring Presence" id="e851-d485-d3cc-b392" hidden="false" page="33">
       <description>The Ethereal and all Tau units (not Kroot, Vespid or drones) with a line of sight to him may re-roll any Morale checks. Any Tau unit joined by an Ethereal caste membeer becomes Fearless.</description>
     </rule>
@@ -9534,6 +9635,9 @@ Seeker: (Markerlight Cost 1+) For each markerlight counter expended on this abil
 3-4 Targeting Scramblers: The Wing Leader has a 6++ Invulnerable Save. In addition, any models from their Flyer Wing that are within 12&quot; of the Wing Leader have a 6++ Invulnerable Save.
 
 5-6 Improved Data Capture: The Wing Leader counts each markerlight counter that they use as two markerlight counters.</description>
+    </rule>
+    <rule name="Tracking" id="3741-7892-e05b-f7e3" hidden="false">
+      <description>A weapon with this special rule ignores cover by expending 2 marker lights</description>
     </rule>
   </sharedRules>
   <sharedProfiles>
@@ -9692,7 +9796,7 @@ Seeker: (Markerlight Cost 1+) For each markerlight counter expended on this abil
     </profile>
     <profile name="Burst Cannon" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="e1e5-1804-d4e5-d48e">
       <characteristics>
-        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18&quot;</characteristic>
+        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24&quot;</characteristic>
         <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">5</characteristic>
         <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">5</characteristic>
         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 4</characteristic>
@@ -9775,7 +9879,7 @@ Seeker: (Markerlight Cost 1+) For each markerlight counter expended on this abil
         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24&quot;</characteristic>
         <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">8</characteristic>
         <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">1</characteristic>
-        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1, Blast, Melta</characteristic>
+        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1, 3&quot; Blast, Melta</characteristic>
       </characteristics>
     </profile>
     <profile name="Fusion Cascade" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="1998-1c4a-7bd1-fd8c" publicationId="24a0-49b6-pubN79032" page="198">
@@ -9794,15 +9898,15 @@ Seeker: (Markerlight Cost 1+) For each markerlight counter expended on this abil
         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1, Blast, Melta</characteristic>
       </characteristics>
     </profile>
-    <profile name="Heavy Burst Cannon (Nova)" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="a7b8-47e6-2ff5-0375">
+    <profile name="Heavy Long-barrel Burst Cannon (Nova)" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="a7b8-47e6-2ff5-0375">
       <characteristics>
         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36&quot;</characteristic>
         <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">6</characteristic>
         <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">4</characteristic>
-        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 15, Gets Hot, Rending, Nova-charge</characteristic>
+        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 14, Gets Hot, Rending, Nova-charge</characteristic>
       </characteristics>
     </profile>
-    <profile name="Heavy Burst Cannon (std)" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="bad0-e26d-db61-dd7f">
+    <profile name="Heavy Long-barrel Burst Cannon (std)" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="bad0-e26d-db61-dd7f">
       <characteristics>
         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36&quot;</characteristic>
         <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">6</characteristic>
@@ -9813,9 +9917,9 @@ Seeker: (Markerlight Cost 1+) For each markerlight counter expended on this abil
     <profile name="Heavy Rail Rifle" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="1157-464f-b5ab-27fb">
       <characteristics>
         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">60&quot;</characteristic>
-        <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">9</characteristic>
-        <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">2</characteristic>
-        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1</characteristic>
+        <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">8</characteristic>
+        <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">1</characteristic>
+        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1, Lance</characteristic>
       </characteristics>
     </profile>
     <profile name="Heavy Railgun (Solid Shot)" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="7736-461e-dd9d-d24b">
@@ -9974,7 +10078,7 @@ Seeker: (Markerlight Cost 1+) For each markerlight counter expended on this abil
       <characteristics>
         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36&quot;</characteristic>
         <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">5</characteristic>
-        <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">5</characteristic>
+        <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">4</characteristic>
         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 8</characteristic>
       </characteristics>
     </profile>
@@ -10084,7 +10188,7 @@ Seeker: (Markerlight Cost 1+) For each markerlight counter expended on this abil
     </profile>
     <profile name="Pulse Carbine" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="cd3c-c7f9-a160-7263">
       <characteristics>
-        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18&quot;</characteristic>
+        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24&quot;</characteristic>
         <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">5</characteristic>
         <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">5</characteristic>
         <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 2, Pinning</characteristic>
@@ -10151,7 +10255,7 @@ Seeker: (Markerlight Cost 1+) For each markerlight counter expended on this abil
         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">30&quot;</characteristic>
         <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">6</characteristic>
         <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">1</characteristic>
-        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1</characteristic>
+        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Rapid Fire 1, Lance</characteristic>
       </characteristics>
     </profile>
     <profile name="Railgun (solid)" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="2025-16b4-ec07-937e">
@@ -10159,7 +10263,7 @@ Seeker: (Markerlight Cost 1+) For each markerlight counter expended on this abil
         <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">72&quot;</characteristic>
         <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">10</characteristic>
         <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">1</characteristic>
-        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1</characteristic>
+        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1, Lance</characteristic>
       </characteristics>
     </profile>
     <profile name="Railgun (submunition)" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="2859-b817-f4f1-31b5">
@@ -10180,10 +10284,10 @@ Seeker: (Markerlight Cost 1+) For each markerlight counter expended on this abil
     </profile>
     <profile name="Smart Missile System" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="2ef5-ff2e-55fd-2232">
       <characteristics>
-        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">30&quot;</characteristic>
+        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">18&quot;</characteristic>
         <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">5</characteristic>
         <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">5</characteristic>
-        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 4, Homing, Ignores Cover</characteristic>
+        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 4, Homing, Tracking</characteristic>
       </characteristics>
     </profile>
     <profile name="Broadside Shas&apos;vre" typeId="2d6001b0-980e-46d2-bcc2-a9fc60109afd" typeName="Unit" hidden="false" id="7086-2580-ae25-30b9">

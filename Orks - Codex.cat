@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="26ea-b5e2-df8d-86f2" name="Orks: Codex (2014)" revision="2013" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="26ea-b5e2-df8d-86f2" name="Orks: Codex (2014)" revision="2014" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="5e29cf46--pubN66370" name="Waaagh! Ghazgul"/>
     <publication id="5e29cf46--pubN66707" name="Codex: Orks"/>
@@ -6526,8 +6526,16 @@
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Supa Squig" hidden="false" id="19e5-3e50-c805-0ed3">
       <infoLinks>
-        <infoLink name="Supa Squig" id="7a6f-d7bf-5dfe-d23a" hidden="false" type="selectionEntry" targetId="1d4e-3e13-eb0b-9901"/>
+        <infoLink name="Supa Squig" id="7a6f-d7bf-5dfe-d23a" hidden="false" type="selectionEntry" targetId="1d4e-3e13-eb0b-9901">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7f27-5308-b6d5-3a1a"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b185-a8bc-160a-e9df"/>
+          </constraints>
+        </infoLink>
       </infoLinks>
+      <categoryLinks>
+        <categoryLink targetId="abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" id="b507-c088-2039-8948" primary="true" name="Heavy Support"/>
+      </categoryLinks>
     </selectionEntry>
   </selectionEntries>
   <entryLinks>
