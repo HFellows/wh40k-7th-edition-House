@@ -1503,6 +1503,11 @@
                   <infoLinks>
                     <infoLink id="5e2a7ff1-b0f6-a307-bf23-07091ba4e017" hidden="false" targetId="96549f0d-9a2f-995e-0a7e-99d0cfdb48db" type="profile" name="Heavy Mortar">
                       <modifiers>
+                        <modifier type="set" field="a6383362-5aa8-4ff0-b1d0-00e059fc9d45" value="5">
+                          <conditions>
+                            <condition field="selections" scope="6327549c-cfee-c643-cae7-3fc37cd89376" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b126febf-ea9e-81af-41a1-30a77ba42e6a" type="equalTo"/>
+                          </conditions>
+                        </modifier>
                         <modifier type="set" field="077c342f-d7b9-45c6-b8af-88e97cafd3a2" value="Ordnance, 5&quot; Blast, Shred, Ignores Cover, Gets Hot">
                           <conditions>
                             <condition field="selections" scope="6327549c-cfee-c643-cae7-3fc37cd89376" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b126febf-ea9e-81af-41a1-30a77ba42e6a" type="equalTo"/>
@@ -4741,6 +4746,351 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
         <cost name="pts" typeId="points" value="150"/>
       </costs>
     </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Hippogriff AFV Squadron" hidden="false" id="68c0-1d97-e3bb-8272">
+      <categoryLinks>
+        <categoryLink targetId="c274d0b0-5866-44bc-9810-91c136ae7438" id="3a4b-a42a-e90b-f537" primary="true" name="Fast Attack"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry type="model" import="true" name="Hippogriff AFV" hidden="false" id="e521-50de-a66e-f987">
+          <entryLinks>
+            <entryLink import="true" name="Armoured Track Guards" hidden="false" id="6eb3-8a6e-10f2-71a4" collective="false" targetId="065dc21e-bdd0-e094-be66-494279082092" type="selectionEntry"/>
+            <entryLink import="true" name="Extra Armour" hidden="false" id="f25a-3594-0cbe-e716" collective="false" targetId="00d30d58-3447-7f84-9a99-a101c106c3e0" type="selectionEntry"/>
+            <entryLink import="true" name="Hunter-killer Missile" hidden="false" id="ad72-f5bc-4c7c-e9e2" collective="false" targetId="f2d93014-59c8-c214-d4c4-02bf2f7a7961" type="selectionEntry"/>
+            <entryLink import="true" name="Searchlight" hidden="false" id="040f-bb51-7930-a9d9" collective="false" targetId="7aeea2dc-d28f-94d7-deea-ba921a968e2a" type="selectionEntry"/>
+            <entryLink import="true" name="Smoke Launchers" hidden="false" id="9684-4479-ab12-ecf3" collective="false" targetId="c23dbe20-6e87-1b1e-462e-4bd050161057" type="selectionEntry"/>
+            <entryLink import="true" name="Pintle-mounted Weapon" hidden="false" id="58c8-2466-9e3b-0410" collective="false" targetId="411c083c-4d9e-7d72-069f-4b897655e970" type="selectionEntryGroup"/>
+          </entryLinks>
+          <selectionEntryGroups>
+            <selectionEntryGroup name="Hull-mounted Weapon" id="f448-15e5-e355-3fd3" hidden="false" collective="false" import="true" defaultSelectionEntryId="395a6689-095f-540c-704f-240480f390f4">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="9be2-f48c-af8f-3402" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="4f44-2353-a217-3216" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Heavy Flamer" hidden="false" id="6283-b70e-26a0-e465" page="0" collective="false">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="23db-09ae-5032-4985" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Heavy Flamer" id="2a36-f7f3-0c85-824e" hidden="false" targetId="b61412a1-43a8-3adf-9bbd-61f4555f5c0a" type="profile"/>
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="10"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry type="upgrade" import="true" name="Heavy Stubber" hidden="false" id="b99f-b5ab-a4f9-2507" page="0" collective="false">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="5b6e-7125-ac9f-fc9d" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Heavy Stubber" id="c8c5-7de0-6b74-a3b4" hidden="false" targetId="9abb0348-67fc-4a0f-8dc8-1ee53fcc83e4" type="profile"/>
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="0"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+              <entryLinks>
+                <entryLink import="true" name="Meltagun" hidden="false" id="f636-b0a3-7553-6748" collective="false" targetId="082c62f1-215f-649c-d961-25e1f54ce604" type="selectionEntry">
+                  <costs>
+                    <cost name="pts" typeId="points" value="10"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Turret-mounted Weapon" id="5aab-d3a7-76fc-a5f5" hidden="false" collective="false" import="true" defaultSelectionEntryId="cd2bc2a7-c5af-90af-25e8-d38c591f6ba2">
+              <constraints>
+                <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="6269-4f29-de5d-1045" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="bea9-7ab7-ab91-0624" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Chiron Gatling Cannon" hidden="false" id="a36e-2066-df33-b266">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aa93-c5be-fe71-ff11"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="Chiron Gatling Cannon" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="2f87-b8e9-e1a3-d5e2">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24</characteristic>
+                        <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">5</characteristic>
+                        <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">-</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 12, Pinning</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="110"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry type="upgrade" import="true" name="Laser Destroyer" hidden="false" id="2fd0-5768-32b8-f0b0" publicationId="a03f3b3e--pubN67511" page="189" collective="true">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="ed76-986a-d0cf-5667" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Laser Destroyer Array" id="53ea-11fe-a391-5588" hidden="false" targetId="2907b3ee-065f-0498-ef8d-68290f517602" type="profile"/>
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="120"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry type="upgrade" import="true" name="Vigilator Cannon" hidden="false" id="b15f-262d-4444-e8b7" page="0" collective="false">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="ebc2-f1b1-d52c-6f6d" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                  </constraints>
+                  <costs>
+                    <cost name="pts" typeId="points" value="110"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Vigilator Cannon" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="b6ad-597b-7331-1772">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">36</characteristic>
+                        <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">7</characteristic>
+                        <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">4</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 2, 3&quot; Blast</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <profiles>
+            <profile name="Hippogriff AFV" typeId="725a358c-765b-498c-8de5-399fc0c0725f" typeName="Vehicle" hidden="false" id="bb7e-2b99-a09a-5d36">
+              <characteristics>
+                <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">3</characteristic>
+                <characteristic name="Front" typeId="8cdd4fef-d1ba-4007-992c-b6f93e86d43f">12</characteristic>
+                <characteristic name="Side" typeId="5f9a3780-eecb-4c70-be1d-e5bd06b06e9e">10</characteristic>
+                <characteristic name="Rear" typeId="0a9f33cb-0412-420a-89d2-20707c360bd2">10</characteristic>
+                <characteristic name="HP" typeId="ae95a1af-719f-4365-b951-33cd3ca9148a">3</characteristic>
+                <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Tank, Fast</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <constraints>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="4c7d-3e86-01c7-e0db" includeChildSelections="false"/>
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Rogal Dorn" hidden="false" id="b083-280c-0b81-7677">
+      <costs>
+        <cost name="pts" typeId="points" value="180"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" id="93bb-5a30-33b8-d9a2" primary="true" name="Heavy Support"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="Sponson-mounted Weapons" hidden="false" id="50f3-40fe-965a-b34d">
+          <selectionEntryGroups>
+            <selectionEntryGroup name="Additional Sponson-mounted Weapons" id="e630-20f3-2871-81a1" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="80ae-3f54-67d3-e0e8" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="2x Heavy Stubber" hidden="false" id="a021-f473-ea7c-d244" page="0" collective="false">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="c59e-03ed-bc6f-3680" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Heavy Stubber" id="0d5f-3b32-2836-50fa" hidden="false" targetId="9abb0348-67fc-4a0f-8dc8-1ee53fcc83e4" type="profile"/>
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="10"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry type="upgrade" import="true" name="2x Meltagun" hidden="false" id="c6fb-58a3-3c17-f9ce">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6a14-5c98-7af7-b348"/>
+                  </constraints>
+                  <profiles>
+                    <profile name="2x Meltagun" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="78cb-dfff-8dc5-31f2">
+                      <characteristics>
+                        <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">12</characteristic>
+                        <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">8</characteristic>
+                        <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">1</characteristic>
+                        <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Assault 1, Melta</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <costs>
+                    <cost name="pts" typeId="points" value="20"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+            <selectionEntryGroup name="Sponson-mounted Weapons" id="e1c7-3a24-2f98-7b7e" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="3a63-350b-003b-bae1" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="2x Multi-meltas" hidden="false" id="e40c-cb72-8cd9-ff37" page="0" collective="false">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="d02f-8723-f56a-aeeb" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Multi-melta" id="bcb6-e24c-7769-bf5b" hidden="false" targetId="8dcc4940-fc0c-92a0-2436-bb31a349db0b" type="profile"/>
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="30"/>
+                  </costs>
+                </selectionEntry>
+                <selectionEntry type="upgrade" import="true" name="2x Heavy Stubber" hidden="false" id="f923-c141-7337-d3c2" page="0" collective="false">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="a6ab-c239-0df7-acc0" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Heavy Stubber" id="6eb3-d3d4-d96b-a8ec" hidden="false" targetId="9abb0348-67fc-4a0f-8dc8-1ee53fcc83e4" type="profile"/>
+                  </infoLinks>
+                  <costs>
+                    <cost name="pts" typeId="points" value="10"/>
+                  </costs>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1d4f-15d5-481a-cea9-max"/>
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
+      <entryLinks>
+        <entryLink import="true" name="Smoke Launchers" hidden="false" id="0448-ac8d-fb0c-1711" collective="false" targetId="c23dbe20-6e87-1b1e-462e-4bd050161057" type="selectionEntry"/>
+      </entryLinks>
+      <profiles>
+        <profile name="Rogal Dorn" typeId="725a358c-765b-498c-8de5-399fc0c0725f" typeName="Vehicle" hidden="false" id="4def-266e-187a-4fd3">
+          <characteristics>
+            <characteristic name="BS" typeId="f6f92f00-8bb1-4afa-8ccb-46310b7dd5e5">3</characteristic>
+            <characteristic name="Front" typeId="8cdd4fef-d1ba-4007-992c-b6f93e86d43f">14</characteristic>
+            <characteristic name="Side" typeId="5f9a3780-eecb-4c70-be1d-e5bd06b06e9e">14</characteristic>
+            <characteristic name="Rear" typeId="0a9f33cb-0412-420a-89d2-20707c360bd2">12</characteristic>
+            <characteristic name="HP" typeId="ae95a1af-719f-4365-b951-33cd3ca9148a">4</characteristic>
+            <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Tank, Heavy</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Turret Option" id="afc2-7ec3-7896-e685" hidden="false">
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Oppressor Cannon and Co-axial Autocannon" hidden="false" id="a17c-e2f9-cb4d-362f">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f46b-5d41-e341-ed08"/>
+              </constraints>
+              <costs>
+                <cost name="pts" typeId="points" value="15"/>
+              </costs>
+              <profiles>
+                <profile name="Oppressor Cannon" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="708b-7050-2245-ad42">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">72</characteristic>
+                    <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">9</characteristic>
+                    <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">2</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1, Armourbane</characteristic>
+                  </characteristics>
+                </profile>
+                <profile name="Co-axial Autocannon" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="359b-0266-6d36-cd19">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">48</characteristic>
+                    <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">7</characteristic>
+                    <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">4</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 2, Co-axial</characteristic>
+                  </characteristics>
+                  <comment>Must be fired at same target as Oppressor Cannon. If 1 shot hits Oppressor becomes Twin-linked</comment>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Twin Battle Cannon" hidden="false" id="3676-0c5f-c125-ce5e" page="0" collective="false">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="5361-ee11-5556-93a0" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <costs>
+                <cost name="pts" typeId="points" value="0"/>
+              </costs>
+              <profiles>
+                <profile name="Twin Battle Cannon" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="eacf-c168-7e79-0063">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">72</characteristic>
+                    <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">8</characteristic>
+                    <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">3</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Ordnance 1, 5&quot; Blast, Twin-linked</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Hull-mounted Weapon" id="cc43-db32-5a80-7334" hidden="false" collective="false" import="true" defaultSelectionEntryId="8ea838fa-0d98-3f50-fc1d-9eb5e6758681">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="5c80-fd7c-8450-3e02" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="68db-5136-9c7c-2578" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Castigator gatling cannon" hidden="false" id="461d-55cb-d259-56ae">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="86e8-5aa9-2a73-2c4c"/>
+              </constraints>
+              <profiles>
+                <profile name="Castigator gatling cannon" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="9557-dd3b-98c3-fe7c">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24</characteristic>
+                    <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">4</characteristic>
+                    <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">6</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 12</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Pulverisor cannon" hidden="false" id="b762-a24b-19b0-ce26">
+              <costs>
+                <cost name="pts" typeId="points" value="15"/>
+              </costs>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f39e-009a-1d04-fa91"/>
+              </constraints>
+              <profiles>
+                <profile name="Pulverisor cannon" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon" hidden="false" id="d1cb-fd76-a529-56e7">
+                  <characteristics>
+                    <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">24</characteristic>
+                    <characteristic name="Strength" typeId="a6383362-5aa8-4ff0-b1d0-00e059fc9d45">10</characteristic>
+                    <characteristic name="AP" typeId="6abee736-f8d3-498e-97ac-a5c68445609f">1</characteristic>
+                    <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 1, 3&quot; Blast</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Upgrades" id="d8a6-4f37-20df-9297" hidden="false">
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Extra Armour" hidden="false" id="bd2a-777a-6c05-0a9c" page="0" collective="false">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="3b37-e03c-4211-70a7" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Extra Armour" id="5af4-107d-912a-f0df" hidden="false" targetId="f8b7d6ab-57de-4759-01b3-d37c7a935c83" type="profile"/>
+              </infoLinks>
+              <costs>
+                <cost name="pts" typeId="points" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Hunter-killer Missile" hidden="false" id="96c9-96dc-728a-b335" page="0" collective="false">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="4f2c-bbf0-7ebc-b375" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Hunter-killer Missile" id="57d4-7717-e3d2-5548" hidden="false" targetId="993442fa-6e0a-526d-543a-34cb27ca5e61" type="profile"/>
+              </infoLinks>
+              <costs>
+                <cost name="pts" typeId="points" value="10"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+          <entryLinks>
+            <entryLink import="true" name="Pintle-mounted Weapon" hidden="false" id="ef92-cc35-8a8a-27cc" collective="false" targetId="411c083c-4d9e-7d72-069f-4b897655e970" type="selectionEntryGroup"/>
+            <entryLink import="true" name="Plough" hidden="false" id="4343-b2a7-5f15-fa79" collective="false" targetId="a191ea88-dbf1-f24a-aa6b-09377efabced" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
     <selectionEntry type="unit" import="true" name="Hermes Light Sentinel" hidden="false" id="a68d-7674-ccfa-2e1b">
       <categoryLinks>
         <categoryLink targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" id="4935-efde-14d4-ae27" primary="true" name="Elites"/>
@@ -5030,8 +5380,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
         <categoryLink id="5e01-f118-ec7f-da9f-848a6ff2-0def-4c72-8433-ff7da70e6bc7" hidden="false" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true" name="HQ"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Hippogriff" hidden="false" id="cc9b-8529-7eca-4b54" type="selectionEntry" targetId="d43d-e7a6-e9ea-8018"/>
-    <entryLink import="true" name="Rogal Dorn" hidden="false" id="c9af-09f1-f2fa-4f76" type="selectionEntry" targetId="1a21-1a34-9ff2-fa1c"/>
   </entryLinks>
   <infoLinks>
     <infoLink id="3985c0e8-2996-3205-f35d-5c067669a64d" hidden="false" targetId="852d2433-a276-7db9-d635-062c2691cb3e" type="rule" name="Ideal Mission Commander">

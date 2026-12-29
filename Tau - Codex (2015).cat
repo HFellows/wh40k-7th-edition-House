@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="b258-5935-3f40-7af6" name="Tau Empire: Codex (2015)" revision="2014" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="b258-5935-3f40-7af6" name="Tau Empire: Codex (2015)" revision="2015" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="24a0-49b6-pubN65537" name="Codex: Tau Empire (2015), Kau&apos;yon (2015), Mont&apos;ka (2015), Imperial Armour 4: Second Edition (2012), Death From the Skies (2016)"/>
     <publication id="24a0-49b6-pubN65836" name="Mont&apos;ka"/>
@@ -5948,9 +5948,6 @@ Killing Blade: Rending until the end of the current phase.</description>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="8176-685f-700c-5ca3" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -6630,13 +6627,6 @@ Killing Blade: Rending until the end of the current phase.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="e224a425-6590-2af5-ae2d-e0fd4bdf1fda" name="Mounted Great Knarloc [FW]" publicationId="24a0-49b6-pubN79032" page="168" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="7dd0d154-4b34-7a59-e649-75a81d77b5e0" hidden="false" targetId="39c6-1f20-a156-47f4" type="rule" name="Fleet"/>
         <infoLink id="331f1edf-794d-009e-2cd6-f97e9ee855ed" hidden="false" targetId="7ecc-bc3d-6e22-63dc" type="rule" name="Move Through Cover"/>
@@ -10468,7 +10458,6 @@ Killing Blade: Rending until the end of the current phase.</description>
                   </constraints>
                   <infoLinks>
                     <infoLink id="3b36-d1de-4346-177b" hidden="false" targetId="b6466a4f-626b-798c-6e32-acee6a2cf16d" type="profile" name="Target Lock"/>
-                    <infoLink id="3ee7-5411-7dc5-6a46" hidden="false" targetId="1c72-b2a6-9ff3-8662" type="rule" name="Split Fire"/>
                   </infoLinks>
                   <costs>
                     <cost name="pts" typeId="points" value="5"/>
@@ -11742,9 +11731,6 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="14d9-5a11-a052-d570" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -12173,13 +12159,6 @@ Flank Speed: The models gains the Fleet special rule and when making a Run move,
       </costs>
     </selectionEntry>
     <selectionEntry id="d4ef3fa2-e49c-bb92-a694-1d4e8d831c64" name="XV109 Y&apos;vahra Battlesuit [FW]" publicationId="24a0-49b6-pubN132417" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="7462b778-67e9-b397-3eb7-876610a76e9f" name="XV109 - Y&apos;vahra Shas&apos;vre" hidden="false" typeId="2d6001b0-980e-46d2-bcc2-a9fc60109afd" typeName="Unit">
           <characteristics>
@@ -12695,7 +12674,6 @@ Vector Evasion: The model gains the Jink special rule, and when Thrusting or Swo
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="785c-9855-06ae-9263" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -12919,7 +12897,6 @@ Vector Evasion: The model gains the Jink special rule, and when Thrusting or Swo
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="06d4-fcf2-530d-1eaa" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -13048,7 +13025,6 @@ Vector Evasion: The model gains the Jink special rule, and when Thrusting or Swo
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="9cef-2766-1120-dcc5" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -13654,9 +13630,6 @@ Vector Evasion: The model gains the Jink special rule, and when Thrusting or Swo
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="e7d7-eb32-75c4-b137" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -13707,13 +13680,6 @@ Vector Evasion: The model gains the Jink special rule, and when Thrusting or Swo
       </costs>
     </selectionEntry>
     <selectionEntry id="30c7-d50a-37d8-3e4f" name="XV95 Ghostkeel Battlesuits" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <selectionEntries>
         <selectionEntry id="f275-a2c5-b939-cbc4" name="Bonding Knife Ritual" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
