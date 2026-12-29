@@ -484,9 +484,9 @@
         <categoryLink targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" id="3f41-5141-f81b-ffaf" primary="true" name="Troops"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="Hippogriff Squadron" hidden="false" id="a9ed-25c5-793e-dbd6" type="selectionEntry" targetId="aa0a-bbcf-31a8-cdba">
+    <entryLink import="true" name="Rogal Dorn" hidden="false" id="61aa-c43a-c6a1-f250" type="selectionEntry" targetId="1a21-1a34-9ff2-fa1c">
       <categoryLinks>
-        <categoryLink targetId="c274d0b0-5866-44bc-9810-91c136ae7438" id="90eb-ca8d-cdee-6094" primary="true" name="Fast Attack"/>
+        <categoryLink targetId="abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" id="871c-3fe4-74ae-c953" primary="true" name="Heavy Support"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
