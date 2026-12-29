@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="3f64-49b1-f712-8bfe" name="Space Wolves: Codex (2014)" revision="2037" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="3f64-49b1-f712-8bfe" name="Space Wolves: Codex (2014)" revision="2038" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="21e36b7e--pubN70615" name="Champions of Fenris"/>
     <publication id="21e36b7e--pubN70777" name="Codex: Space Wolves"/>
@@ -985,11 +985,6 @@
         <categoryLink id="7720-2f08-0f98-823c-c888f08a-6cea-4a01-8126-d374a9231554" hidden="false" targetId="c888f08a-6cea-4a01-8126-d374a9231554" primary="true" name="Lords of War"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="80e1-625a-29d0-b4f7" hidden="false" collective="false" import="true" targetId="dc21-99e2-fc82-2cdd" type="selectionEntry" name="Kill Team Specialists">
-      <categoryLinks>
-        <categoryLink id="80e1-625a-29d0-b4f7-ff36a6f3-19bf-4f48-8956-adacfd28fe74" hidden="false" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" primary="true" name="No Force Org Slot"/>
-      </categoryLinks>
-    </entryLink>
     <entryLink id="3370-f25b-40f6-9516" hidden="false" collective="false" import="true" targetId="411f-34a8-d5d8-a0ed" type="selectionEntry" name="Psychic Powers">
       <categoryLinks>
         <categoryLink id="3370-f25b-40f6-9516-ff36a6f3-19bf-4f48-8956-adacfd28fe74" hidden="false" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" primary="true" name="No Force Org Slot"/>
@@ -1791,13 +1786,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="73fa989d-171c-0f61-78ec-cc9ba0f78553" name="Arjac Rockfist, Grimnar&apos;s Champion" publicationId="21e36b7e--pubN70777" page="70" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="maxInRoster" type="max"/>
@@ -2511,13 +2499,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="e8c2c7fe-ab95-4860-b703-10c5fa832693" name="Dreadnought" publicationId="21e36b7e--pubN70777" page="66" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="e8c2c7fe-ab95-4860-b703-10c5fa832693-638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" name="Elites"/>
       </categoryLinks>
@@ -2868,11 +2849,6 @@
         <modifier type="set" field="points" value="0">
           <conditions>
             <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b465-8f76-111c-4aa2" type="instanceOf"/>
-          </conditions>
-        </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -4108,13 +4084,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="5b96-9766-6096-d837" name="Iron Priest (old)" publicationId="21e36b7e--pubN70777" page="62" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="339d-bf14-d79f-c8f8" hidden="false" targetId="2e56-6b02-4343-0e40" type="rule" name="And They Shall Know No Fear"/>
         <infoLink id="7a77-69f0-96ed-e0ad" hidden="false" targetId="e15d-1437-cfb2-b8dd" type="rule" name="Acute Senses"/>
@@ -5246,13 +5215,6 @@
           </constraints>
           <selectionEntries>
             <selectionEntry id="9f003a05-8d05-410a-b6da-77a78cb9bb59" name="Terminator Armour" page="0" hidden="false" collective="false" import="true" type="upgrade">
-              <modifiers>
-                <modifier type="set" field="hidden" value="true">
-                  <conditions>
-                    <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-                  </conditions>
-                </modifier>
-              </modifiers>
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
               </constraints>
@@ -5299,7 +5261,6 @@
         <infoLink id="8de3080a-fe4a-69a9-3518-c24a037fda25" hidden="false" targetId="e15d-1437-cfb2-b8dd" type="rule" name="Acute Senses"/>
         <infoLink id="8f0d1f51-e786-446a-3075-01679aaa62f3" hidden="false" targetId="2e56-6b02-4343-0e40" type="rule" name="And They Shall Know No Fear"/>
         <infoLink id="6df4c7d9-5153-db8f-3cde-66a7145a003e" hidden="false" targetId="41fe-9e25-f4a8-095b" type="rule" name="Counter-attack"/>
-        <infoLink id="efd4f915-c69e-0598-f806-c87c47cca9d7" hidden="false" targetId="1c72-b2a6-9ff3-8662" type="rule" name="Split Fire"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="47c5ec4c-76be-4b5e-a1a2-cead404ad7cf-abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" hidden="false" targetId="abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" primary="true" name="Heavy Support"/>
@@ -5990,13 +5951,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="e5e9e3ff-a78b-721c-7ec9-f92745577bc0" name="Murderfang, the Curseborn" publicationId="21e36b7e--pubN70777" page="67" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="maxInRoster" type="max"/>
       </constraints>
@@ -7803,13 +7757,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="5352e828-66c4-837a-3d88-606e87be25f2" name="Stormwolf" publicationId="21e36b7e--pubN70777" page="75" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="499b38d8-0196-d559-1246-f5e5489122b3" hidden="false" targetId="89fa83a7-de52-7807-32c6-b3fe45f2ae58" type="profile" name="Stormwolf"/>
         <infoLink id="783a8a8f-b2d5-1504-8706-337c8c4e8740" hidden="false" targetId="8024-df0a-ec75-95c0" type="rule" name="Assault Vehicle"/>
@@ -7892,13 +7839,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="df0b-6b5c-856b-ab20" name="Stormwolf Flyer Wing" publicationId="21e36b7e--pubN74238" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="c0bf-7ab1-d018-a2a6" hidden="false" targetId="eb48-0c21-ebfb-bd70" type="rule" name="Wing Leader (Space Wolves)"/>
       </infoLinks>
@@ -8892,13 +8832,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="cfc6fd36-2d37-0ca0-5873-3387b1f4ad74" name="The Fierce-Eye&apos;s Wolf Guard" publicationId="21e36b7e--pubN82410" page="19" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="maxInRoster" type="max"/>
@@ -10014,22 +9947,8 @@
         </infoLink>
         <infoLink id="cd4fcb95-12e9-bcd2-93c6-bd53370e02d5" hidden="false" targetId="fae59646-63c3-2c2c-610f-882a7f6eaf00" type="rule" name="Space Wolf Tactical Objectives"/>
         <infoLink id="eb845ff7-df1e-ea2e-b823-350a9042856a" hidden="false" targetId="c9d28c63-1a53-8878-f2a2-146ed01dc705" type="rule" name="Warlord Trait: Planetstrike Attacker">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
         <infoLink id="1d475a7c-ab1d-1d2c-ced8-8649e43f9b72" hidden="false" targetId="7fd4900f-cbd2-08dc-6966-d4fcfd445a28" type="rule" name="Warlord Trait: Planetstrike Defender">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
       </infoLinks>
       <costs>
@@ -10993,13 +10912,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="b644a899-4226-4b28-a533-6a648bf93e46" name="Wolf Guard Terminators" publicationId="21e36b7e--pubN70777" page="68" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="77576e23-52fa-96d0-c1f5-c48c49b3ec29" hidden="false" targetId="41fe-9e25-f4a8-095b" type="rule" name="Counter-attack"/>
         <infoLink id="198f31dd-d360-6ee4-a62d-4d889c5e0d1f" hidden="false" targetId="e15d-1437-cfb2-b8dd" type="rule" name="Acute Senses"/>
@@ -13957,13 +13869,6 @@ Models in affected units add 1 to their Attack characteristic.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="00ac035a-7b5e-f899-5d3a-19b9f216c4fa" name="Caestus Assault Ram (FW)" publicationId="21e36b7e--pubN79165" page="144" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="c13567ac-f58c-88bb-848c-ab2f6ca27a39" hidden="false" targetId="6fc3-10c7-ad0f-4b3a" type="rule" name="Supersonic"/>
         <infoLink id="8ceeea5c-5a1d-0f73-f6f4-41362d6662a1" hidden="false" targetId="8024-df0a-ec75-95c0" type="rule" name="Assault Vehicle"/>
@@ -15455,13 +15360,6 @@ If a model with this special rule charges a building or vehicle, the hit is reso
       </costs>
     </selectionEntry>
     <selectionEntry id="1c5d19fb-b42f-25b2-9654-f8e22a8ead1f" name="Land Raider Prometheus (FW)" publicationId="21e36b7e--pubN79165" page="59" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="d3092b72-513f-514e-f15b-f84c5ff84f53" hidden="false" targetId="8024-df0a-ec75-95c0" type="rule" name="Assault Vehicle"/>
         <infoLink id="b0a67c66-248a-ea5b-5aaf-0117210a490e" hidden="false" targetId="528d-4089-aaeb-bc3c" type="rule" name="Power of the Machine Spirit"/>
@@ -16707,13 +16605,6 @@ If a model with this special rule charges a building or vehicle, the hit is reso
       </costs>
     </selectionEntry>
     <selectionEntry id="72514e9a-cc55-1961-2a01-b0bb55162888" name="Siege Dreadnought (FW)" publicationId="21e36b7e--pubN79165" page="171" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="651eaaf3-5d29-4806-e43c-22ea634e2e15" hidden="false" targetId="8b8eceeb-bac9-00da-c0d6-fed1e92f0aa8" type="profile" name="Siege Dreadnought"/>
         <infoLink id="ccec9bc1-5ada-29bd-01f6-9d4a11f0901b" hidden="false" targetId="f5d4f1dd-c724-6dfc-3638-3b732cc85c21" type="rule" name="Wrecker (Cities of Death)"/>
@@ -17177,13 +17068,6 @@ If a model with this special rule charges a building or vehicle, the hit is reso
       </costs>
     </selectionEntry>
     <selectionEntry id="4d5a13cd-2f93-38ca-b29a-1a80d5c71ef7" name="Space Wolves Contemptor Dreadnought (FW)" publicationId="21e36b7e--pubN108746" page="19" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="5d188f1d-649a-0827-df64-77432e166ab9" hidden="false" targetId="39c6-1f20-a156-47f4" type="rule" name="Fleet"/>
         <infoLink id="ea0fd6b4-0ea6-0a43-45e8-4569a0a915ca" hidden="false" targetId="912ad5e7-6dcc-a3a2-a7c3-f862bf447d90" type="profile" name="SW Contemptor Pattern Dreadnought"/>
@@ -17806,7 +17690,6 @@ If a model with this special rule charges a building or vehicle, the hit is reso
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
               </constraints>
               <infoLinks>
-                <infoLink id="703a-c845-4d44-82bf" hidden="false" targetId="1c72-b2a6-9ff3-8662" type="rule" name="Split Fire"/>
                 <infoLink id="e238-4005-72a7-58d0" hidden="false" targetId="52cde29f-4bc2-bf02-4d89-92a7a7a0640c" type="profile" name="Hyperios Platform"/>
               </infoLinks>
               <costs>
@@ -18641,21 +18524,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="850"/>
-      </costs>
-    </selectionEntry>
-    <selectionEntry id="dc21-99e2-fc82-2cdd" name="Kill Team Specialists" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="notInstanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
-      <entryLinks>
-        <entryLink id="1b4f-79cc-d83b-95c7" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
-      <costs>
-        <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="411f-34a8-d5d8-a0ed" name="Psychic Powers" hidden="false" collective="false" import="true" type="upgrade">

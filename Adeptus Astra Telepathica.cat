@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="953c-ed1a-df88-8f8a" name="Adeptus Astra Telepathica" revision="2005" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="953c-ed1a-df88-8f8a" name="Adeptus Astra Telepathica" revision="2006" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="416c-2473-pubN66032" name="Codex: Astra Militarum"/>
     <publication id="416c-2473-pubN68518" name="Warhammer 40k rulebook"/>
@@ -226,7 +226,6 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="e621-3745-37b1-337c" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="16c8-f63b-2b3a-30da" name="Discipline: Biomancy" hidden="false" collective="false" import="true" targetId="7b9c-cc71-5fb2-f287" type="selectionEntry"/>
         <entryLink id="aff0-6a08-994f-974e" name="Discipline: Divination" hidden="false" collective="false" import="true" targetId="aec7-f89f-3f7c-596b" type="selectionEntry"/>
         <entryLink id="6d63-88cb-ce48-3296" name="Discipline: Pyromancy" hidden="false" collective="false" import="true" targetId="94c0-771b-4dc2-a9a9" type="selectionEntry"/>
@@ -325,7 +324,6 @@
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
-        <entryLink id="b056-deba-e9e5-c192" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="9500-6b77-1779-523c" name="Discipline: Biomancy" hidden="false" collective="false" import="true" targetId="7b9c-cc71-5fb2-f287" type="selectionEntry"/>
         <entryLink id="80b2-1288-5352-75c7" name="Discipline: Divination" hidden="false" collective="false" import="true" targetId="aec7-f89f-3f7c-596b" type="selectionEntry"/>
         <entryLink id="22c3-82bd-6502-69e1" name="Discipline: Pyromancy" hidden="false" collective="false" import="true" targetId="94c0-771b-4dc2-a9a9" type="selectionEntry"/>

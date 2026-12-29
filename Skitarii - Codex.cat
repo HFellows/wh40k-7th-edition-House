@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="d2b5-4d19-d6fe-67b3" name="Skitarii: Codex (2015)" revision="2014" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" hidden="true" type="catalogue">
+<catalogue id="d2b5-4d19-d6fe-67b3" name="Skitarii: Codex (2015)" revision="2015" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" hidden="true" type="catalogue">
   <publications>
     <publication id="2301-1cab-pubN65537" name="Codex: Skitarii"/>
     <publication id="2301-1cab-pubN66152" name="Fall of Cadia"/>
@@ -1886,7 +1886,6 @@ Until the start of your next turn, all friendly models with the Doctrina Imperat
       <entryLinks>
         <entryLink id="c64e-86d7-0c5a-5709" hidden="false" collective="false" import="true" targetId="20da-2c57-b963-6aa7" type="selectionEntry" name="Sicarian Ruststalker"/>
         <entryLink id="de59-0ac0-0946-c29c" hidden="false" collective="false" import="true" targetId="73bb-e20c-3665-4bf2" type="selectionEntry" name="Sicarian Battle Armour"/>
-        <entryLink id="ae9e-25c5-fb0d-8451" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
         <entryLink id="0d64-89fe-acaa-8d44" name="Elite" hidden="false" collective="false" import="true" targetId="c6e2-f98a-521e-3114" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="hidden" value="false">
@@ -1949,7 +1948,6 @@ Until the start of your next turn, all friendly models with the Doctrina Imperat
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="aa46-1584-88dc-7e8c" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
         <entryLink id="76b6-03da-9a3d-18f8" name="Troops" hidden="false" collective="false" import="true" targetId="4a94-2847-e6c2-df4c" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="8344-bcde-484b-e31a" value="4">
@@ -1994,7 +1992,6 @@ Until the start of your next turn, all friendly models with the Doctrina Imperat
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="9ce1-9897-5916-babb" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
         <entryLink id="976d-b759-289e-2e26" name="Troops" hidden="false" collective="false" import="true" targetId="4a94-2847-e6c2-df4c" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="dae8-820f-09f7-e2e2" value="4">
@@ -2524,7 +2521,6 @@ Until the start of your next turn, all friendly models with the Doctrina Imperat
       <entryLinks>
         <entryLink id="7104-4244-b3f3-3afd" hidden="false" collective="false" import="true" targetId="73bb-e20c-3665-4bf2" type="selectionEntry" name="Sicarian Battle Armour"/>
         <entryLink id="a8f9-cb44-ac12-c89f" name="Sicarian Infiltrator" hidden="false" collective="false" import="true" targetId="aee7-e19f-4611-c842" type="selectionEntry"/>
-        <entryLink id="27e4-55ab-5b06-36e6" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
         <entryLink id="301c-8eb9-5be9-cc21" name="Elite" hidden="false" collective="false" import="true" targetId="c6e2-f98a-521e-3114" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="hidden" value="false">

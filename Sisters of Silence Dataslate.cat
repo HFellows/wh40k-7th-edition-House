@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="6655-04c2-41b0-35ee" name="Sisters of Silence: Codex (2017)" revision="2013" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="6655-04c2-41b0-35ee" name="Sisters of Silence: Codex (2017)" revision="2014" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="34df-c088-pubN65797" name="Burning of Prospero: Datasheet"/>
     <publication id="34df-c088-pubN67565" name="Codex: Space Marines"/>
@@ -117,7 +117,6 @@ The Psychic Abomination special rule does not apply whilst the unit with this sp
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
-        <entryLink id="09e3-7750-4584-823b" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
         <entryLink id="01b8-2907-6e8f-0ff8" name="Null-Maiden Rhino" hidden="false" collective="false" import="true" targetId="d233-0d52-7b70-1fdd" type="selectionEntry">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d5a9-4150-cd1f-7d6b" type="max"/>
@@ -261,7 +260,6 @@ The Psychic Abomination special rule does not apply whilst the unit with this sp
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
-        <entryLink id="7cfc-1c00-23db-24a3" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
         <entryLink id="d3d8-6573-5b38-1dde" name="Null-Maiden Rhino" hidden="false" collective="false" import="true" targetId="d233-0d52-7b70-1fdd" type="selectionEntry">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="91a9-89f1-6c36-4f3d" type="max"/>
@@ -339,7 +337,6 @@ The Psychic Abomination special rule does not apply whilst the unit with this sp
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
-        <entryLink id="74f3-6d59-01c3-668e" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
         <entryLink id="cbf7-1191-25fc-91db" name="Null-Maiden Rhino" hidden="false" collective="false" import="true" targetId="d233-0d52-7b70-1fdd" type="selectionEntry">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2735-70bb-f549-3723" type="max"/>

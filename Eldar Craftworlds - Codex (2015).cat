@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="1c1b-09d5-3f3e-cc02" name="Eldar Craftworlds" revision="2030" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="1c1b-09d5-3f3e-cc02" name="Eldar Craftworlds" revision="2031" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="555e-9663-pubN65537" name="Codex: Eldar Craftworlds (2015), Imperial Armour 11: Second Edition (2015), Death From the Skies (2016)"/>
     <publication id="555e-9663-pubN65589" name="Imperial Armour 11: Doom of Mymeara"/>
@@ -10549,7 +10549,7 @@ Deliverance (1 warp charge): This is a Blessing which targets a single friendly 
             </selectionEntry>
             <selectionEntry type="model" import="true" name="Storm Guardian w/ Flamer" hidden="false" id="a5f3-5750-1564-dc8c" collective="false">
               <modifiers>
-                <modifier type="decrement" value="1" field="7819-6059-3c33-5f38">
+                <modifier type="decrement" value="1" field="0895-3909-50f4-2ce7">
                   <repeats>
                     <repeat value="1" repeats="1" field="selections" scope="623f-0a83-272b-d418" childId="77d0-711c-4509-d587" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                   </repeats>
@@ -10614,7 +10614,7 @@ Deliverance (1 warp charge): This is a Blessing which targets a single friendly 
             </selectionEntry>
             <selectionEntry type="model" import="true" name="Storm Guardian w/ Fusion Gun" hidden="false" id="77d0-711c-4509-d587" collective="false">
               <modifiers>
-                <modifier type="decrement" value="1" field="7819-6059-3c33-5f38">
+                <modifier type="decrement" value="1" field="2aaf-e889-62f8-110b">
                   <repeats>
                     <repeat value="1" repeats="1" field="selections" scope="623f-0a83-272b-d418" childId="a5f3-5750-1564-dc8c" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                   </repeats>

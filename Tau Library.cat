@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="true" id="9df5-1266-3344-f1f7" name="Tau Library" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="7" revision="3" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="true" id="9df5-1266-3344-f1f7" name="Tau Library" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="7" revision="4" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <sharedSelectionEntries>
     <selectionEntry type="unit" import="true" name="Drones" hidden="false" id="7a52-a680-ae2e-21f8" collective="false">
       <infoLinks>
@@ -9,7 +9,7 @@
         <categoryLink name="Fast Attack" hidden="false" id="0047-20ae-026b-93dd" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Drones - at least 4" id="a3cf-5e89-6814-3f13" hidden="false" collective="false" import="true" defaultSelectionEntryId="0fa452ff-795b-e8da-d540-8f5806b5fffd">
+        <selectionEntryGroup name="Drones - at least 4" id="a3cf-5e89-6814-3f13" hidden="false" collective="false" import="true" defaultSelectionEntryId="09ad-266b-756c-dc9a">
           <constraints>
             <constraint type="min" value="4" field="selections" scope="parent" shared="false" id="8234-2b13-6d6a-f0c9" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="12" field="selections" scope="parent" shared="false" id="12bb-adc5-6a2e-402f" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -63,7 +63,7 @@
         </profile>
       </profiles>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Weapon" id="df8c-d9f1-ef3a-dca4" hidden="false" collective="false" import="true" defaultSelectionEntryId="dbcd-e319-e601-3802">
+        <selectionEntryGroup name="Weapon" id="df8c-d9f1-ef3a-dca4" hidden="false" collective="false" import="true" defaultSelectionEntryId="7808-da6b-4cb8-81ed">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="f804-faa1-999e-15f8" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="744c-f5ab-441a-3b02" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -505,7 +505,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Kroot - 4 to 8" id="9855-d185-5d08-26ac" hidden="false" collective="false" import="true" defaultSelectionEntryId="8f58f9d3-68d2-4752-0ace-c1b76e3daa7b">
+        <selectionEntryGroup name="Kroot - 4 to 8" id="9855-d185-5d08-26ac" hidden="false" collective="false" import="true" defaultSelectionEntryId="30df-8ea2-04a2-8daf">
           <constraints>
             <constraint type="min" value="4" field="selections" scope="parent" shared="false" id="3eab-ae58-c763-37b8" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="8" field="selections" scope="parent" shared="false" id="daf8-d361-9e8e-9c06" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -530,7 +530,7 @@
                 <infoLink name="Shaper" id="b423-74b7-bebf-acf9" hidden="false" targetId="2ec9-e8dd-eb56-6ad3" type="profile"/>
               </infoLinks>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Weapon" id="1a09-1a68-3cf3-e5a8" hidden="false" collective="false" import="true" defaultSelectionEntryId="5a929f4d-665c-d77c-a19a-160ba274f6fa">
+                <selectionEntryGroup name="Weapon" id="1a09-1a68-3cf3-e5a8" hidden="false" collective="false" import="true" defaultSelectionEntryId="dbf2-4932-0c72-3393">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="f1be-71fd-efdc-1c70" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="a88e-afef-1192-650b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -608,7 +608,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Gue&apos;vesa" id="32d1-fc7d-e5fd-5eea" hidden="false" collective="false" import="true" defaultSelectionEntryId="0bb0-36e1-b4f3-706a">
+        <selectionEntryGroup name="Gue&apos;vesa" id="32d1-fc7d-e5fd-5eea" hidden="false" collective="false" import="true" defaultSelectionEntryId="bb87-a3c6-e93e-f663">
           <constraints>
             <constraint type="min" value="6" field="selections" scope="parent" shared="false" id="aa45-a897-e6d3-e0a4" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="12" field="selections" scope="parent" shared="false" id="d9b7-ca13-ce3b-6348" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -739,7 +739,7 @@
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Weapon" id="8031-e01a-1203-b603" hidden="false" collective="false" import="true" defaultSelectionEntryId="30b4-d64e-74fb-5153">
+                <selectionEntryGroup name="Weapon" id="8031-e01a-1203-b603" hidden="false" collective="false" import="true" defaultSelectionEntryId="74c3-cda1-f8b6-d8e3">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="c684-a055-d65a-982e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="7731-d706-7818-007d" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -796,7 +796,7 @@
         <categoryLink name="Heavy Support" hidden="false" id="ac07-c4c6-6a2f-714b" targetId="abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Drones" id="3ec7-52bb-7d29-baee" hidden="false" collective="false" import="true" defaultSelectionEntryId="5171e0d0-2fb4-3048-dca2-be4c2e660949">
+        <selectionEntryGroup name="Drones" id="3ec7-52bb-7d29-baee" hidden="false" collective="false" import="true" defaultSelectionEntryId="7352-03dc-aa54-3580">
           <constraints>
             <constraint type="min" value="2" field="selections" scope="parent" shared="false" id="aa12-f494-2963-dfc0" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="6" field="selections" scope="parent" shared="false" id="c19c-b619-500e-8e8c" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -908,7 +908,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Kroot - 10 to 20" id="a608-0abe-bcb5-42a7" hidden="false" collective="false" import="true" defaultSelectionEntryId="a14b-f402-5797-269c">
+        <selectionEntryGroup name="Kroot - 10 to 20" id="a608-0abe-bcb5-42a7" hidden="false" collective="false" import="true" defaultSelectionEntryId="fdce-a022-8fdd-1b6b">
           <constraints>
             <constraint type="min" value="10" field="selections" scope="parent" shared="false" id="a99b-d242-1eb9-01ab" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="20" field="selections" scope="parent" shared="false" id="5040-983b-c0c3-f189" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -1063,7 +1063,7 @@
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="KV128 Stormsurges" hidden="false" id="3bf2-3c26-6cf8-d5dc" collective="false">
       <selectionEntryGroups>
-        <selectionEntryGroup name="Members - up to 3" id="1326-8c0d-82fe-422d" hidden="false" collective="false" import="true" defaultSelectionEntryId="729c-3029-bc53-dc08">
+        <selectionEntryGroup name="Members - up to 3" id="1326-8c0d-82fe-422d" hidden="false" collective="false" import="true" defaultSelectionEntryId="a873-c1be-aa0a-5ec2">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="dd5b-9d60-5aa8-9066" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="7c29-3798-66fe-be79" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -1148,7 +1148,7 @@
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Main Weapon - 1 required" id="47de-98cb-c9f6-c1f3" hidden="false" collective="false" import="true" defaultSelectionEntryId="38f8-93d9-f39f-5811">
+                <selectionEntryGroup name="Main Weapon - 1 required" id="47de-98cb-c9f6-c1f3" hidden="false" collective="false" import="true" defaultSelectionEntryId="3657-0457-775f-7c0f">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="1f87-c24d-552f-9f33" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="d0ab-1090-f3fa-74e4" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -1180,7 +1180,7 @@
                     </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
-                <selectionEntryGroup name="Defensive Weapon System - 1 required" id="276c-f10c-d5ad-b48c" hidden="false" collective="false" import="true" defaultSelectionEntryId="2950-b533-a8aa-1770">
+                <selectionEntryGroup name="Defensive Weapon System - 1 required" id="276c-f10c-d5ad-b48c" hidden="false" collective="false" import="true" defaultSelectionEntryId="2a6f-a6e3-15d6-85b9">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="a75b-c7a7-1a4f-47eb" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="0c55-9ab5-9a0e-ebf7" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -1393,7 +1393,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arm Weapon Systems - 2 required" id="0df0-f4f3-4196-650e" hidden="false" collective="false" import="true" defaultSelectionEntryId="4920-fa5b-2646-1510">
+        <selectionEntryGroup name="Arm Weapon Systems - 2 required" id="0df0-f4f3-4196-650e" hidden="false" collective="false" import="true" defaultSelectionEntryId="f9b1-32cb-e6a4-0ca4">
           <constraints>
             <constraint type="min" value="2" field="selections" scope="parent" shared="false" id="b32f-d62b-ba70-42db" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="2" field="selections" scope="parent" shared="false" id="d709-5e52-3f8b-1e4a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -1439,7 +1439,7 @@
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Main Weapon System - 1 required" id="ebd1-cf40-bfef-25d6" hidden="false" collective="false" import="true" defaultSelectionEntryId="0a54-7ddd-43d0-5ee0">
+        <selectionEntryGroup name="Main Weapon System - 1 required" id="ebd1-cf40-bfef-25d6" hidden="false" collective="false" import="true" defaultSelectionEntryId="d38a-096e-949b-679b">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="0bc7-b7fc-4e86-6070" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="9072-0001-325a-17bb" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2378,7 +2378,7 @@
                 <repeat value="1" repeats="1" field="selections" scope="af01-136b-628f-3643" childId="64f3-71b6-e018-ccd7" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </repeats>
             </modifier>
-            <modifier type="set" value="1" field="c0b9-0418-1ff0-0347">
+            <modifier type="set" value="1" field="0d1c-2fb9-d52f-df50">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="1b69-35ca-cb38-e608" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
@@ -2397,7 +2397,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Pathfinders - up to 10" id="64f3-71b6-e018-ccd7" hidden="false" collective="false" import="true" defaultSelectionEntryId="039e387a-cd36-ab28-e29f-b1ef15c25e79">
+        <selectionEntryGroup name="Pathfinders - up to 10" id="64f3-71b6-e018-ccd7" hidden="false" collective="false" import="true" defaultSelectionEntryId="b268-08a0-b12b-3062">
           <constraints>
             <constraint type="min" value="4" field="selections" scope="parent" shared="false" id="1dc3-5dc4-02f0-3e3c" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="10" field="selections" scope="parent" shared="false" id="8081-ca91-9cb8-2e07" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2450,7 +2450,7 @@
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Weapon" id="ab13-f2b2-1791-a8f1" hidden="false" collective="false" import="true" defaultSelectionEntryId="b6ae2c48-936d-f927-82ee-379c4463447a">
+                <selectionEntryGroup name="Weapon" id="ab13-f2b2-1791-a8f1" hidden="false" collective="false" import="true" defaultSelectionEntryId="3906-3e26-de95-83aa">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="ae27-6926-5a8d-314e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="dbfb-f614-ae84-f15f" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2634,7 +2634,7 @@
         <entryLink import="true" name="TY7 Devilfish" hidden="false" id="8d6f-290c-d696-a476" collective="false" targetId="988c-3463-54e1-5c7e" type="selectionEntry"/>
         <entryLink import="true" name="Drones - up to 2 (requires Shas&apos;ui)" hidden="false" id="afad-7fc8-d3a5-ced9" collective="false" targetId="460c-7dbc-2340-4847" type="selectionEntryGroup">
           <modifiers>
-            <modifier type="set" value="2" field="9219-a666-a55c-a314">
+            <modifier type="set" value="2" field="6265-88e8-a463-9181">
               <conditions>
                 <condition type="equalTo" value="1" field="selections" scope="af01-136b-628f-3643" childId="f573-6790-fd38-2fef" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
@@ -2823,7 +2823,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Recon Drones" id="74b5-cdf5-5e2c-2037" hidden="false" collective="false" import="true" defaultSelectionEntryId="c125-3cc2-0a3d-51a2">
+        <selectionEntryGroup name="Recon Drones" id="74b5-cdf5-5e2c-2037" hidden="false" collective="false" import="true" defaultSelectionEntryId="f1c6-fe3f-05c4-52ea">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="d945-f968-b6b7-ab45" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="6334-18e6-59fb-851b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2836,7 +2836,7 @@
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Pulse Accelerator Drone" id="db80-46b6-b80b-3a4c" hidden="false" collective="false" import="true" defaultSelectionEntryId="e042-c06f-6e05-ceb9">
+        <selectionEntryGroup name="Pulse Accelerator Drone" id="db80-46b6-b80b-3a4c" hidden="false" collective="false" import="true" defaultSelectionEntryId="2779-4318-29b7-bd3f">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="3505-89d8-018e-680a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="62e8-0cec-3e0e-fd7e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2849,7 +2849,7 @@
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Grav-inhibitor Drone" id="f819-d08d-0997-cbfb" hidden="false" collective="false" import="true" defaultSelectionEntryId="b97f-394e-94c3-b34b">
+        <selectionEntryGroup name="Grav-inhibitor Drone" id="f819-d08d-0997-cbfb" hidden="false" collective="false" import="true" defaultSelectionEntryId="9c8e-5cb2-7346-8b0c">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="ed26-ae2e-51fd-45be" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="eef0-05da-7010-6fd0" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2894,7 +2894,7 @@
             </selectionEntry>
           </selectionEntries>
           <selectionEntryGroups>
-            <selectionEntryGroup name="Weapon" id="465d-f5a9-7dc7-a51f" hidden="false" collective="false" import="true" defaultSelectionEntryId="03c7e83d-aacd-8316-286f-eb1365695fee">
+            <selectionEntryGroup name="Weapon" id="465d-f5a9-7dc7-a51f" hidden="false" collective="false" import="true" defaultSelectionEntryId="ed3d-5973-f96f-e4e0">
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="b6be-8fc7-1432-0ed2" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="4079-2fb9-7428-a288" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3205,7 +3205,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Drones - up to 9" id="5448-f1f9-d3e6-1b47" hidden="false" collective="false" import="true" defaultSelectionEntryId="d05f-8e87-db17-e1cf">
+        <selectionEntryGroup name="Drones - up to 9" id="5448-f1f9-d3e6-1b47" hidden="false" collective="false" import="true" defaultSelectionEntryId="1ff2-45e8-b597-e823">
           <constraints>
             <constraint type="min" value="3" field="selections" scope="parent" shared="false" id="03c8-7d48-a775-e9d0" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="9" field="selections" scope="parent" shared="false" id="1811-0ddb-12cc-9582" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3326,7 +3326,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Drone" id="2383-1e7b-4f0a-da0f" hidden="false" collective="false" import="true" defaultSelectionEntryId="8795-0bab-5a19-02c2">
+        <selectionEntryGroup name="Drone" id="2383-1e7b-4f0a-da0f" hidden="false" collective="false" import="true" defaultSelectionEntryId="1279-71e8-abe2-c46f">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="ae7a-d92c-cb48-24de" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="7a2b-7f87-8ba7-278b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3389,7 +3389,7 @@
                 <repeat value="1" repeats="1" field="selections" scope="c8be-c078-3019-ee24" childId="b699-4c59-bea1-e33f" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </repeats>
             </modifier>
-            <modifier type="set" value="1" field="c0b9-0418-1ff0-0347">
+            <modifier type="set" value="1" field="30f8-c68a-4a27-a2c7">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="1b69-35ca-cb38-e608" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
@@ -3408,7 +3408,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Fire Warriors - up to 12" id="b699-4c59-bea1-e33f" hidden="false" collective="false" import="true" defaultSelectionEntryId="f5068b4e-6d6e-ee03-5c4b-cf0f9d76bf88">
+        <selectionEntryGroup name="Fire Warriors - up to 12" id="b699-4c59-bea1-e33f" hidden="false" collective="false" import="true" defaultSelectionEntryId="f245-62ec-4498-b6e4">
           <constraints>
             <constraint type="min" value="5" field="selections" scope="parent" shared="false" id="eec2-494f-1aba-4a8c" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="12" field="selections" scope="parent" shared="false" id="7dee-b5a9-2694-b849" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3445,7 +3445,7 @@
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Weapon" id="8e7b-9cff-3b77-f6a5" hidden="false" collective="false" import="true" defaultSelectionEntryId="5db26e47-be81-b444-5969-d216643ef762">
+                <selectionEntryGroup name="Weapon" id="8e7b-9cff-3b77-f6a5" hidden="false" collective="false" import="true" defaultSelectionEntryId="3f92-46a9-0ad5-24e3">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="e191-9a9d-fa92-0532" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="6399-38ea-7086-4bdf" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3574,7 +3574,7 @@
         <entryLink import="true" name="DS8 Tactical Support Turret" hidden="false" id="4f77-a4e8-2312-6ee4" collective="false" targetId="aaa1-2ff2-34eb-4e90" type="selectionEntry"/>
         <entryLink import="true" name="Drones - up to 2 (requires Shas&apos;ui)" hidden="false" id="fa38-f733-b258-c188" collective="false" targetId="460c-7dbc-2340-4847" type="selectionEntryGroup">
           <modifiers>
-            <modifier type="set" value="2" field="9219-a666-a55c-a314">
+            <modifier type="set" value="2" field="6265-88e8-a463-9181">
               <conditions>
                 <condition type="equalTo" value="1" field="selections" scope="c8be-c078-3019-ee24" childId="9f10-ffdf-a8fc-1162" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
@@ -3695,7 +3695,7 @@
         </rule>
       </rules>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Shieldlines - 4 required" id="735e-7363-d988-79eb" hidden="false" collective="false" import="true" defaultSelectionEntryId="1bb9-ecd5-b011-53dd">
+        <selectionEntryGroup name="Shieldlines - 4 required" id="735e-7363-d988-79eb" hidden="false" collective="false" import="true" defaultSelectionEntryId="63da-b69a-efa3-936c">
           <constraints>
             <constraint type="min" value="4" field="selections" scope="parent" shared="false" id="662e-2cfd-0fa1-2729" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="4" field="selections" scope="parent" shared="false" id="d152-58b3-02f9-1440" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3742,7 +3742,7 @@
         <infoLink name="Mobile Defence Position" id="f6cd-e163-e165-0723" hidden="false" targetId="83e6-4493-2c5d-8d05" type="rule"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Drones - 4 required" id="1932-b2f0-901d-5bc0" hidden="false" collective="false" import="true" defaultSelectionEntryId="a03b-7a15-8d2d-46ed">
+        <selectionEntryGroup name="Drones - 4 required" id="1932-b2f0-901d-5bc0" hidden="false" collective="false" import="true" defaultSelectionEntryId="b2ba-5b1d-ee6c-e142">
           <constraints>
             <constraint type="min" value="4" field="selections" scope="parent" shared="false" id="6dd7-8a58-869f-2a2b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="4" field="selections" scope="parent" shared="false" id="7829-5237-eb9e-b089" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3777,7 +3777,7 @@
         </rule>
       </rules>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Gun Emplacements - 3 required" id="d82a-4a65-bd97-fa70" hidden="false" collective="false" import="true" defaultSelectionEntryId="1cb7-cf92-6dc0-0ead">
+        <selectionEntryGroup name="Gun Emplacements - 3 required" id="d82a-4a65-bd97-fa70" hidden="false" collective="false" import="true" defaultSelectionEntryId="5328-4d6a-bd21-ff20">
           <constraints>
             <constraint type="min" value="3" field="selections" scope="parent" shared="false" id="01ba-3f2e-ecc3-f706" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="203b-1c89-184f-8219" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3843,7 +3843,7 @@
         </rule>
       </rules>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Shieldlines - at least 2" id="c14a-e0d9-2704-a4ea" hidden="false" collective="false" import="true" defaultSelectionEntryId="5981-1b20-f6bd-90ae">
+        <selectionEntryGroup name="Shieldlines - at least 2" id="c14a-e0d9-2704-a4ea" hidden="false" collective="false" import="true" defaultSelectionEntryId="ecd1-cfa9-688a-5364">
           <constraints>
             <constraint type="min" value="2" field="selections" scope="parent" shared="false" id="d647-047f-7354-01ea" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
@@ -3851,7 +3851,7 @@
             <entryLink import="true" name="Tidewall Shieldline" hidden="false" id="ecd1-cfa9-688a-5364" collective="false" targetId="e815-7ddd-3c8f-cbc8" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Gunrigs - 1 to 2" id="f2b4-4caa-4701-9d7a" hidden="false" collective="false" import="true" defaultSelectionEntryId="0deb-7729-bb02-3543">
+        <selectionEntryGroup name="Gunrigs - 1 to 2" id="f2b4-4caa-4701-9d7a" hidden="false" collective="false" import="true" defaultSelectionEntryId="4ea0-cf20-304c-4ddd">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="63f9-d7ce-c21f-4fac" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="2" field="selections" scope="parent" shared="false" id="e3a6-e38e-ef6a-aacf" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3860,7 +3860,7 @@
             <entryLink import="true" name="Tidewall Gunrig" hidden="false" id="4ea0-cf20-304c-4ddd" collective="false" targetId="70f0-fae3-1f86-0d9a" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Droneports - 1 to 2" id="742f-30bd-b1b6-2c57" hidden="false" collective="false" import="true" defaultSelectionEntryId="95b1-a37f-94d0-8bbb">
+        <selectionEntryGroup name="Droneports - 1 to 2" id="742f-30bd-b1b6-2c57" hidden="false" collective="false" import="true" defaultSelectionEntryId="bf7d-c5f8-3f34-7482">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="41f2-3f43-61a3-e956" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="2" field="selections" scope="parent" shared="false" id="41ff-bda0-3545-5fbd" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4036,7 +4036,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Cargo" id="db88-d077-8a3d-dd58" hidden="false" collective="false" import="true" defaultSelectionEntryId="08d6849d-ee3f-fe17-019f-e800b141db3e">
+        <selectionEntryGroup name="Cargo" id="db88-d077-8a3d-dd58" hidden="false" collective="false" import="true" defaultSelectionEntryId="9f45-3cb0-5e83-3744">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="a823-9575-3ad2-a112" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="5fd7-4d7c-4ba9-34ac" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4183,7 +4183,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Weapon - 1 required" id="2f38-3d5d-c5d6-d398" hidden="false" collective="false" import="true" defaultSelectionEntryId="35b7-c944-2ffb-a848">
+        <selectionEntryGroup name="Weapon - 1 required" id="2f38-3d5d-c5d6-d398" hidden="false" collective="false" import="true" defaultSelectionEntryId="b10a-b0e7-8af1-b256">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="03f6-bac9-7076-505e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="9e9d-e703-ce94-bd64" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4226,7 +4226,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
         <categoryLink name="Fast Attack" hidden="false" id="9dfe-c97f-bff1-2ace" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Members - 1 to 5" id="47ce-61dd-83eb-f5e8" hidden="false" collective="false" import="true" defaultSelectionEntryId="db29-925a-b023-8cf5">
+        <selectionEntryGroup name="Members - 1 to 5" id="47ce-61dd-83eb-f5e8" hidden="false" collective="false" import="true" defaultSelectionEntryId="20eb-f366-ce8b-19a6">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="2d45-6f0e-f385-e471" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="5" field="selections" scope="parent" shared="false" id="daca-b71a-ab95-ea08" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4315,7 +4315,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Primary Weapon System - 1 required" id="bf4c-9401-b28a-43f3" hidden="false" collective="false" import="true" defaultSelectionEntryId="32d06e94-39c3-4dfb-b360-37a49374674f">
+        <selectionEntryGroup name="Primary Weapon System - 1 required" id="bf4c-9401-b28a-43f3" hidden="false" collective="false" import="true" defaultSelectionEntryId="1b03-92bb-7a60-86e3">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="ab7d-b6bc-b110-3d65" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="1ede-ac83-479b-5ee5" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4375,7 +4375,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Sponson Gear - 1 required" id="b94c-f258-62b3-3660" hidden="false" collective="false" import="true" defaultSelectionEntryId="6b4a-bb77-866f-99b6">
+        <selectionEntryGroup name="Sponson Gear - 1 required" id="b94c-f258-62b3-3660" hidden="false" collective="false" import="true" defaultSelectionEntryId="ad4e-8737-e1bb-3a6b">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="a01f-5020-1808-cb6e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="5bb5-8f0a-24ab-c6a3" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4425,7 +4425,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="TX7 Hammerhead Gunships" hidden="false" id="026a-1cc9-0dbc-f50d" collective="false">
       <selectionEntryGroups>
-        <selectionEntryGroup name="Members - 1 to 3" id="51e2-e1b4-fcd5-7a32" hidden="false" collective="false" import="true" defaultSelectionEntryId="458e-7bd8-a6a7-f9e9">
+        <selectionEntryGroup name="Members - 1 to 3" id="51e2-e1b4-fcd5-7a32" hidden="false" collective="false" import="true" defaultSelectionEntryId="d282-f01c-c8ff-1aed">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="a9d7-f186-7314-cb5f" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="6fba-d9bd-498d-6e54" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4492,7 +4492,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="TX78 Sky Ray Gunships" hidden="false" id="81a6-5b04-f41b-c65e" collective="false">
       <selectionEntryGroups>
-        <selectionEntryGroup name="Members - 1 to 3" id="a04c-49ad-2976-0cab" hidden="false" collective="false" import="true" defaultSelectionEntryId="b8a6-5309-dd21-f623">
+        <selectionEntryGroup name="Members - 1 to 3" id="a04c-49ad-2976-0cab" hidden="false" collective="false" import="true" defaultSelectionEntryId="2325-1ee6-c856-72b3">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="eb78-5a92-3678-2715" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="98c4-181a-a1a4-8e47" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4553,7 +4553,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Sponson gear" id="7742-534c-9329-e84f" hidden="false" collective="false" import="true" defaultSelectionEntryId="30e5-b771-f58e-4738">
+        <selectionEntryGroup name="Sponson gear" id="7742-534c-9329-e84f" hidden="false" collective="false" import="true" defaultSelectionEntryId="381b-1f5b-4f5d-00c6">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="4bac-bfa8-5d09-186c" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="33ed-0d79-8a79-6dfe" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4602,7 +4602,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
         <categoryLink name="Fast Attack" hidden="false" id="a2ca-58e9-1571-e026" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Memebers - 4 to 12" id="e645-7e1a-65ba-19bf" hidden="false" collective="false" import="true" defaultSelectionEntryId="110e4605-215f-ee4c-043f-0fcad9ef741d">
+        <selectionEntryGroup name="Memebers - 4 to 12" id="e645-7e1a-65ba-19bf" hidden="false" collective="false" import="true" defaultSelectionEntryId="a35b-5b70-90ba-8cce">
           <constraints>
             <constraint type="min" value="4" field="selections" scope="parent" shared="false" id="2439-a84e-1812-e248" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="12" field="selections" scope="parent" shared="false" id="d81d-cc5f-a3e4-07f7" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4817,7 +4817,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
       <selectionEntryGroups>
         <selectionEntryGroup name="Wargear - up to 4" id="7ce3-080b-3b0f-b674" hidden="false" collective="false" import="true">
           <modifiers>
-            <modifier type="decrement" value="1" field="a515-d487-3784-dc31">
+            <modifier type="decrement" value="1" field="ee27-f83b-b89c-7cb2">
               <repeats>
                 <repeat value="1" repeats="1" field="selections" scope="parent" childId="d4a9-bf90-5df1-0fbe" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </repeats>
@@ -4855,7 +4855,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                 <repeat value="1" repeats="1" field="selections" scope="0936-1877-bb34-367c" childId="c082-588c-8177-b1aa" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </repeats>
             </modifier>
-            <modifier type="set" value="1" field="c0b9-0418-1ff0-0347">
+            <modifier type="set" value="1" field="4a78-22b5-2c0a-3ef7">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="1b69-35ca-cb38-e608" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
@@ -4874,7 +4874,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Members - 1 to 9" id="1e37-dd4f-8def-5696" hidden="false" collective="false" import="true" defaultSelectionEntryId="f12c-9457-0409-b99e">
+        <selectionEntryGroup name="Members - 1 to 9" id="1e37-dd4f-8def-5696" hidden="false" collective="false" import="true" defaultSelectionEntryId="c082-588c-8177-b1aa">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="723a-7843-6d10-4bd7" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="9" field="selections" scope="parent" shared="false" id="576c-bce7-50fe-1ca8" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4922,12 +4922,12 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
               <selectionEntryGroups>
                 <selectionEntryGroup name="Wargear - up to 3" id="96c0-d142-fe7f-3f50" hidden="false" collective="false" import="true">
                   <modifiers>
-                    <modifier type="decrement" value="1" field="a515-d487-3784-dc31">
+                    <modifier type="decrement" value="1" field="6b6a-8ef5-b512-890f">
                       <repeats>
                         <repeat value="1" repeats="1" field="selections" scope="parent" childId="08fc-376d-7ec2-7682" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                       </repeats>
                     </modifier>
-                    <modifier type="decrement" value="2" field="a515-d487-3784-dc31">
+                    <modifier type="decrement" value="2" field="6b6a-8ef5-b512-890f">
                       <repeats>
                         <repeat value="1" repeats="1" field="selections" scope="c082-588c-8177-b1aa" childId="9ddb-b481-09c6-f780" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                       </repeats>
@@ -4957,7 +4957,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
       <entryLinks>
         <entryLink import="true" name="Drones - up to 2 per member" hidden="false" id="6214-9fce-167a-5b8a" collective="false" targetId="f4e2-e20f-2c1d-7614" type="selectionEntryGroup">
           <modifiers>
-            <modifier type="increment" value="2" field="a515-d487-3784-dc31">
+            <modifier type="increment" value="2" field="2115-a0d4-e5f2-4365">
               <repeats>
                 <repeat value="1" repeats="1" field="selections" scope="0936-1877-bb34-367c" childId="c082-588c-8177-b1aa" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </repeats>
@@ -4995,7 +4995,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
         <categoryLink name="Fast Attack" hidden="false" id="6e1c-cff8-4e18-bf03" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Members - 1 to 3" id="1f07-25fa-3f94-2388" hidden="false" collective="false" import="true" defaultSelectionEntryId="739f-8b74-136c-b9e6">
+        <selectionEntryGroup name="Members - 1 to 3" id="1f07-25fa-3f94-2388" hidden="false" collective="false" import="true" defaultSelectionEntryId="9aa2-48b9-844c-3425">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="7a66-bd0e-fe1c-0ca8" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="8fa0-6f47-f4c0-434b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5026,7 +5026,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                 </profile>
               </profiles>
               <selectionEntryGroups>
-                <selectionEntryGroup name="XV9 Weapons Systems - 2 required" id="14b3-6c9a-1b01-85e7" hidden="false" collective="false" import="true" defaultSelectionEntryId="df7a-12fa-349a-5a6e">
+                <selectionEntryGroup name="XV9 Weapons Systems - 2 required" id="14b3-6c9a-1b01-85e7" hidden="false" collective="false" import="true" defaultSelectionEntryId="8a81-bbef-154d-bc32">
                   <constraints>
                     <constraint type="min" value="2" field="selections" scope="parent" shared="false" id="2f51-994d-29c9-d749" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="2" field="selections" scope="parent" shared="false" id="c67c-21f6-6d36-d220" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5085,7 +5085,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
       <entryLinks>
         <entryLink import="true" name="Drones - up to 2 per member" hidden="false" id="25e1-fb28-d0a9-3ac0" type="selectionEntryGroup" targetId="f4e2-e20f-2c1d-7614">
           <modifiers>
-            <modifier type="increment" value="2" field="a515-d487-3784-dc31">
+            <modifier type="increment" value="2" field="2115-a0d4-e5f2-4365">
               <repeats>
                 <repeat value="1" repeats="1" field="selections" scope="48ca-f5a6-8fe5-182c" childId="1f07-25fa-3f94-2388" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </repeats>
@@ -5157,7 +5157,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                 <repeat value="1" repeats="1" field="selections" scope="da39-d4aa-f257-3aa8" childId="964a-1668-31d0-3d7b" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </repeats>
             </modifier>
-            <modifier type="set" value="1" field="c0b9-0418-1ff0-0347">
+            <modifier type="set" value="1" field="bf62-4069-4f52-c60c">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="1b69-35ca-cb38-e608" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
@@ -5176,7 +5176,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Members - 3 to 6" id="964a-1668-31d0-3d7b" hidden="false" collective="false" import="true" defaultSelectionEntryId="d3232d6c-b74a-8689-6858-2f84e4fe50cc">
+        <selectionEntryGroup name="Members - 3 to 6" id="964a-1668-31d0-3d7b" hidden="false" collective="false" import="true" defaultSelectionEntryId="efbc-01fa-abc0-2401">
           <constraints>
             <constraint type="min" value="3" field="selections" scope="parent" shared="false" id="4239-4c2d-d248-3bdc" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="6" field="selections" scope="parent" shared="false" id="c644-2be8-50e7-2133" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5223,7 +5223,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Weapon - 1 required" id="bf44-013a-e188-1bb9" hidden="false" collective="false" import="true" defaultSelectionEntryId="5d78665f-11eb-7ef1-d7ff-ba054977f66e">
+                <selectionEntryGroup name="Weapon - 1 required" id="bf44-013a-e188-1bb9" hidden="false" collective="false" import="true" defaultSelectionEntryId="4978-5299-ee90-a048">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="6017-ded6-a2e2-0985" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="d957-c195-bf0b-ef6c" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5306,12 +5306,12 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
             </selectionEntry>
             <selectionEntry type="model" import="true" name="Stealth Shas&apos;ui with Fusion Blaster" hidden="false" id="2123-5a9d-30c3-5fbf" collective="false">
               <modifiers>
-                <modifier type="increment" value="1" field="a515-d487-3784-dc31">
+                <modifier type="increment" value="1" field="3026-5226-bf9e-c276">
                   <repeats>
                     <repeat value="3" repeats="1" field="selections" scope="da39-d4aa-f257-3aa8" childId="964a-1668-31d0-3d7b" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                   </repeats>
                 </modifier>
-                <modifier type="decrement" value="1" field="a515-d487-3784-dc31">
+                <modifier type="decrement" value="1" field="3026-5226-bf9e-c276">
                   <conditions>
                     <condition type="equalTo" value="1" field="selections" scope="da39-d4aa-f257-3aa8" childId="7654-f336-5c17-c916" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
                   </conditions>
@@ -5363,7 +5363,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
       <entryLinks>
         <entryLink import="true" name="Drones - up to 2 (requires Shas&apos;vre)" hidden="false" id="fdf6-1f9e-4d1d-f8af" collective="false" targetId="80d1-c9f0-c713-53c0" type="selectionEntryGroup">
           <modifiers>
-            <modifier type="set" value="2" field="2264-ee53-c2b8-47ac">
+            <modifier type="set" value="2" field="c051-e5be-c227-a3f2">
               <conditions>
                 <condition type="equalTo" value="1" field="selections" scope="da39-d4aa-f257-3aa8" childId="368c-54c2-d3d6-9c15" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
@@ -5499,7 +5499,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                 <repeat value="1" repeats="1" field="selections" scope="925f-54a4-98fc-3da1" childId="795a-9651-8dc3-0b5f" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </repeats>
             </modifier>
-            <modifier type="set" value="1" field="c0b9-0418-1ff0-0347">
+            <modifier type="set" value="1" field="140c-7ce7-be15-14bd">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="1b69-35ca-cb38-e608" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
@@ -5518,7 +5518,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Members - 1 to 3" id="795a-9651-8dc3-0b5f" hidden="false" collective="false" import="true" defaultSelectionEntryId="6c2a5413-082a-1500-3287-27ade7ef5eb1">
+        <selectionEntryGroup name="Members - 1 to 3" id="795a-9651-8dc3-0b5f" hidden="false" collective="false" import="true" defaultSelectionEntryId="8608-dbc8-622f-a38e">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="144f-366e-855b-dd58" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="f036-c356-99ae-cee0" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5574,7 +5574,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Main Weapon System - 1 required" id="c5ae-12ee-5231-e496" hidden="false" collective="false" import="true" defaultSelectionEntryId="09379381-bc17-b693-f366-93de1137a28c">
+                <selectionEntryGroup name="Main Weapon System - 1 required" id="c5ae-12ee-5231-e496" hidden="false" collective="false" import="true" defaultSelectionEntryId="1372-28f4-a470-deb2">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="1921-1fad-8ee6-e5e0" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="ad85-2895-4a5b-cd7f" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5600,7 +5600,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                     </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
-                <selectionEntryGroup name="Support Weapons System - 1 required" id="a374-f06c-0296-8a1b" hidden="false" collective="false" import="true" defaultSelectionEntryId="23969023-28ba-e759-5086-28d980f080a1">
+                <selectionEntryGroup name="Support Weapons System - 1 required" id="a374-f06c-0296-8a1b" hidden="false" collective="false" import="true" defaultSelectionEntryId="a7f9-02c9-3133-e438">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="bcd7-d6b5-e8d8-e9c9" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b097-1d26-88b6-2dc9" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5675,7 +5675,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Main Weapon System - 1 required" id="a806-939b-95d6-ad37" hidden="false" collective="false" import="true" defaultSelectionEntryId="09379381-bc17-b693-f366-93de1137a28c">
+                <selectionEntryGroup name="Main Weapon System - 1 required" id="a806-939b-95d6-ad37" hidden="false" collective="false" import="true" defaultSelectionEntryId="ec33-7044-5836-a373">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="2607-c231-460f-d116" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="c440-0171-1785-eb1a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5701,7 +5701,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                     </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
-                <selectionEntryGroup name="Support Weapons System - 1 required" id="9bcc-e123-99b7-0df4" hidden="false" collective="false" import="true" defaultSelectionEntryId="23969023-28ba-e759-5086-28d980f080a1">
+                <selectionEntryGroup name="Support Weapons System - 1 required" id="9bcc-e123-99b7-0df4" hidden="false" collective="false" import="true" defaultSelectionEntryId="4de9-5822-de2c-27cf">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="b0f1-dc01-42af-e5fd" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="f8a8-d6a4-c462-c429" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5747,7 +5747,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
             <entryLink import="true" name="MV8 Missile Drone" hidden="false" id="a354-7749-bf9f-14a2" collective="false" targetId="6aaf-2a39-0b68-b1e8" type="selectionEntry"/>
           </entryLinks>
           <modifiers>
-            <modifier type="increment" value="2" field="a515-d487-3784-dc31">
+            <modifier type="increment" value="2" field="2115-a0d4-e5f2-4365">
               <repeats>
                 <repeat value="1" repeats="1" field="selections" scope="925f-54a4-98fc-3da1" childId="795a-9651-8dc3-0b5f" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </repeats>
@@ -5784,7 +5784,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Members - 1 to 3" id="9649-044f-244d-7dfa" hidden="false" collective="false" import="true" defaultSelectionEntryId="5d50-f0c4-6a8e-b94b">
+        <selectionEntryGroup name="Members - 1 to 3" id="9649-044f-244d-7dfa" hidden="false" collective="false" import="true" defaultSelectionEntryId="94ca-e2bd-3d82-96a5">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="7f0b-1be7-e12c-ff70" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="cae7-c6a0-c95e-66f9" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5862,7 +5862,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Main Weapon System - 1 required" id="6554-a2de-9140-688b" hidden="false" collective="false" import="true" defaultSelectionEntryId="df91-3997-78e9-0391">
+                <selectionEntryGroup name="Main Weapon System - 1 required" id="6554-a2de-9140-688b" hidden="false" collective="false" import="true" defaultSelectionEntryId="eb1a-da24-f14e-04cb">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="c086-c65d-5d90-e776" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="f5d4-25da-f32f-6026" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5887,7 +5887,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                     </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
-                <selectionEntryGroup name="Secondary Weapon System - 1 required" id="0849-ff98-447a-7e59" hidden="false" collective="false" import="true" defaultSelectionEntryId="733a-5264-5813-e82a">
+                <selectionEntryGroup name="Secondary Weapon System - 1 required" id="0849-ff98-447a-7e59" hidden="false" collective="false" import="true" defaultSelectionEntryId="77d0-9537-9664-bece">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="31e2-3f21-4d15-a0fe" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="8d45-19ed-e8e6-0dfc" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5950,7 +5950,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                 <repeat value="1" repeats="1" field="selections" scope="3b0f-a6ea-3eb3-b089" childId="d6fa-7bf5-4c41-b484" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </repeats>
             </modifier>
-            <modifier type="set" value="1" field="c0b9-0418-1ff0-0347">
+            <modifier type="set" value="1" field="0623-13be-3fc5-1713">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="1b69-35ca-cb38-e608" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
@@ -5969,9 +5969,9 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Drones - up to 2 per member" id="0024-b87e-5010-8044" hidden="false" collective="false" import="true" defaultSelectionEntryId="6059-8d99-9180-24b4">
+        <selectionEntryGroup name="Drones - up to 2 per member" id="0024-b87e-5010-8044" hidden="false" collective="false" import="true" defaultSelectionEntryId="8bee-55af-33b7-16c4">
           <modifiers>
-            <modifier type="increment" value="2" field="a515-d487-3784-dc31">
+            <modifier type="increment" value="2" field="da43-55a4-a844-ebd2">
               <repeats>
                 <repeat value="1" repeats="1" field="selections" scope="3b0f-a6ea-3eb3-b089" childId="d6fa-7bf5-4c41-b484" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </repeats>
@@ -5984,7 +5984,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
             <entryLink import="true" name="MV84 Shielded Missile Drone" hidden="false" id="8bee-55af-33b7-16c4" collective="false" targetId="dc01-c3c0-4e0a-2793" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Riptides" id="d6fa-7bf5-4c41-b484" hidden="false" collective="false" import="true" defaultSelectionEntryId="dc07-d798-a55f-fcb2">
+        <selectionEntryGroup name="Riptides" id="d6fa-7bf5-4c41-b484" hidden="false" collective="false" import="true" defaultSelectionEntryId="07f6-6239-e5da-4cd1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="b554-d6af-411a-46df" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d67b-393c-5adc-c836"/>
@@ -6010,7 +6010,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Secondary Weapons System - 1 required" id="fc01-b145-be3b-edef" hidden="false" collective="false" import="true" defaultSelectionEntryId="977a-46ff-9bb4-bff6">
+                <selectionEntryGroup name="Secondary Weapons System - 1 required" id="fc01-b145-be3b-edef" hidden="false" collective="false" import="true" defaultSelectionEntryId="561a-ec3e-a949-40b7">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="bcb1-e485-9df0-98be" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="2bea-9ed5-538e-5161" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -6045,7 +6045,7 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
                     </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
-                <selectionEntryGroup name="Main Weapon System - 1 required" id="b308-733c-6a60-1aec" hidden="false" collective="false" import="true" defaultSelectionEntryId="4dfe-fb87-42b7-69e6">
+                <selectionEntryGroup name="Main Weapon System - 1 required" id="b308-733c-6a60-1aec" hidden="false" collective="false" import="true" defaultSelectionEntryId="9988-d19a-28f0-afd4">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="f926-2913-bd5d-4418" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b9fd-75ca-ab54-eede" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -7013,7 +7013,7 @@ Killing Blade: Rending until the end of the current phase.</description>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Chin Weapon System" id="8fdb-eee0-2bb3-72cc" hidden="false" collective="false" import="true" defaultSelectionEntryId="e80f1332-73c3-bf6c-908d-58784097d066">
+        <selectionEntryGroup name="Chin Weapon System" id="8fdb-eee0-2bb3-72cc" hidden="false" collective="false" import="true" defaultSelectionEntryId="9237-002d-82ab-49ed">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="5d86-3054-e3d4-1035" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="8022-bf1c-bc0a-38da" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -7057,7 +7057,7 @@ Killing Blade: Rending until the end of the current phase.</description>
         <infoLink name="Wing Leader (Tau Empire)" id="5a8f-4242-e170-64f0" hidden="false" targetId="c23d-2273-dc35-c5ab" type="rule"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Wing Members - 1 to 4" id="27d0-63b3-e690-2f54" hidden="false" collective="false" import="true" defaultSelectionEntryId="4cdb-fafb-29a7-eeb5">
+        <selectionEntryGroup name="Wing Members - 1 to 4" id="27d0-63b3-e690-2f54" hidden="false" collective="false" import="true" defaultSelectionEntryId="21ae-3c5d-ec3a-2620">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="6934-b3b6-e059-2049" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="4" field="selections" scope="parent" shared="false" id="9e64-0950-662b-9bf8" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -7192,7 +7192,7 @@ Killing Blade: Rending until the end of the current phase.</description>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Missile System" id="4fa2-8d89-1b12-92ec" hidden="false" collective="false" import="true" defaultSelectionEntryId="02298b83-a12b-6338-d5f1-75b8cbd68763">
+        <selectionEntryGroup name="Missile System" id="4fa2-8d89-1b12-92ec" hidden="false" collective="false" import="true" defaultSelectionEntryId="e79e-c307-61a2-2e6c">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="465b-27ee-daf7-800e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="06c1-b6eb-bbc8-0d7b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -7236,7 +7236,7 @@ Killing Blade: Rending until the end of the current phase.</description>
         <infoLink name="Wing Leader (Tau Empire)" id="1b5a-cce3-26dd-4dde" hidden="false" targetId="c23d-2273-dc35-c5ab" type="rule"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Wing Members - 1 to 4" id="a840-905e-2cda-6be8" hidden="false" collective="false" import="true" defaultSelectionEntryId="9f35-ecf2-8029-742e">
+        <selectionEntryGroup name="Wing Members - 1 to 4" id="a840-905e-2cda-6be8" hidden="false" collective="false" import="true" defaultSelectionEntryId="9782-78b1-50b7-dd01">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="697b-ff48-f2e9-3725" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="4" field="selections" scope="parent" shared="false" id="b38d-d865-c056-b513" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -7398,7 +7398,7 @@ Killing Blade: Rending until the end of the current phase.</description>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Primary Weapon - 1 required" id="0ad5-45f3-e4b1-4b55" hidden="false" collective="false" import="true" defaultSelectionEntryId="e079-4a37-0484-6b5e">
+        <selectionEntryGroup name="Primary Weapon - 1 required" id="0ad5-45f3-e4b1-4b55" hidden="false" collective="false" import="true" defaultSelectionEntryId="01b6-97ae-bd49-6b8f">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="fe62-51ec-05da-15b1" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="a1a0-4589-b0a7-32df" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -7460,7 +7460,7 @@ Killing Blade: Rending until the end of the current phase.</description>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Secondary Weapon - 1 required" id="1e38-5c55-0f80-f562" hidden="false" collective="false" import="true" defaultSelectionEntryId="e554-3afe-9ecb-21e7">
+        <selectionEntryGroup name="Secondary Weapon - 1 required" id="1e38-5c55-0f80-f562" hidden="false" collective="false" import="true" defaultSelectionEntryId="04b2-01e0-a762-a180">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="45fb-f129-2508-1b01" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="c095-30e6-0b78-86e1" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -7554,7 +7554,7 @@ Killing Blade: Rending until the end of the current phase.</description>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Fire Warriors - up to 10" id="715f-8389-d4f6-2094" hidden="false" collective="false" import="true" defaultSelectionEntryId="e601-0b22-db1c-ec64">
+        <selectionEntryGroup name="Fire Warriors - up to 10" id="715f-8389-d4f6-2094" hidden="false" collective="false" import="true" defaultSelectionEntryId="1435-c6e2-1689-21e0">
           <constraints>
             <constraint type="min" value="5" field="selections" scope="parent" shared="false" id="c03a-0980-a9b6-669d" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="10" field="selections" scope="parent" shared="false" id="ef47-5936-0edb-3e74" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -7655,7 +7655,7 @@ Killing Blade: Rending until the end of the current phase.</description>
         <entryLink import="true" name="DS8 Tactical Support Turret" hidden="false" id="2000-58f8-803e-463e" collective="false" targetId="aaa1-2ff2-34eb-4e90" type="selectionEntry"/>
         <entryLink import="true" name="Drones - up to 2 (requires Shas&apos;ui)" hidden="false" id="42b2-62ad-da3c-d842" collective="false" targetId="460c-7dbc-2340-4847" type="selectionEntryGroup">
           <modifiers>
-            <modifier type="set" value="2" field="9219-a666-a55c-a314">
+            <modifier type="set" value="2" field="6265-88e8-a463-9181">
               <conditions>
                 <condition type="equalTo" value="1" field="selections" scope="d305-1087-5a69-2188" childId="cff0-bc7b-b0ca-e80f" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
@@ -7838,7 +7838,7 @@ Killing Blade: Rending until the end of the current phase.</description>
         <categoryLink name="HQ" hidden="false" id="0b9b-614d-2d07-866f" targetId="848a6ff2-0def-4c72-8433-ff7da70e6bc7" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Battlesuit" id="7361-a0c9-b509-59d9" hidden="false" collective="false" import="true" defaultSelectionEntryId="6898-8353-38b0-d529">
+        <selectionEntryGroup name="Battlesuit" id="7361-a0c9-b509-59d9" hidden="false" collective="false" import="true" defaultSelectionEntryId="7f17-cd7a-8685-97d9">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="4777-59f1-168b-c64c" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="a206-f2f8-0b62-af21" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -8526,7 +8526,7 @@ Killing Blade: Rending until the end of the current phase.</description>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Drone Network" hidden="false" id="9311-a85b-ff6d-044c" collective="false">
       <selectionEntryGroups>
-        <selectionEntryGroup name="Drone Team - 1 required" id="fcde-c40e-9eaf-3351" hidden="false" collective="false" import="true" defaultSelectionEntryId="3a1d-3fc9-a288-c738">
+        <selectionEntryGroup name="Drone Team - 1 required" id="fcde-c40e-9eaf-3351" hidden="false" collective="false" import="true" defaultSelectionEntryId="b9e4-9512-424c-5682">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="eef1-0713-01a8-ed56" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
@@ -8567,7 +8567,7 @@ Killing Blade: Rending until the end of the current phase.</description>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Drone Turrets - at least 1" id="66a2-dc3d-5779-13a4" hidden="false" collective="false" import="true" defaultSelectionEntryId="a9de-7ec8-8471-c386">
+        <selectionEntryGroup name="Drone Turrets - at least 1" id="66a2-dc3d-5779-13a4" hidden="false" collective="false" import="true" defaultSelectionEntryId="35f1-89e9-e0cd-1946">
           <constraints>
             <constraint type="max" value="4" field="selections" scope="parent" shared="false" id="f485-8665-af90-01e4" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="7c06-a6d1-cd96-a5fe" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -8607,7 +8607,7 @@ Killing Blade: Rending until the end of the current phase.</description>
         <infoLink name="Outflank" id="2df7-42d9-63ad-3d45" hidden="false" targetId="c2d5-d82e-74f8-fe82" type="rule"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Drone teams - 4 required" id="a03f-aec7-8ca6-998d" hidden="false" collective="false" import="true" defaultSelectionEntryId="7d36-d9a4-3941-fde1">
+        <selectionEntryGroup name="Drone teams - 4 required" id="a03f-aec7-8ca6-998d" hidden="false" collective="false" import="true" defaultSelectionEntryId="d1c6-fe01-e034-2ea6">
           <constraints>
             <constraint type="min" value="4" field="selections" scope="parent" shared="false" id="a53d-66a0-9114-5e6f" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
@@ -9266,7 +9266,7 @@ Killing Blade: Rending until the end of the current phase.</description>
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Sponson Gear - 1 required" id="2ce9-87e5-2f40-f661" hidden="false" collective="false" import="true" defaultSelectionEntryId="6b4a-bb77-866f-99b6">
+    <selectionEntryGroup name="Sponson Gear - 1 required" id="2ce9-87e5-2f40-f661" hidden="false" collective="false" import="true" defaultSelectionEntryId="6352-2522-9553-f6d7">
       <constraints>
         <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="9320-ff0a-bd4e-3ded" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
         <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="a3ca-acb4-9be0-448c" percentValue="false" includeChildSelections="false" includeChildForces="false"/>

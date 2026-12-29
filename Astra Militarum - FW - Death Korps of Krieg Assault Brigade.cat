@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="c8fb-5daf-434f-433b" name="Astra Militarum: IA12 - Death Korps of Krieg Assault Brigade (2014)" revision="2020" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="c8fb-5daf-434f-433b" name="Astra Militarum: IA12 - Death Korps of Krieg Assault Brigade (2014)" revision="2021" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="a03f3b3e--pubN65859" name="Acheron.pdf"/>
     <publication id="a03f3b3e--pubN66250" name="40k Castigator.pdf"/>
@@ -5018,7 +5018,7 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Hull-mounted Weapon" id="cc43-db32-5a80-7334" hidden="false" collective="false" import="true" defaultSelectionEntryId="8ea838fa-0d98-3f50-fc1d-9eb5e6758681">
+        <selectionEntryGroup name="Hull-mounted Weapon" id="cc43-db32-5a80-7334" hidden="false" collective="false" import="true" defaultSelectionEntryId="461d-55cb-d259-56ae">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="5c80-fd7c-8450-3e02" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="68db-5136-9c7c-2578" percentValue="false" includeChildSelections="false" includeChildForces="false"/>

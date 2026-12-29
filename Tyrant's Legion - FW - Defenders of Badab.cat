@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="3f2d-3162-464a-bdd4" name="Tyrant&apos;s Legion: IA09 - Defenders of Badab (2013 pdf)" revision="2048" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="3f2d-3162-464a-bdd4" name="Tyrant&apos;s Legion: IA09 - Defenders of Badab (2013 pdf)" revision="2049" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="cfd140ee--pubN65554" name="Imperial Armour IX - The Badab War pt1"/>
     <publication id="cfd140ee--pubN65614" name="IA1 2nd Ed"/>
@@ -12416,22 +12416,8 @@
     <infoLink id="cf6cf092-a957-7f9f-dd6e-432bc5bcba50" hidden="false" targetId="8133a58a-5a90-5b68-4ae3-cf6c6374833c" type="rule" name="Chapter Tactics: The Badab Wars"/>
     <infoLink id="e0ad3f33-d820-85e7-1e6c-aed1f0639a8f" hidden="false" targetId="b4f4716a-f6ec-5d9c-a870-cca0e6e522a4" type="rule" name="Chapter Tactics: Rapid Attack and Encirclement"/>
     <infoLink id="5788e933-48e8-e848-38bd-d666a03f54f8" hidden="false" targetId="75f46c65-7f3d-f7a2-0075-2cbdf9092ce1" type="rule" name="Defending Battle Force">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="54932737-505f-7c6d-5318-b3671baa3cbe" hidden="false" targetId="979d1cc0-9ed5-22e8-101c-802e25393947" type="rule" name="Defensive Strategy">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="1828c284-6377-2bed-dd00-28f9b788191b" hidden="false" targetId="852d2433-a276-7db9-d635-062c2691cb3e" type="rule" name="Ideal Mission Commander">
       <modifiers>
@@ -12439,9 +12425,7 @@
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5374616e6461726423232344415441232323" type="instanceOf"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -12449,13 +12433,6 @@
       </modifiers>
     </infoLink>
     <infoLink id="328b49e4-573d-4dd6-3b87-9182275097e0" hidden="false" targetId="596d8220-53fd-c63e-e0fc-d67cf1cf8977" type="rule" name="Invading Battle Force">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="a53bb662-1d7f-0dff-8b15-d0f8a3a989f6" hidden="false" targetId="906a5f96-4c50-0fd6-c525-cd611e4ee811" type="rule" name="Objective Secured">
       <modifiers>
@@ -12465,7 +12442,6 @@
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5374616e6461726423232344415441232323" type="instanceOf"/>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="416c6c696564204465746163686d656e7423232344415441232323" type="instanceOf"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c551-cfba-54eb-2dec" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -12473,31 +12449,10 @@
       </modifiers>
     </infoLink>
     <infoLink id="e277f021-6467-5007-5516-3c94add2790b" hidden="false" targetId="dfa2c1f9-0c3c-c276-6fd3-abdc60fc2657" type="rule" name="Offensive Strategy">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="99b4-fc24-1539-1bad" hidden="false" targetId="1273-d037-717e-9ffe" type="rule" name="Air Commander">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c551-cfba-54eb-2dec" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="ff6c-c9e2-dd31-37c3" hidden="false" targetId="8ca5-e7fb-9f47-27b9" type="rule" name="Combined Formation">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c551-cfba-54eb-2dec" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
   </infoLinks>
   <sharedSelectionEntries>
@@ -18076,22 +18031,8 @@
       <infoLinks>
         <infoLink id="bd0b095a-2974-51e9-2f49-95d2002336e1" hidden="false" targetId="e0387285-c637-31a0-e2d3-6b870c40f53a" type="rule" name="Warlord"/>
         <infoLink id="a19301ac-278d-4c0e-3e21-ee7b191c0065" hidden="false" targetId="c9d28c63-1a53-8878-f2a2-146ed01dc705" type="rule" name="Warlord Trait: Planetstrike Attacker">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
         <infoLink id="6d98091d-5fd0-5a73-931a-4a3b3d7334fe" hidden="false" targetId="7fd4900f-cbd2-08dc-6966-d4fcfd445a28" type="rule" name="Warlord Trait: Planetstrike Defender">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
       </infoLinks>
       <selectionEntryGroups>

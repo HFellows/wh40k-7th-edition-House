@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="3213-265f-d6be-4359" name="Militarum Tempestus: Codex (2014)" revision="2010" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="3213-265f-d6be-4359" name="Militarum Tempestus: Codex (2014)" revision="2011" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="6fca2fe7--pubN66321" name="Codex: Militarum Tempestus"/>
     <publication id="6fca2fe7--pubN73601" name="Start Collecting! Militarum Tempestus"/>
@@ -2420,7 +2420,6 @@ If a model with this special rule charges a building or vehicle, the hit is reso
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="157e-3c7d-40d8-2b44" type="max"/>
           </constraints>
         </entryLink>
-        <entryLink id="1865-c539-1a3d-25f4" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="9672-f894-1a08-d6ad" name="Troops" hidden="true" collective="false" import="true" targetId="4a94-2847-e6c2-df4c" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="572b-8bbe-9ce4-0e9c" value="1">
@@ -2578,13 +2577,6 @@ If a model with this special rule charges a building or vehicle, the hit is reso
       </costs>
     </selectionEntry>
     <selectionEntry id="e171f36f-a024-da6e-dea8-60e6ed5fff30" name="Valkyrie Squadron" publicationId="6fca2fe7--pubN66321" page="67" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="e171f36f-a024-da6e-dea8-60e6ed5fff30-c274d0b0-5866-44bc-9810-91c136ae7438" hidden="false" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true" name="Fast Attack"/>
       </categoryLinks>
@@ -3210,22 +3202,8 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
   </entryLinks>
   <infoLinks>
     <infoLink id="42b95687-e5a5-8e66-6e90-9d40e85e6bee" hidden="false" targetId="75f46c65-7f3d-f7a2-0075-2cbdf9092ce1" type="rule" name="Defending Battle Force">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="d50afeb5-de54-3802-cb2e-cfcf6d3ca1bb" hidden="false" targetId="979d1cc0-9ed5-22e8-101c-802e25393947" type="rule" name="Defensive Strategy">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="8f8c048d-adfa-8369-e0de-2d579527fbdc" hidden="false" targetId="852d2433-a276-7db9-d635-062c2691cb3e" type="rule" name="Ideal Mission Commander">
       <modifiers>
@@ -3233,9 +3211,7 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5374616e6461726423232344415441232323" type="instanceOf"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -3243,13 +3219,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </modifiers>
     </infoLink>
     <infoLink id="4d1e73d5-1ce7-0137-cd16-39ef9987e566" hidden="false" targetId="596d8220-53fd-c63e-e0fc-d67cf1cf8977" type="rule" name="Invading Battle Force">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="39fea57b-4cc0-b8f3-e0ef-201470bef627" hidden="false" targetId="906a5f96-4c50-0fd6-c525-cd611e4ee811" type="rule" name="Objective Secured">
       <modifiers>
@@ -3266,13 +3235,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </modifiers>
     </infoLink>
     <infoLink id="dc552360-4297-4543-bbf0-e9fa47671db4" hidden="false" targetId="dfa2c1f9-0c3c-c276-6fd3-abdc60fc2657" type="rule" name="Offensive Strategy">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
   </infoLinks>
   <sharedSelectionEntries>
@@ -4365,13 +4327,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </costs>
     </selectionEntry>
     <selectionEntry id="f6f63227-b4eb-f045-5967-3249f6dc46eb" name="Valkyrie" page="0" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="minSelections" type="min"/>
         <constraint field="selections" scope="parent" value="3" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
@@ -4465,13 +4420,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </costs>
     </selectionEntry>
     <selectionEntry id="4284-529d-8db5-9000" name="Valkyrie Flyer Wing" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="3b44-f91e-0c07-6abc" hidden="false" targetId="1ba7-dbc9-6d0f-fbff" type="rule" name="Wing Leader (Valkyrie)"/>
       </infoLinks>
@@ -4591,22 +4539,8 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       <infoLinks>
         <infoLink id="523d1711-7b1b-683b-ffd4-a20b74cfcc82" hidden="false" targetId="e0387285-c637-31a0-e2d3-6b870c40f53a" type="rule" name="Warlord"/>
         <infoLink id="98602893-9cd1-af33-2b6f-f5d7438f89cc" hidden="false" targetId="c9d28c63-1a53-8878-f2a2-146ed01dc705" type="rule" name="Warlord Trait: Planetstrike Attacker">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
         <infoLink id="7393268b-bcb8-ea29-80e9-743f38c872c7" hidden="false" targetId="7fd4900f-cbd2-08dc-6966-d4fcfd445a28" type="rule" name="Warlord Trait: Planetstrike Defender">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
       </infoLinks>
       <selectionEntryGroups>

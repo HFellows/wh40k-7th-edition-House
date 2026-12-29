@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="096f-a15a-3d98-84d8" name="Grey Knights: Codex (2014)" revision="2022" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="096f-a15a-3d98-84d8" name="Grey Knights: Codex (2014)" revision="2023" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="987d0372--pubN65537" name="Codex: Grey Knights"/>
     <publication id="987d0372--pubN67055" name="lancer.pdf"/>
@@ -1089,13 +1089,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </categoryLinks>
     </entryLink>
     <entryLink id="77e4fb7e-bf18-cab3-9012-a9b0a5ff21e1" hidden="false" collective="false" import="true" targetId="3191ace9-801e-b6da-925a-5ea31d14046a" type="selectionEntry" name="Techmarine">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="77e4fb7e-bf18-cab3-9012-a9b0a5ff21e1-ff36a6f3-19bf-4f48-8956-adacfd28fe74" hidden="false" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" primary="true" name="No Force Org Slot"/>
       </categoryLinks>
@@ -1206,13 +1199,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </categoryLinks>
     </entryLink>
     <entryLink id="2219-0df1-c293-010f" hidden="false" collective="false" import="true" targetId="b4b5-2861-b6be-ea1f" type="selectionEntry" name="Xiphon Pattern Interceptor [FW exp]">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="2219-0df1-c293-010f-c274d0b0-5866-44bc-9810-91c136ae7438" hidden="false" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true" name="Fast Attack"/>
       </categoryLinks>
@@ -2090,13 +2076,6 @@ The Knight has a 4+ invulnerable save against all hits on that facing until the 
       </costs>
     </selectionEntry>
     <selectionEntry id="157f62e9-eb4c-9ff8-b569-4ce730a06b8f" name="Dreadnought" publicationId="987d0372--pubN65537" page="70" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="d19459c6-13eb-a9d8-946c-5759ba3aa3c9" hidden="false" targetId="bd5040b8-5a79-28c3-8006-68b2f0c9ccd9" type="rule" name="The Aegis"/>
         <infoLink id="c5331cc4-71a5-261c-055c-dea77eb69141" hidden="false" targetId="541b914f-667b-83f6-af9c-d2469b9018fe" type="rule" name="Preferred Enemy (Daemons)"/>
@@ -3130,7 +3109,6 @@ All squads must include 10 models.</description>
       <entryLinks>
         <entryLink id="7d677e4c-c8ad-00f3-d288-426e66d3a836" hidden="false" collective="false" import="true" targetId="dc6978c1-de2d-19d2-6cb8-d21e24642467" type="selectionEntry" name="Frag, Krak and Psyk-out grenades"/>
         <entryLink id="9b719bb6-ad8b-70ec-545b-83855d8a3709" hidden="false" collective="false" import="true" targetId="7e4a6edf-f6a7-245c-5edf-f69f16c5b720" type="selectionEntry" name="Brotherhood of Psykers [ML 1]"/>
-        <entryLink id="9b3a-7eac-cd19-2f6f" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -4167,13 +4145,6 @@ All squads must include 10 models.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="7b3014fb-e19d-5d25-564e-72bf8841fc8f" name="Paladin Squad" publicationId="987d0372--pubN65537" page="69" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="d337185f-e3dd-30b7-1849-b484410ceb3c" hidden="false" targetId="bd5040b8-5a79-28c3-8006-68b2f0c9ccd9" type="rule" name="The Aegis"/>
         <infoLink id="ce02a08c-df18-75a2-65e6-ad805d213b7a" hidden="false" targetId="5e77fe06-fcb2-eed9-8563-faaa22ae9545" type="rule" name="And They Shall Know No Fear"/>
@@ -4729,7 +4700,6 @@ All squads must include 10 models.</description>
         <entryLink id="4d7b1d5c-ec62-253b-6823-5509ee84d98e" hidden="false" collective="false" import="true" targetId="c8044828-6f9b-456a-c22d-e5fa1855058a" type="selectionEntryGroup" name="Dedicated Transport:"/>
         <entryLink id="94d438ce-0dfc-0d1a-af0c-b923cdfa1c54" hidden="false" collective="false" import="true" targetId="dc6978c1-de2d-19d2-6cb8-d21e24642467" type="selectionEntry" name="Frag, Krak and Psyk-out grenades"/>
         <entryLink id="0c4350c5-b607-5766-4d5c-425f181d3bb7" hidden="false" collective="false" import="true" targetId="7b4f5757-3952-14dd-44cb-01e4bc43fc99" type="selectionEntry" name="Brotherhood of Psykers [ML 2]"/>
-        <entryLink id="3dad-8a63-1c34-19b7" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -5349,13 +5319,6 @@ All squads must include 10 models.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="cb57b9cf-b8da-3fb4-b9de-c107ac23f80e" name="Stormraven Gunship" publicationId="987d0372--pubN65537" page="74" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <rules>
         <rule id="225db71b-f9f8-dc49-183a-2d6662554362" name="Stormraven Transport (12)" publicationId="987d0372--pubN65537" page="75" hidden="false">
           <description>Plus a single Dreadnought of any type.</description>
@@ -5720,7 +5683,6 @@ Wing Leaders are free upgrades for Flyers. One model in each Flyer Wing can be u
         <entryLink id="6e8eeb4c-e2a4-26e8-650b-3055478247f9" hidden="false" collective="false" import="true" targetId="c8044828-6f9b-456a-c22d-e5fa1855058a" type="selectionEntryGroup" name="Dedicated Transport:"/>
         <entryLink id="a69e459f-d250-c0b5-bb43-b986abc64812" hidden="false" collective="false" import="true" targetId="dc6978c1-de2d-19d2-6cb8-d21e24642467" type="selectionEntry" name="Frag, Krak and Psyk-out grenades"/>
         <entryLink id="885a912e-67a1-c8fd-e9f5-6c805b609270" hidden="false" collective="false" import="true" targetId="7e4a6edf-f6a7-245c-5edf-f69f16c5b720" type="selectionEntry" name="Brotherhood of Psykers [ML 1]"/>
-        <entryLink id="2e53-004d-cd40-13ee" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -5948,7 +5910,6 @@ Wing Leaders are free upgrades for Flyers. One model in each Flyer Wing can be u
         <entryLink id="7eb00904-e4b3-d6ec-1a66-acd902987f0d" hidden="false" collective="false" import="true" targetId="e66be415-ce04-7cf9-f43c-d329e22082b6" type="selectionEntryGroup" name="Special Issue Wargear"/>
         <entryLink id="b6b47a48-94fc-b950-216c-ac4a30c4b919" hidden="false" collective="false" import="true" targetId="a379341b-540f-47ab-b7f5-920cd79c04b5" type="selectionEntryGroup" name="Relics of Titan"/>
         <entryLink id="5b5babcd-0ce4-5f0a-9adf-bb19ac49fa66" hidden="false" collective="false" import="true" targetId="6af0fca3-86b4-bb28-ab30-b82249dc3207" type="selectionEntry" name="Warlord"/>
-        <entryLink id="3322-cab4-23ea-43bb" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="7e3a-9be8-efc7-0119" name="Ecclesiarchy Relics" hidden="false" collective="false" import="true" targetId="fd88-921b-3770-129a" type="selectionEntryGroup">
           <modifiers>
             <modifier type="set" field="hidden" value="false">
@@ -5979,13 +5940,6 @@ Wing Leaders are free upgrades for Flyers. One model in each Flyer Wing can be u
       </costs>
     </selectionEntry>
     <selectionEntry id="669bc11f-0d98-bd3b-c9fd-7e8bcf06f8a9" name="Terminator Armour" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="minSelections" type="min"/>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
@@ -6001,13 +5955,6 @@ Wing Leaders are free upgrades for Flyers. One model in each Flyer Wing can be u
       </costs>
     </selectionEntry>
     <selectionEntry id="2a375239-5bc3-0ee5-6e24-56b60fb4bac6" name="Terminator Squad" publicationId="987d0372--pubN65537" page="67" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="bf6837d5-f6b1-9444-16c0-f7da2d689b29" hidden="false" targetId="bd5040b8-5a79-28c3-8006-68b2f0c9ccd9" type="rule" name="The Aegis"/>
         <infoLink id="6916a69a-d5f4-7e0d-1cc7-eb0ac418f62b" hidden="false" targetId="5e77fe06-fcb2-eed9-8563-faaa22ae9545" type="rule" name="And They Shall Know No Fear"/>
@@ -6448,13 +6395,6 @@ Wing Leaders are free upgrades for Flyers. One model in each Flyer Wing can be u
       </costs>
     </selectionEntry>
     <selectionEntry id="c9812241-d454-9b77-82cf-e12fa2d0d146" name="Venerable Dreadnought Doomglaive Pattern [FW]" page="0" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="c4e3cfc6-4bb8-b29e-3330-a119f91b50db" hidden="false" targetId="c9c6b0c3-32f5-82cb-3bf2-5054ab3fcca1" type="profile" name="Venerable Dreadnought"/>
         <infoLink id="58a55440-cb2d-b09d-dece-75f8ae1d3e86" hidden="false" targetId="541b914f-667b-83f6-af9c-d2469b9018fe" type="rule" name="Preferred Enemy (Daemons)"/>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="b6dc-065d-b712-bd4f" name="Ynnari Aeldari: Fracture of Biel-Tan (2017)" revision="2016" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="b6dc-065d-b712-bd4f" name="Ynnari Aeldari: Fracture of Biel-Tan (2017)" revision="2017" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="d744-5cc5-pubN65537" name="Gathering Storm: Fracture of Biel-Tan"/>
     <publication id="d744-5cc5-pubN69303" name="Gathering Storm: Fracture of Biel Tan"/>
@@ -450,37 +450,16 @@
       </categoryLinks>
     </entryLink>
     <entryLink id="2620-2d11-08f4-31a2" hidden="false" collective="false" import="true" targetId="9573-5c4e-66d7-5c94" type="selectionEntry" name="Formation (H): Cegorach&apos;s Jest">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="2620-2d11-08f4-31a2-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="c764-a9f5-ec37-7ebf" hidden="false" collective="false" import="true" targetId="144d-3d7b-a524-68ca" type="selectionEntry" name="Formation (E): Guardian Stormhost">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="c764-a9f5-ec37-7ebf-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="b279-7f91-7a76-a6b5" hidden="false" collective="false" import="true" targetId="ee5b-7e95-89aa-f5c4" type="selectionEntry" name="Formation (H): Cast of Players">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="b279-7f91-7a76-a6b5-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
@@ -501,37 +480,16 @@
       </categoryLinks>
     </entryLink>
     <entryLink id="9547-cc0f-8771-83f9" hidden="false" collective="false" import="true" targetId="b868-d505-d7a7-108a" type="selectionEntry" name="Formation (E): Guardian Battlehost">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="9547-cc0f-8771-83f9-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="02f0-c296-61b0-b46e" hidden="false" collective="false" import="true" targetId="5ce0-1668-14a5-fcfa" type="selectionEntry" name="Formation (H): Cegorach&apos;s Revenge">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="02f0-c296-61b0-b46e-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="2115-e734-4a55-4e80" hidden="false" collective="false" import="true" targetId="5dd1-c542-8665-2c00" type="selectionEntry" name="Formation (E): Dire Avenger Shrine">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="2115-e734-4a55-4e80-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
@@ -542,109 +500,46 @@
       </categoryLinks>
     </entryLink>
     <entryLink id="81c1-c959-cd16-2958" hidden="false" collective="false" import="true" targetId="9bcf-2d6b-b17a-86a2" type="selectionEntry" name="Formation (E): Crimson Death">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="81c1-c959-cd16-2958-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="8b74-ac54-ac9b-8684" hidden="false" collective="false" import="true" targetId="d0ac-5a22-f25f-5f16" type="selectionEntry" name="Formation (H): The Serpent&apos;s Brood">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="8b74-ac54-ac9b-8684-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="9bcd-4a46-06eb-9b7f" hidden="false" collective="false" import="true" targetId="2641-0b3a-a8bc-f975" type="selectionEntry" name="Formation (E): Seer Council">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="9bcd-4a46-06eb-9b7f-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="c864-1af7-d553-e769" hidden="false" collective="false" import="true" targetId="da43-f6a5-fc4d-ec25" type="selectionEntry" name="Formation (E): Windrider Host">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="c864-1af7-d553-e769-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="3831-6161-c4e8-60cb" hidden="false" collective="false" import="true" targetId="7393-3152-ebaa-525f" type="selectionEntry" name="Formation (H): Faolchu&apos;s Blade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="3831-6161-c4e8-60cb-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="1e97-550b-fda7-0d68" hidden="false" collective="false" import="true" targetId="ac2e-0765-fd17-bb3b" type="selectionEntry" name="Formation (DE): Kabalite Raiding Party">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="1e97-550b-fda7-0d68-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="a379-a0a2-2bb2-c821" hidden="false" collective="false" import="true" targetId="5ebd-3817-2f73-f8f2" type="selectionEntry" name="Formation (H): The Heroes&apos; Path">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="a379-a0a2-2bb2-c821-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="516c-deac-6073-0b48" hidden="false" collective="false" import="true" targetId="8397-d732-ba17-bf9e" type="selectionEntry" name="Formation (E): Wraith Host">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="516c-deac-6073-0b48-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="68ea-aa41-3803-24ca" hidden="false" collective="false" import="true" targetId="3ce3-6ba1-b2b7-bbce" type="selectionEntry" name="Formation (E): Aspect Host">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="68ea-aa41-3803-24ca-28b94f51-e66b-4096-aa59-0c9df620a77d" hidden="false" targetId="28b94f51-e66b-4096-aa59-0c9df620a77d" primary="true" name="Formation"/>
       </categoryLinks>

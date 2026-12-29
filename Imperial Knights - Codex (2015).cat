@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="5bcb-028e-79f8-cd79" name="Imperial Knights &amp; Collegia Titanica" revision="2018" battleScribeVersion="2.03" authorName="BSData Developers" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="5bcb-028e-79f8-cd79" name="Imperial Knights &amp; Collegia Titanica" revision="2019" battleScribeVersion="2.03" authorName="BSData Developers" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="6940-50fe-pubN65537" name="Imperial Knights: Codex"/>
     <publication id="6940-50fe-pubN79786" name="lancer.pdf"/>
@@ -2889,7 +2889,7 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arm-mounted Weapons" id="5dbf-7b07-7db1-d511" hidden="false" collective="false" import="true" defaultSelectionEntryId="80ab2f54-ed1d-e751-f7c8-1ffee33be5ef">
+        <selectionEntryGroup name="Arm-mounted Weapons" id="5dbf-7b07-7db1-d511" hidden="false" collective="false" import="true" defaultSelectionEntryId="a04d-f445-36e2-8954">
           <constraints>
             <constraint type="min" value="2" field="selections" scope="parent" shared="false" id="31b5-6f56-499b-e800" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="2" field="selections" scope="parent" shared="false" id="9e8c-70af-1459-8e62" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2985,7 +2985,7 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Carapace Weapon" id="4c62-a0ea-7a62-f0c8" hidden="false" collective="false" import="true" defaultSelectionEntryId="e748535e-8947-e47f-1c91-3378b0e03dbb">
+        <selectionEntryGroup name="Carapace Weapon" id="4c62-a0ea-7a62-f0c8" hidden="false" collective="false" import="true" defaultSelectionEntryId="d9b3-8bd5-da48-e528">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="c8ee-33d5-2916-6897" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="996b-1373-8248-f80a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3067,7 +3067,7 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Arm-mounted Weapons" id="6eed-e0a2-5ceb-9328" hidden="false" collective="false" import="true" defaultSelectionEntryId="747ac95e-a5ed-5664-b4b3-f7846ee14d19">
+        <selectionEntryGroup name="Arm-mounted Weapons" id="6eed-e0a2-5ceb-9328" hidden="false" collective="false" import="true" defaultSelectionEntryId="bf8b-9cce-0a2f-d484">
           <constraints>
             <constraint type="min" value="2" field="selections" scope="parent" shared="false" id="59fc-d805-c1b4-b4e7" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="2" field="selections" scope="parent" shared="false" id="34d3-022d-aadb-31d6" percentValue="false" includeChildSelections="false" includeChildForces="false"/>

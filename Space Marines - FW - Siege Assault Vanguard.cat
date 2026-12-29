@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="0fa8-79e6-e573-f5ca" name="Space Marines: IA10 - Siege Assault Vanguard (2013)" revision="2007" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="0fa8-79e6-e573-f5ca" name="Space Marines: IA10 - Siege Assault Vanguard (2013)" revision="2008" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="d227da84--pubN66388" name="Codex: Space Marines"/>
     <publication id="d227da84--pubN67929" name="FW Charcterupdate PDF"/>
@@ -8170,9 +8170,7 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5374616e6461726423232344415441232323" type="instanceOf"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -8187,7 +8185,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5374616e6461726423232344415441232323" type="instanceOf"/>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="416c6c696564204465746163686d656e7423232344415441232323" type="instanceOf"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c551-cfba-54eb-2dec" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -8195,59 +8192,17 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </modifiers>
     </infoLink>
     <infoLink id="312c9cc5-22d4-851a-652a-7502ab13bf91" hidden="false" targetId="979d1cc0-9ed5-22e8-101c-802e25393947" type="rule" name="Defensive Strategy">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="74a97f33-bd5b-0582-797d-100682b12319" hidden="false" targetId="596d8220-53fd-c63e-e0fc-d67cf1cf8977" type="rule" name="Invading Battle Force">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="17f68b37-8d53-0417-2fd3-058d756c016a" hidden="false" targetId="dfa2c1f9-0c3c-c276-6fd3-abdc60fc2657" type="rule" name="Offensive Strategy">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="e5f8e7d5-cc4d-98de-7098-a2bf2faa1d12" hidden="false" targetId="75f46c65-7f3d-f7a2-0075-2cbdf9092ce1" type="rule" name="Defending Battle Force">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="ac66-1514-ced3-ec8b" hidden="false" targetId="2be34f8c-efde-7b05-847f-1e6401147598" type="rule" name="Siege Objective"/>
     <infoLink id="53c3-8a9e-03aa-e9be" hidden="false" targetId="1273-d037-717e-9ffe" type="rule" name="Air Commander">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c551-cfba-54eb-2dec" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="190a-3611-f5b5-8837" hidden="false" targetId="8ca5-e7fb-9f47-27b9" type="rule" name="Combined Formation">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c551-cfba-54eb-2dec" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
   </infoLinks>
   <sharedSelectionEntries>
@@ -17304,22 +17259,8 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
           </modifiers>
         </infoLink>
         <infoLink id="838dbbec-1772-ad4c-9dc3-9aa31e3b9b0b" hidden="false" targetId="7fd4900f-cbd2-08dc-6966-d4fcfd445a28" type="rule" name="Warlord Trait: Planetstrike Defender">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
         <infoLink id="4ffe7f76-b3c4-55f4-b7cd-5edc766678e7" hidden="false" targetId="c9d28c63-1a53-8878-f2a2-146ed01dc705" type="rule" name="Warlord Trait: Planetstrike Attacker">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
         <infoLink id="c053-7fa4-4ee3-27e4" hidden="false" targetId="7645-dadb-756f-10a0" type="rule" name="Tactical Objectives - Space Marines"/>
         <infoLink id="0bd7-2072-387a-424b" hidden="false" targetId="bc77-6caf-fece-f198" type="rule" name="Warlord Trait: Space Marines"/>

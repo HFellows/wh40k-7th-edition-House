@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="024e-4897-c80b-a566" name="Inquisition: Codex (2013)" revision="2037" battleScribeVersion="2.03" authorName="BSData Developers" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="024e-4897-c80b-a566" name="Inquisition: Codex (2013)" revision="2038" battleScribeVersion="2.03" authorName="BSData Developers" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="6e6c7c90--pubN67430" name="Crusade of Fire"/>
     <publication id="6e6c7c90--pubN69307" name="IA5 Second Edition"/>
@@ -820,7 +820,6 @@ Sanctuary</description>
       <entryLinks>
         <entryLink id="f7c9-8eea-f98f-1273" hidden="false" collective="false" import="true" targetId="1a710990-fc10-3c8f-7ed4-3559f18edecf" type="selectionEntryGroup" name="Henchmen&apos;s Dedicated Transport"/>
         <entryLink id="62e4-c5a9-ce2a-bd3c" hidden="false" collective="false" import="true" targetId="89fe2cc9-3307-31f3-f9f4-112023d8702b" type="selectionEntryGroup" name="Henchman"/>
-        <entryLink id="9171-43e2-8661-aab1" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="a70c-34ed-9409-f15f" name="Elite" hidden="true" collective="false" import="true" targetId="c6e2-f98a-521e-3114" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="165a-a110-0a68-89a1" value="6">
@@ -850,13 +849,6 @@ Sanctuary</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="3d34-b67c-c0f2-0612" name="Inquisitorial Valkyrie Assault Carrier Squadron (FW)" publicationId="6e6c7c90--pubN70008" page="223" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="3d34-b67c-c0f2-0612-c274d0b0-5866-44bc-9810-91c136ae7438" hidden="false" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true" name="Fast Attack"/>
       </categoryLinks>
@@ -7800,13 +7792,6 @@ Note that Bike Squads count as being at full strength when they have eight Space
           </costs>
         </selectionEntry>
         <selectionEntry id="741803fa-b65a-338b-e7a2-63a088a433a4" name="Land Raider" page="0" hidden="false" collective="false" import="true" type="upgrade">
-          <modifiers>
-            <modifier type="set" field="hidden" value="true">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
           </constraints>
@@ -7901,13 +7886,6 @@ Note that Bike Squads count as being at full strength when they have eight Space
           </costs>
         </selectionEntry>
         <selectionEntry id="b0c9a35b-264d-34f5-a78e-65df4e1b2134" name="Land Raider Crusader" page="0" hidden="false" collective="false" import="true" type="upgrade">
-          <modifiers>
-            <modifier type="set" field="hidden" value="true">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
           </constraints>
@@ -8003,13 +7981,6 @@ Note that Bike Squads count as being at full strength when they have eight Space
           </costs>
         </selectionEntry>
         <selectionEntry id="17856331-e58c-3a04-7076-db49888f5b9a" name="Land Raider Redeemer" page="0" hidden="false" collective="false" import="true" type="upgrade">
-          <modifiers>
-            <modifier type="set" field="hidden" value="true">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
           </constraints>
@@ -8113,13 +8084,6 @@ Note that Bike Squads count as being at full strength when they have eight Space
           </costs>
         </selectionEntry>
         <selectionEntry id="cfbcefea-eb76-3086-ff44-9a0c808a8193" name="Valkyrie" publicationId="6e6c7c90--pubN70148" page="56" hidden="false" collective="false" import="true" type="model">
-          <modifiers>
-            <modifier type="set" field="hidden" value="true">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
           </constraints>
@@ -8278,11 +8242,6 @@ Note that Bike Squads count as being at full strength when they have eight Space
         </selectionEntry>
         <selectionEntry id="015867ce-fbe2-3a85-f50e-db0fc2136a15" name="Inquisitorial Land Raider Prometheus (FW)" publicationId="6e6c7c90--pubN70008" page="223" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>
-            <modifier type="set" field="hidden" value="true">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-              </conditions>
-            </modifier>
             <modifier type="set" field="hidden" value="true">
               <conditions>
                 <condition field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="4191-e705-8519-a90c" type="instanceOf"/>

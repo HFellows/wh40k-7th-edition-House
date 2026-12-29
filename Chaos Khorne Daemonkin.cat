@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="817a-7c40-e32e-edb3" name="Chaos Khorne Daemonkin" revision="2004" battleScribeVersion="2.03" authorName="BSData Developers" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="817a-7c40-e32e-edb3" name="Chaos Khorne Daemonkin" revision="2005" battleScribeVersion="2.03" authorName="BSData Developers" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="9b32-f1cf-pubN67779" name="Imperial Armour 13"/>
     <publication id="9b32-f1cf-pubN67880" name="IA13"/>
@@ -2323,7 +2323,6 @@ Heat Blast (Fire Sweep): If the controlling player wishes, any unit the model pa
       <entryLinks>
         <entryLink id="9896-faf5-7f03-b524" hidden="false" collective="false" import="true" targetId="f234-abe4-80f1-2c1e" type="selectionEntry" name="Chaos Rhino"/>
         <entryLink id="2229-f3d1-e421-1ba5" name="Mark of Khorne" hidden="false" collective="false" import="true" targetId="439b-9459-74a7-3b05" type="selectionEntry"/>
-        <entryLink id="ef75-4e0d-b8a9-c0cb" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -2586,7 +2585,6 @@ Heat Blast (Fire Sweep): If the controlling player wishes, any unit the model pa
       </selectionEntries>
       <entryLinks>
         <entryLink id="82ad-7edd-cb65-0a0e" name="Daemon of Khorne" hidden="false" collective="false" import="true" targetId="1d0d-1fee-8d91-7bd9" type="selectionEntry"/>
-        <entryLink id="65e3-55d6-a07e-dae6" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -2677,7 +2675,6 @@ Heat Blast (Fire Sweep): If the controlling player wishes, any unit the model pa
       </selectionEntries>
       <entryLinks>
         <entryLink id="b326-24d9-0812-421d" name="Daemon of Khorne" hidden="false" collective="false" import="true" targetId="1d0d-1fee-8d91-7bd9" type="selectionEntry"/>
-        <entryLink id="9ed6-b11e-ea8a-4e56" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -3064,7 +3061,6 @@ Heat Blast (Fire Sweep): If the controlling player wishes, any unit the model pa
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="e317-2bca-6f51-408b" name="Mark of Khorne" hidden="false" collective="false" import="true" targetId="439b-9459-74a7-3b05" type="selectionEntry"/>
-        <entryLink id="ac7d-7eae-7e62-2830" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -3283,7 +3279,6 @@ Heat Blast (Fire Sweep): If the controlling player wishes, any unit the model pa
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="104f-4146-b91a-2735" name="Mark of Khorne" hidden="false" collective="false" import="true" targetId="439b-9459-74a7-3b05" type="selectionEntry"/>
-        <entryLink id="1473-5d99-e801-f667" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -4379,7 +4374,6 @@ Heat Blast (Fire Sweep): If the controlling player wishes, any unit the model pa
           </modifiers>
         </entryLink>
         <entryLink id="fa92-e2d8-52e0-7c70" name="Mark of Khorne" hidden="false" collective="false" import="true" targetId="439b-9459-74a7-3b05" type="selectionEntry"/>
-        <entryLink id="4dcb-2d6b-cd32-e681" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -4441,13 +4435,6 @@ their Random Attacks.
       </costs>
     </selectionEntry>
     <selectionEntry id="581e-e134-4821-4b5d" name="Chaos Terminators" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="cfde-cfbb-ee55-5c8f" hidden="false" targetId="c573-9539-c944-eca6" type="rule" name="Blood for the Blood God!"/>
       </infoLinks>
@@ -5946,13 +5933,6 @@ their Random Attacks.
       </costs>
     </selectionEntry>
     <selectionEntry id="afa2-7b58-5ac2-b775" name="Heldrake" publicationId="9b32-f1cf-pubN97854" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="0a2b-c297-7d1f-c7a2" name="Heldrake" hidden="false" typeId="3a08-ea03-a598-8615" typeName="Flyer">
           <characteristics>
@@ -6023,13 +6003,6 @@ their Random Attacks.
       </costs>
     </selectionEntry>
     <selectionEntry id="5069-fdef-f6c7-93f2" name="Heldrake Flyer Wing" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="fa80-8bb9-c22f-a5ce" hidden="false" targetId="c573-9539-c944-eca6" type="rule" name="Blood for the Blood God!"/>
       </infoLinks>
@@ -6721,7 +6694,6 @@ D3 / Mutation
         <entryLink id="b09a-9b75-2a2b-b32c" hidden="false" collective="false" import="true" targetId="f234-abe4-80f1-2c1e" type="selectionEntry" name="Chaos Rhino"/>
         <entryLink id="91c2-e6b9-1da4-e031" name="Mark of Khorne" hidden="false" collective="false" import="true" targetId="439b-9459-74a7-3b05" type="selectionEntry"/>
         <entryLink id="0bac-8034-03be-d870" name="Daemon of Khorne" hidden="false" collective="false" import="true" targetId="1d0d-1fee-8d91-7bd9" type="selectionEntry"/>
-        <entryLink id="3985-a21a-d8c4-41ff" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -6893,7 +6865,6 @@ D3 / Mutation
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="4888-a2b0-61af-774c" name="Mark of Khorne" hidden="false" collective="false" import="true" targetId="439b-9459-74a7-3b05" type="selectionEntry"/>
-        <entryLink id="88bd-4f65-436b-f34d" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -7626,7 +7597,6 @@ Once per game at the start of the enemies psychic phase, you can declare that yo
       <entryLinks>
         <entryLink id="14ef-938f-1a40-86ce" name="Mark of Khorne" hidden="false" collective="false" import="true" targetId="439b-9459-74a7-3b05" type="selectionEntry"/>
         <entryLink id="f424-eb79-7238-335b" name="Daemon of Khorne" hidden="false" collective="false" import="true" targetId="1d0d-1fee-8d91-7bd9" type="selectionEntry"/>
-        <entryLink id="c3a2-16d7-f011-9f3e" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>

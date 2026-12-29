@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="115c-f550-f723-fee4" name="Astra Militarum: IASoV - Death Korps of Krieg Siege Regiment (2015)" revision="2009" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="115c-f550-f723-fee4" name="Astra Militarum: IASoV - Death Korps of Krieg Siege Regiment (2015)" revision="2010" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="eec64b43--pubN66370" name="Acheron.pdf"/>
     <publication id="eec64b43--pubN66798" name="40k Castigator.pdf"/>
@@ -706,21 +706,11 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="6549-44b5-4425-8486" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="7ce7dd42-91eb-e6fc-e0af-0196e3121951" name="Cypher" publicationId="eec64b43--pubN69619" page="0" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="maxInRoster" type="max"/>
       </constraints>
@@ -796,9 +786,6 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="4e35-6d2e-8706-6b68" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="190"/>
       </costs>
@@ -1160,7 +1147,6 @@
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="9f5d-b461-f2ca-9308" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="18"/>
@@ -1456,9 +1442,6 @@
           </selectionEntryGroups>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="0dbe-0bad-1d4e-5a88" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="18"/>
       </costs>
@@ -2102,7 +2085,6 @@
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="6d0f-2cc1-2b42-4dc5" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -2688,7 +2670,6 @@
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="35b8-ee9b-c551-eb39" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="12"/>
@@ -3228,9 +3209,6 @@
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
-          <entryLinks>
-            <entryLink id="0abf-3be0-3bda-b72c" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-          </entryLinks>
           <costs>
             <cost name="pts" typeId="points" value="50"/>
           </costs>
@@ -3591,9 +3569,6 @@
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
-          <entryLinks>
-            <entryLink id="9b20-aba4-3c6a-8848" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-          </entryLinks>
           <costs>
             <cost name="pts" typeId="points" value="70"/>
           </costs>
@@ -3716,9 +3691,6 @@
               </selectionEntries>
             </selectionEntryGroup>
           </selectionEntryGroups>
-          <entryLinks>
-            <entryLink id="ffd9-a4b7-18d9-06dc" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-          </entryLinks>
           <costs>
             <cost name="pts" typeId="points" value="60"/>
           </costs>
@@ -7563,22 +7535,8 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       <infoLinks>
         <infoLink id="ce1008f0-a6e6-27fc-aae0-64fed9f4c8ba" hidden="false" targetId="e0387285-c637-31a0-e2d3-6b870c40f53a" type="rule" name="Warlord"/>
         <infoLink id="e4022284-d226-457d-fbfa-6b3f40e8bac4" hidden="false" targetId="c9d28c63-1a53-8878-f2a2-146ed01dc705" type="rule" name="Warlord Trait: Planetstrike Attacker">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
         <infoLink id="6e5dde0c-3a3c-9f48-56d3-f4df6882f93b" hidden="false" targetId="7fd4900f-cbd2-08dc-6966-d4fcfd445a28" type="rule" name="Warlord Trait: Planetstrike Defender">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
         <infoLink id="2d51-c384-4ea6-9d9d" hidden="false" targetId="ade2-38f8-a7b6-848d" type="rule" name="Warlord Trait: Death Korps of Krieg"/>
       </infoLinks>

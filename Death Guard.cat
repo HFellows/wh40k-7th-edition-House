@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="bd20-fbd0-60ac-5d9b" name="Death Guard" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="10" revision="13" authorName="gibbous" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="bd20-fbd0-60ac-5d9b" name="Death Guard" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="10" revision="14" authorName="gibbous" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink type="catalogue" name="Chaos Space Marines: Codex (2012)" id="bc56-1d38-7e02-f4a0" targetId="b823-fe32-4af1-77d0"/>
     <catalogueLink type="catalogue" name="Chaos Daemons: Codex" id="9411-ed29-1e97-83d7" targetId="3e09-cab2-8d10-14ff"/>
@@ -156,7 +156,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Melee Weapon" id="ea5b-448c-f551-08bf" hidden="false" collective="false" import="true" defaultSelectionEntryId="0fd5-64c6-814a-4587">
+        <selectionEntryGroup name="Melee Weapon" id="ea5b-448c-f551-08bf" hidden="false" collective="false" import="true" defaultSelectionEntryId="f023-4efb-986e-9064">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="6cdf-6bc6-8337-f4ad" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="ac12-ae76-0c7d-70e2" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -372,7 +372,7 @@
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Turret Weapon" id="5858-2130-218b-4058" hidden="false" collective="false" import="true" defaultSelectionEntryId="0f5a-6876-7209-f2f5">
+        <selectionEntryGroup name="Turret Weapon" id="5858-2130-218b-4058" hidden="false" collective="false" import="true" defaultSelectionEntryId="ed9e-f9ac-3e94-09c3">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="32fe-6953-34db-7619" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="87f1-c73c-4673-45ed" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -470,7 +470,7 @@
         </rule>
       </rules>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Predators" id="a66f-d0f0-4f51-8545" hidden="false" collective="false" import="true" defaultSelectionEntryId="de7a-be15-1081-ccf7">
+        <selectionEntryGroup name="Predators" id="a66f-d0f0-4f51-8545" hidden="false" collective="false" import="true" defaultSelectionEntryId="8e57-258c-2f8e-05f2">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="f1a7-19f9-9b62-b3f8" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="2bd3-f8b6-458c-d081" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -615,7 +615,7 @@
         </rule>
       </rules>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Vindicators" id="6829-75e8-13ef-fed5" hidden="false" collective="false" import="true" defaultSelectionEntryId="f663-cf63-f32b-dc96">
+        <selectionEntryGroup name="Vindicators" id="6829-75e8-13ef-fed5" hidden="false" collective="false" import="true" defaultSelectionEntryId="1ae8-258a-18ba-4072">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="0577-6375-8860-a33d" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="6134-d597-d2ae-21e1" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -769,7 +769,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Heavy Flamer side" id="9c62-71b2-6067-ccf0" hidden="false" collective="false" import="true" defaultSelectionEntryId="fca7-c1f0-9d29-b348">
+        <selectionEntryGroup name="Heavy Flamer side" id="9c62-71b2-6067-ccf0" hidden="false" collective="false" import="true" defaultSelectionEntryId="2d2b-de0e-b0bd-0246">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="c066-1d88-b64d-feac" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="4878-c857-4583-6eb2" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -809,7 +809,7 @@
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Reaper Autocannon Side" id="18e4-dfff-23aa-bf5a" hidden="false" collective="false" import="true" defaultSelectionEntryId="c5fb-668c-e703-5641">
+        <selectionEntryGroup name="Reaper Autocannon Side" id="18e4-dfff-23aa-bf5a" hidden="false" collective="false" import="true" defaultSelectionEntryId="b969-5be8-f510-19a8">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="1bc1-db26-d198-a50a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="d1f8-c796-9661-b4ae" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -980,7 +980,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Main Weapons" id="a222-7462-9200-3e2e" hidden="false" collective="false" import="true" defaultSelectionEntryId="9af6-eef7-e09c-1393">
+        <selectionEntryGroup name="Main Weapons" id="a222-7462-9200-3e2e" hidden="false" collective="false" import="true" defaultSelectionEntryId="0112-cb96-f44d-56d0">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="3af9-d09c-cffb-ddc1" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="8e6d-f087-ea53-0f0d" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -1079,7 +1079,7 @@
         <infoLink name="Helbrute" id="6d9e-8827-9f1d-0926" hidden="false" targetId="bf5dcee5-af6b-47cf-82b6-b6aef6876d7d" type="profile"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Range Weapon" id="534a-c099-ca7a-9a3f" hidden="false" collective="false" import="true" defaultSelectionEntryId="e26f-6d58-6baf-f508">
+        <selectionEntryGroup name="Range Weapon" id="534a-c099-ca7a-9a3f" hidden="false" collective="false" import="true" defaultSelectionEntryId="0826-5b76-7a5a-bb05">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="18fb-d80d-e6cc-d20f" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="5103-d871-19f8-57b0" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -1184,7 +1184,7 @@
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Missile launcher w/ frag + krak" hidden="false" id="1bb6-6905-3ece-b7e4" page="0" collective="false">
               <modifiers>
-                <modifier type="decrement" value="1" field="848d-1f4f-8400-3814">
+                <modifier type="decrement" value="1" field="ddec-0009-c4a5-3b60">
                   <repeats>
                     <repeat value="1" repeats="1" field="selections" scope="b34e-9e19-9b54-1ea3" childId="0a38-f5fc-2bd3-3f3a" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                   </repeats>
@@ -1203,7 +1203,7 @@
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Melee Weapon" id="6d93-548c-37f6-4d1d" hidden="false" collective="false" import="true" defaultSelectionEntryId="bc7f-b5f6-fc59-ac86">
+        <selectionEntryGroup name="Melee Weapon" id="6d93-548c-37f6-4d1d" hidden="false" collective="false" import="true" defaultSelectionEntryId="efb0-037c-e415-9ba2">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="3d80-4a2b-4bfd-e71c" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b760-559c-1406-5e8b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -1268,7 +1268,7 @@
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Missile launcher w/ frag + krak" hidden="false" id="0a38-f5fc-2bd3-3f3a" page="0" collective="false">
               <modifiers>
-                <modifier type="decrement" value="1" field="848d-1f4f-8400-3814">
+                <modifier type="decrement" value="1" field="49f3-d181-5bbc-d922">
                   <repeats>
                     <repeat value="1" repeats="1" field="selections" scope="b34e-9e19-9b54-1ea3" childId="1bb6-6905-3ece-b7e4" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                   </repeats>
@@ -1341,7 +1341,7 @@
         <categoryLink name="Fast Attack" hidden="false" id="b4ed-00f5-8ce9-f980" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Weapon" id="f2c7-8d63-c2cd-a11c" hidden="false" collective="false" import="true" defaultSelectionEntryId="2d2d-f6b3-a50c-30b8">
+        <selectionEntryGroup name="Weapon" id="f2c7-8d63-c2cd-a11c" hidden="false" collective="false" import="true" defaultSelectionEntryId="dbfc-9d40-32ba-3fe9">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="c2e3-6019-a250-bc5a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="91d5-d625-e4cb-ed8f" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -1707,7 +1707,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Main Weapon" id="86a9-19b3-2537-48a0" hidden="false" collective="false" import="true" defaultSelectionEntryId="5b56-deb3-b597-af27">
+        <selectionEntryGroup name="Main Weapon" id="86a9-19b3-2537-48a0" hidden="false" collective="false" import="true" defaultSelectionEntryId="ccc2-fd84-1096-dbd1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="e091-a6a1-2122-21ac" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="3307-bcae-ee57-a93f" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2114,7 +2114,7 @@
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Spawn" hidden="false" id="0c35-88ad-2e08-839f" publicationId="5af86795--pubN180378" collective="false">
       <selectionEntryGroups>
-        <selectionEntryGroup name="1-3 Units of Chaos Spawn" id="4611-c670-8d09-9edd" hidden="false" collective="false" import="true" defaultSelectionEntryId="aefd-05b5-fe84-edd3">
+        <selectionEntryGroup name="1-3 Units of Chaos Spawn" id="4611-c670-8d09-9edd" hidden="false" collective="false" import="true" defaultSelectionEntryId="f3cb-c869-0a7b-2677">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="4052-6826-dcf6-cc9e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="48e9-920e-4278-100e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2159,7 +2159,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Veterans of the Long War" hidden="false" id="8d49-2a55-d9e9-69fd" collective="false">
       <modifiers>
-        <modifier type="set" value="1" field="20a7-60a5-fa25-61fb">
+        <modifier type="set" value="1" field="c7de-9938-9c24-2d98">
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
@@ -2512,7 +2512,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
       <selectionEntryGroups>
         <selectionEntryGroup name="Heavy Weapons" id="7636-5ebf-6fae-96aa" hidden="false" collective="false" import="true">
           <modifiers>
-            <modifier type="increment" value="1" field="848d-1f4f-8400-3814">
+            <modifier type="increment" value="1" field="4713-caf1-790b-be61">
               <repeats>
                 <repeat value="10" repeats="1" field="selections" scope="parent" childId="model" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </repeats>
@@ -2561,7 +2561,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
         <entryLink import="true" name="Mark of Nurgle" hidden="false" id="fdc0-d533-a100-a198" type="selectionEntry" targetId="2103-2fbb-940d-b1b8"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="16f7-a9c3-7a9b-d599" hidden="false" collective="false" import="true" defaultSelectionEntryId="89a1-e676-5224-1b3a">
+        <selectionEntryGroup name="Armour" id="16f7-a9c3-7a9b-d599" hidden="false" collective="false" import="true" defaultSelectionEntryId="c77f-c7b4-fb08-8b3b">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="42ca-2345-0a6e-7d7e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="4830-e5ec-ee74-dacb" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2659,7 +2659,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
                 <condition type="equalTo" value="1" field="selections" scope="parent" childId="31b5-e2e1-a3f8-43dd" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
             </modifier>
-            <modifier type="set" value="0" field="848d-1f4f-8400-3814">
+            <modifier type="set" value="0" field="f7d4-7194-81c1-48c0">
               <conditions>
                 <condition type="equalTo" value="1" field="selections" scope="parent" childId="31b5-e2e1-a3f8-43dd" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
@@ -2725,7 +2725,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
             <constraint type="max" value="2" field="selections" scope="parent" shared="false" id="1313-e643-f071-2c32" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <selectionEntryGroups>
-            <selectionEntryGroup name="Terminator Melee Weapon" id="c455-653e-f8e5-6cb1" hidden="false" collective="false" import="true" defaultSelectionEntryId="4084-f0f8-c3fe-44c5">
+            <selectionEntryGroup name="Terminator Melee Weapon" id="c455-653e-f8e5-6cb1" hidden="false" collective="false" import="true" defaultSelectionEntryId="6a6e-1624-0891-f5a9">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="1210-ae08-6da2-1ab3" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
@@ -2769,7 +2769,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
                 <entryLink import="true" name="Chaos Artefact Weapons" hidden="false" id="dead-6ec9-a11b-728a" collective="false" targetId="7bda-7c33-ecff-a43a" type="selectionEntryGroup"/>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup name="Terminator Ranged Weapon" id="c1e4-71c4-6d1b-9724" hidden="false" collective="false" import="true" defaultSelectionEntryId="ca18-e45b-84e4-548a">
+            <selectionEntryGroup name="Terminator Ranged Weapon" id="c1e4-71c4-6d1b-9724" hidden="false" collective="false" import="true" defaultSelectionEntryId="d074-a006-cab8-364f">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="83d7-8db8-71b4-213e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
@@ -2955,7 +2955,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
             </selectionEntry>
           </selectionEntries>
           <selectionEntryGroups>
-            <selectionEntryGroup name="Ranged Weapons" id="88e5-1c5c-b4e2-cd8d" hidden="false" collective="false" import="true" defaultSelectionEntryId="4d77-3b37-6109-2d23">
+            <selectionEntryGroup name="Ranged Weapons" id="88e5-1c5c-b4e2-cd8d" hidden="false" collective="false" import="true" defaultSelectionEntryId="e49e-2f46-bf61-19fb">
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="f406-6d89-ba00-cf8b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
@@ -3038,12 +3038,12 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Enhanced" hidden="false" id="ad50-b7ad-cb75-29b9" page="0" collective="false">
           <modifiers>
-            <modifier type="set" value="1" field="9f51-9bd7-1df7-3d55">
+            <modifier type="set" value="1" field="6a1e-1dbe-7dfe-5af0">
               <repeats>
                 <repeat value="1" repeats="1" field="selections" scope="roster" childId="3a87-ca84-c18e-2a1d" shared="true" roundUp="false" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
               </repeats>
             </modifier>
-            <modifier type="set" value="1" field="848d-1f4f-8400-3814">
+            <modifier type="set" value="1" field="fbc7-0c4d-00f9-8e05">
               <repeats>
                 <repeat value="1" repeats="1" field="selections" scope="roster" childId="3a87-ca84-c18e-2a1d" shared="true" roundUp="false" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
               </repeats>
@@ -3335,7 +3335,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
                     <entryLink import="true" name="Terminator Power Weapon options (0pts)" hidden="false" id="4722-c786-faf0-f2d1" collective="false" targetId="94e9-bc93-c368-731a" type="selectionEntryGroup"/>
                   </entryLinks>
                 </selectionEntryGroup>
-                <selectionEntryGroup name="Ranged Weapon arm" id="07f0-eaa0-19e4-07d9" hidden="false" collective="false" import="true" defaultSelectionEntryId="c664-6749-f2d8-3aac">
+                <selectionEntryGroup name="Ranged Weapon arm" id="07f0-eaa0-19e4-07d9" hidden="false" collective="false" import="true" defaultSelectionEntryId="bebb-1859-0b64-b689">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="c3e0-209b-7133-ce59" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="c2e5-be3c-4485-b65d" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3354,7 +3354,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
                     </selectionEntry>
                     <selectionEntry type="upgrade" import="true" name="Lightning Claw" hidden="false" id="24c5-f4cd-3a91-0f7a" page="0" collective="false">
                       <modifiers>
-                        <modifier type="set" value="1" field="848d-1f4f-8400-3814">
+                        <modifier type="set" value="1" field="0565-a344-c19a-469a">
                           <conditions>
                             <condition type="atLeast" value="1" field="selections" scope="e0d8-bf64-e848-847b" childId="2bc4-17df-3d1a-3b23" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                           </conditions>
@@ -3418,7 +3418,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
                 <constraint type="max" value="2" field="selections" scope="parent" shared="false" id="1273-d250-68d7-3be5" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Heavy Weapon" id="7d06-9238-e2c2-cf69" hidden="false" collective="false" import="true" defaultSelectionEntryId="1107-dd5e-f548-fcc0">
+                <selectionEntryGroup name="Heavy Weapon" id="7d06-9238-e2c2-cf69" hidden="false" collective="false" import="true" defaultSelectionEntryId="7a36-9a38-ec25-9081">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="03d7-9917-4b3d-9fd5" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="933e-1809-94fe-1a4b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3490,7 +3490,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
                     </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
-                <selectionEntryGroup name="Melee Weapon Arm" id="42ad-e846-8bab-fd7f" hidden="false" collective="false" import="true" defaultSelectionEntryId="e364-7261-7b8b-e52a">
+                <selectionEntryGroup name="Melee Weapon Arm" id="42ad-e846-8bab-fd7f" hidden="false" collective="false" import="true" defaultSelectionEntryId="4dca-7f9f-fe77-0fb9">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="b0c4-002d-b8aa-e546" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="fa2f-0c98-d38b-5740" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3561,7 +3561,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
                 <infoLink name="Champion of Chaos" id="4378-352f-168c-d3f4" hidden="false" targetId="ae970133-d0be-0936-0b4b-009985e0be18" type="rule"/>
               </infoLinks>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Melee Weapon Arm" id="6ace-ad2d-6e12-205f" hidden="false" collective="false" import="true" defaultSelectionEntryId="d63d-af3e-33cc-10f4">
+                <selectionEntryGroup name="Melee Weapon Arm" id="6ace-ad2d-6e12-205f" hidden="false" collective="false" import="true" defaultSelectionEntryId="f822-1c14-e901-0606">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="ed32-b27a-f002-1471" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="f29e-9aee-6bed-cefd" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3596,7 +3596,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
                     <entryLink import="true" name="Terminator Power Weapon options (0pts)" hidden="false" id="f822-1c14-e901-0606" collective="false" targetId="94e9-bc93-c368-731a" type="selectionEntryGroup"/>
                   </entryLinks>
                 </selectionEntryGroup>
-                <selectionEntryGroup name="Ranged Weapon Arm" id="58c6-9d8d-fece-e4bf" hidden="false" collective="false" import="true" defaultSelectionEntryId="7cfb-8182-f228-4557">
+                <selectionEntryGroup name="Ranged Weapon Arm" id="58c6-9d8d-fece-e4bf" hidden="false" collective="false" import="true" defaultSelectionEntryId="f543-68f8-2bac-9449">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="3c6b-56cd-c296-c02c" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b5df-3666-606a-9c04" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -3726,7 +3726,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
             </selectionEntry>
           </selectionEntries>
           <selectionEntryGroups>
-            <selectionEntryGroup name="Weapons" id="da94-9105-6756-4d43" hidden="false" collective="false" import="true" defaultSelectionEntryId="2e52-630e-f296-b96f">
+            <selectionEntryGroup name="Weapons" id="da94-9105-6756-4d43" hidden="false" collective="false" import="true" defaultSelectionEntryId="420a-897e-428b-f54a">
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3435-00ac-6333-d6d3" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                 <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="a89d-fe84-978e-96b5" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4080,7 +4080,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Weapon" id="5b67-2c10-40cf-007e" hidden="false" collective="false" import="true" defaultSelectionEntryId="fce8-54c1-b14f-7901">
+        <selectionEntryGroup name="Weapon" id="5b67-2c10-40cf-007e" hidden="false" collective="false" import="true" defaultSelectionEntryId="3144-389d-8453-6eae">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="1a17-e986-72c2-9027" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="ecf9-4207-9094-d1ec" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4213,7 +4213,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Close Combat Weapon" hidden="false" id="6185-04c8-5d69-8918" page="0" collective="false">
           <modifiers>
-            <modifier type="increment" value="1" field="848d-1f4f-8400-3814">
+            <modifier type="increment" value="1" field="66d9-1fef-ffed-640f">
               <repeats>
                 <repeat value="1" repeats="1" field="selections" scope="parent" childId="562e-3b5d-6086-c356" shared="true" roundUp="false" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </repeats>
@@ -4486,7 +4486,7 @@ At the end of a phase that the Black Mace caused an unsaved wound, all non vehic
         </selectionEntry>
         <selectionEntry type="model" import="true" name="Obliterator" hidden="false" id="b89b-f7c9-bb93-f12d" page="0" collective="false">
           <modifiers>
-            <modifier type="set" value="3" field="20a7-60a5-fa25-61fb">
+            <modifier type="set" value="3" field="844d-f776-362f-7d64">
               <conditions>
                 <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="be3e-2b76-2fc2-46ce" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
@@ -4593,7 +4593,7 @@ TL Plasma Gun</description>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Additional Mastery Level" hidden="false" id="de93-8275-7653-4b9e" page="0" collective="false">
           <modifiers>
-            <modifier type="set" value="2" field="20a7-60a5-fa25-61fb">
+            <modifier type="set" value="2" field="5e29-5e4b-b50c-c61c">
               <conditions>
                 <condition type="equalTo" value="1" field="selections" scope="parent" childId="c1fd-4fa8-e4da-3f97" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
@@ -4609,7 +4609,7 @@ TL Plasma Gun</description>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armour" id="2876-cc25-41f2-d110" hidden="false" collective="false" import="true" defaultSelectionEntryId="391a-892d-6288-e8ea">
+        <selectionEntryGroup name="Armour" id="2876-cc25-41f2-d110" hidden="false" collective="false" import="true" defaultSelectionEntryId="db15-b6ce-799c-3add">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="6ef8-e9f6-0815-601b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="d15b-b2da-3db6-711f" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4660,7 +4660,7 @@ TL Plasma Gun</description>
         </selectionEntryGroup>
         <selectionEntryGroup name="Mount / Jump pack / Chaos bike" id="c1cb-6f54-0840-474f" hidden="false" collective="false" import="true">
           <modifiers>
-            <modifier type="set" value="0" field="848d-1f4f-8400-3814">
+            <modifier type="set" value="0" field="8714-2779-4172-329b">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="parent" childId="70cc-b561-39ec-85f3" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
@@ -4708,7 +4708,7 @@ TL Plasma Gun</description>
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Palanquin of Nurgle" hidden="false" id="82c3-0a5f-4fae-dbf7" page="0" collective="false">
               <modifiers>
-                <modifier type="set" value="1" field="848d-1f4f-8400-3814">
+                <modifier type="set" value="1" field="4e6b-2ac5-64cc-587f">
                   <conditions>
                     <condition type="equalTo" value="1" field="selections" scope="parent" childId="ff5e-b119-b442-9f0b" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                   </conditions>
@@ -4795,12 +4795,12 @@ TL Plasma Gun</description>
         </selectionEntryGroup>
         <selectionEntryGroup name="Terminator Weapons" id="7fe2-3e72-c165-c981" hidden="true" collective="false" import="true">
           <modifiers>
-            <modifier type="set" value="2" field="20a7-60a5-fa25-61fb">
+            <modifier type="set" value="2" field="f9b8-a0dc-828e-2029">
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="parent" childId="70cc-b561-39ec-85f3" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
             </modifier>
-            <modifier type="set" value="2" field="848d-1f4f-8400-3814">
+            <modifier type="set" value="2" field="ba84-921d-2b80-2349">
               <conditions>
                 <condition type="equalTo" value="1" field="selections" scope="parent" childId="70cc-b561-39ec-85f3" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
@@ -4816,7 +4816,7 @@ TL Plasma Gun</description>
             <constraint type="max" value="0" field="selections" scope="parent" shared="false" id="ba84-921d-2b80-2349" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
           <selectionEntryGroups>
-            <selectionEntryGroup name="Terminator Melee Weapon" id="a5d6-ce43-bba2-5f26" hidden="false" collective="false" import="true" defaultSelectionEntryId="b037-0c1a-8315-67d6">
+            <selectionEntryGroup name="Terminator Melee Weapon" id="a5d6-ce43-bba2-5f26" hidden="false" collective="false" import="true" defaultSelectionEntryId="24df-6ee6-7d8d-7605">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="f92f-8281-2bc0-0d0e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
@@ -5622,7 +5622,7 @@ TL Plasma Gun</description>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Close Combat Weapon" id="c66b-a447-86be-8d53" hidden="false" collective="false" import="true" defaultSelectionEntryId="da13-641a-bb82-4082">
+        <selectionEntryGroup name="Close Combat Weapon" id="c66b-a447-86be-8d53" hidden="false" collective="false" import="true" defaultSelectionEntryId="0a2d-2705-837f-caf8">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="e2f0-7680-f1bc-a871" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="af41-f232-d86c-430c" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5644,7 +5644,7 @@ TL Plasma Gun</description>
             <entryLink import="true" name="Chaos Artefact Weapons" hidden="false" id="b72e-eb42-f747-ad5f" collective="false" targetId="7bda-7c33-ecff-a43a" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Ranged Weapon" id="0357-36ac-d592-70bd" hidden="false" collective="false" import="true" defaultSelectionEntryId="691f-4b87-fcfa-e9df">
+        <selectionEntryGroup name="Ranged Weapon" id="0357-36ac-d592-70bd" hidden="false" collective="false" import="true" defaultSelectionEntryId="1713-25df-0c53-03bb">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="d2a0-fc5b-c5ce-88d4" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="cde9-22ab-e5c4-151b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -5794,7 +5794,7 @@ Nominate one piece of terrain in the enemy deployment zone (that is not a purcha
           <entryLinks>
             <entryLink import="true" name="Gift of Mutation" hidden="false" id="1ea0-a605-dfad-cec0" collective="false" targetId="2486-fac0-a7b8-b110" type="selectionEntry">
               <modifiers>
-                <modifier type="set" value="2" field="4253-6b9f-0837-64e5"/>
+                <modifier type="set" value="2" field="5a12-7075-3a70-bc65"/>
               </modifiers>
             </entryLink>
             <entryLink import="true" name="Close Combat Weapon" hidden="false" id="fb5d-e69a-354c-0fe2" collective="false" targetId="73ec-1ed3-aa0d-c08c" type="selectionEntry"/>
@@ -6451,7 +6451,7 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
         <categoryLink name="Elites" hidden="false" id="47a9-766f-4a7b-6aa6" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Twin Linked Heavy Bolter Arm" id="43fd-6841-8d3a-ef7c" hidden="false" collective="false" import="true" defaultSelectionEntryId="3e06-a176-8ba1-04c9">
+        <selectionEntryGroup name="Twin Linked Heavy Bolter Arm" id="43fd-6841-8d3a-ef7c" hidden="false" collective="false" import="true" defaultSelectionEntryId="e5f9-2caa-d2b5-9c67">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="0624-202f-2be8-24d6" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="1aa2-5861-e7e5-7bc2" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -6536,7 +6536,7 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
                 <infoLink name="Chainfist" id="f2ea-eabc-217a-7b5e" hidden="false" targetId="8194-4688-65b3-f996" type="profile"/>
               </infoLinks>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Inbuilt weapon" id="b087-496f-9840-4788" hidden="false" collective="false" import="true" defaultSelectionEntryId="59a7-9bc9-1759-587d">
+                <selectionEntryGroup name="Inbuilt weapon" id="b087-496f-9840-4788" hidden="false" collective="false" import="true" defaultSelectionEntryId="190a-99c1-a9a8-6101">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="565f-64b8-d672-434b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="ce7f-bb6a-ba54-7e95" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -6598,7 +6598,7 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
                 <infoLink name="Dreadnought Close Combat Weapon" id="a8a4-1965-3d0c-3434" hidden="false" targetId="3b26-3098-155f-0e58" type="profile"/>
               </infoLinks>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Inbuilt weapon" id="11d9-3d07-2edf-93ee" hidden="false" collective="false" import="true" defaultSelectionEntryId="fb51-7240-0a40-b0bd">
+                <selectionEntryGroup name="Inbuilt weapon" id="11d9-3d07-2edf-93ee" hidden="false" collective="false" import="true" defaultSelectionEntryId="d417-b42e-77e0-863e">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="2ec5-4583-0ba0-9e09" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="fa0d-dab4-5bb2-0f51" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -6660,7 +6660,7 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Dreadnought Close Combat weapon Arm" id="da22-97a9-4642-5c2c" hidden="false" collective="false" import="true" defaultSelectionEntryId="a048-3e13-b52f-34e9">
+        <selectionEntryGroup name="Dreadnought Close Combat weapon Arm" id="da22-97a9-4642-5c2c" hidden="false" collective="false" import="true" defaultSelectionEntryId="f121-77b7-f60d-1237">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="8c15-90a2-837c-886a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="1fc7-da23-f1c0-2828" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -6711,7 +6711,7 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
                 <infoLink name="Dreadnought Close Combat Weapon" id="8bbc-4df4-f61d-5f4f" hidden="false" targetId="3b26-3098-155f-0e58" type="profile"/>
               </infoLinks>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Inbuilt weapon" id="9b88-ae59-900f-cbf8" hidden="false" collective="false" import="true" defaultSelectionEntryId="7b9d-24c0-e53c-4cb9">
+                <selectionEntryGroup name="Inbuilt weapon" id="9b88-ae59-900f-cbf8" hidden="false" collective="false" import="true" defaultSelectionEntryId="3441-e148-14c9-9674">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="25ae-5174-f96c-e7d8" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="f91d-8e15-9682-8098" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -6776,7 +6776,7 @@ If a Chaos Contemptor suffers an explosion result, add +D3 to the explosion radi
                 <infoLink name="Chainfist" id="aa52-6288-d999-e65e" hidden="false" targetId="8194-4688-65b3-f996" type="profile"/>
               </infoLinks>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Inbuilt weapon" id="60dd-8a2b-880e-55ec" hidden="false" collective="false" import="true" defaultSelectionEntryId="880b-e20b-dde7-afaa">
+                <selectionEntryGroup name="Inbuilt weapon" id="60dd-8a2b-880e-55ec" hidden="false" collective="false" import="true" defaultSelectionEntryId="e23c-be7d-e5bd-af38">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="70f0-f885-39f3-9b24" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="391b-7172-30d5-3740" percentValue="false" includeChildSelections="false" includeChildForces="false"/>

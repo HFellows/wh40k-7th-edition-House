@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="b258-5935-3f40-7af6" name="Tau Empire: Codex (2015)" revision="2014" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="b258-5935-3f40-7af6" name="Tau Empire: Codex (2015)" revision="2015" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="24a0-49b6-pubN65537" name="Codex: Tau Empire (2015), Kau&apos;yon (2015), Mont&apos;ka (2015), Imperial Armour 4: Second Edition (2012), Death From the Skies (2016)"/>
     <publication id="24a0-49b6-pubN65836" name="Mont&apos;ka"/>
@@ -2185,13 +2185,6 @@ Killing Blade: Rending until the end of the current phase.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="13602f3a-b73f-1b41-17a0-dca7782d4bf0" name="AX3 Razorshark Strike Fighter" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="minSelections" type="min"/>
         <constraint field="selections" scope="parent" value="-1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
@@ -2293,13 +2286,6 @@ Killing Blade: Rending until the end of the current phase.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="76e4-7f6d-0c56-95df" name="AX3 Razorshark Strike Fighter Wing" publicationId="24a0-49b6-pubN77858" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="bfeb-db0f-4845-31ff" hidden="false" targetId="516b-65e7-7ff6-13c6" type="rule" name="Wing Leader (Tau Empire)"/>
       </infoLinks>
@@ -2319,13 +2305,6 @@ Killing Blade: Rending until the end of the current phase.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="37423448-21bf-e3ff-cb66-f2cbbb21fe3a" name="AX39 Sun Shark Bomber" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="4946-9f30-1914-6520" name="AX39 Sun Shark Bomber" hidden="false" typeId="3a08-ea03-a598-8615" typeName="Flyer">
           <characteristics>
@@ -2486,13 +2465,6 @@ Killing Blade: Rending until the end of the current phase.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="ba23-ca86-c08a-78df" name="AX39 Sun Shark Bomber Wing" publicationId="24a0-49b6-pubN77858" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="f3b1-87ec-cbcd-006b" hidden="false" targetId="516b-65e7-7ff6-13c6" type="rule" name="Wing Leader (Tau Empire)"/>
       </infoLinks>
@@ -2512,13 +2484,6 @@ Killing Blade: Rending until the end of the current phase.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="38156693-0c4e-0842-75c0-1029e1429221" name="Barracuda Air Superiority Fighter [FW]" publicationId="24a0-49b6-pubN79032" page="185" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="71b5-f1cc-8148-d6ae" name="Barracuda" publicationId="24a0-49b6-pubN79032" page="155" hidden="false" typeId="3a08-ea03-a598-8615" typeName="Flyer">
           <characteristics>
@@ -2936,7 +2901,6 @@ Killing Blade: Rending until the end of the current phase.</description>
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="24fe-3768-ef8a-9c76" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -3336,7 +3300,6 @@ Killing Blade: Rending until the end of the current phase.</description>
       </rules>
       <infoLinks>
         <infoLink id="38c8fbc3-cab8-6507-ed14-e14e14551b4c" hidden="false" targetId="ef3b-09c6-4024-cd37" type="rule" name="Independent Character"/>
-        <infoLink id="55be3f31-b9ef-754d-b536-cfbbbbbcd44e" hidden="false" targetId="1c72-b2a6-9ff3-8662" type="rule" name="Split Fire"/>
         <infoLink id="c7588014-9fa1-764b-9cc6-2cc5dc83015a" hidden="false" targetId="78ddae03-5da8-9e14-15b3-6a24882e5b8f" type="rule" name="Supporting Fire"/>
       </infoLinks>
       <selectionEntries>
@@ -4326,7 +4289,6 @@ Killing Blade: Rending until the end of the current phase.</description>
         <infoLink id="8f5f-7bf9-7799-5d82" hidden="false" targetId="d3e5-b43d-a89c-3bd8" type="rule" name="Jink"/>
         <infoLink id="a1db-e8ce-30e6-5d0a" hidden="false" targetId="c2d5-d82e-74f8-fe82" type="rule" name="Outflank"/>
         <infoLink id="e497-776a-12d7-da1e" hidden="false" targetId="540d-b15f-f709-3bf9" type="rule" name="Precision Shots"/>
-        <infoLink id="bdea-b173-cfcc-eecf" hidden="false" targetId="1c72-b2a6-9ff3-8662" type="rule" name="Split Fire"/>
       </infoLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="df28-ef21-cded-ca90" name="Drone teams - 4 required" hidden="false" collective="false" import="true" defaultSelectionEntryId="7d36-d9a4-3941-fde1">
@@ -4440,13 +4402,6 @@ Killing Blade: Rending until the end of the current phase.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="c0c22c08-5442-4d47-90df-fc6c90c910c9" name="DX-6 &apos;Remora&apos; Drone Fighter Squadron [FW]" publicationId="24a0-49b6-pubN79032" page="262" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="c0c22c08-5442-4d47-90df-fc6c90c910c9-c274d0b0-5866-44bc-9810-91c136ae7438" hidden="false" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true" name="Fast Attack"/>
       </categoryLinks>
@@ -5044,13 +4999,6 @@ Killing Blade: Rending until the end of the current phase.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="5b99a20b-1940-60df-c927-a74e8a5678a7" name="Goaded Great Knarloc [FW]" publicationId="24a0-49b6-pubN79032" page="168" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="4d9f3ad6-7e50-1882-eede-9dc4ee23ba30" hidden="false" targetId="7ecc-bc3d-6e22-63dc" type="rule" name="Move Through Cover"/>
         <infoLink id="b1a7ba79-1a79-fa50-eaaf-7aaba72f9f80" hidden="false" targetId="3bd805a8-f677-aad7-ebf8-a09f2c5c53fe" type="rule" name="Herd"/>
@@ -5391,9 +5339,6 @@ Killing Blade: Rending until the end of the current phase.</description>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="89c1-ef60-812e-6267" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="1"/>
       </costs>
@@ -5886,9 +5831,6 @@ Killing Blade: Rending until the end of the current phase.</description>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="c4de-c5c3-4a3b-1a00" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -5948,9 +5890,6 @@ Killing Blade: Rending until the end of the current phase.</description>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="8176-685f-700c-5ca3" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -6630,13 +6569,6 @@ Killing Blade: Rending until the end of the current phase.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="e224a425-6590-2af5-ae2d-e0fd4bdf1fda" name="Mounted Great Knarloc [FW]" publicationId="24a0-49b6-pubN79032" page="168" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="7dd0d154-4b34-7a59-e649-75a81d77b5e0" hidden="false" targetId="39c6-1f20-a156-47f4" type="rule" name="Fleet"/>
         <infoLink id="331f1edf-794d-009e-2cd6-f97e9ee855ed" hidden="false" targetId="7ecc-bc3d-6e22-63dc" type="rule" name="Move Through Cover"/>
@@ -7562,7 +7494,6 @@ Killing Blade: Rending until the end of the current phase.</description>
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="de26-e5be-88d5-556c" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -7785,9 +7716,6 @@ Killing Blade: Rending until the end of the current phase.</description>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="c7ad-34c9-33c6-2de1" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="240"/>
       </costs>
@@ -9116,9 +9044,6 @@ Killing Blade: Rending until the end of the current phase.</description>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="7866-374b-a1ef-6334" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="125"/>
       </costs>
@@ -9282,7 +9207,6 @@ Killing Blade: Rending until the end of the current phase.</description>
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="281b-d5c7-1dcc-63c2" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -10468,7 +10392,6 @@ Killing Blade: Rending until the end of the current phase.</description>
                   </constraints>
                   <infoLinks>
                     <infoLink id="3b36-d1de-4346-177b" hidden="false" targetId="b6466a4f-626b-798c-6e32-acee6a2cf16d" type="profile" name="Target Lock"/>
-                    <infoLink id="3ee7-5411-7dc5-6a46" hidden="false" targetId="1c72-b2a6-9ff3-8662" type="rule" name="Split Fire"/>
                   </infoLinks>
                   <costs>
                     <cost name="pts" typeId="points" value="5"/>
@@ -11742,9 +11665,6 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="14d9-5a11-a052-d570" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -11771,13 +11691,6 @@ To deploy a squad of Gun Drones, nominate any point over which the Tiger Shark m
       </costs>
     </selectionEntry>
     <selectionEntry id="cecabc47-5a5d-64d4-6e99-5755d4907be2" name="XV104 Riptide Battlesuits" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="6096ad46-9b69-d30d-7a36-cc9b35cef724" hidden="false" targetId="78ddae03-5da8-9e14-15b3-6a24882e5b8f" type="rule" name="Supporting Fire"/>
         <infoLink id="f97f-d76b-3a77-0e1f" hidden="false" targetId="2803-9465-d859-4484" type="rule" name="Fire Team"/>
@@ -12173,13 +12086,6 @@ Flank Speed: The models gains the Fleet special rule and when making a Run move,
       </costs>
     </selectionEntry>
     <selectionEntry id="d4ef3fa2-e49c-bb92-a694-1d4e8d831c64" name="XV109 Y&apos;vahra Battlesuit [FW]" publicationId="24a0-49b6-pubN132417" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="7462b778-67e9-b397-3eb7-876610a76e9f" name="XV109 - Y&apos;vahra Shas&apos;vre" hidden="false" typeId="2d6001b0-980e-46d2-bcc2-a9fc60109afd" typeName="Unit">
           <characteristics>
@@ -12695,7 +12601,6 @@ Vector Evasion: The model gains the Jink special rule, and when Thrusting or Swo
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="785c-9855-06ae-9263" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -12919,7 +12824,6 @@ Vector Evasion: The model gains the Jink special rule, and when Thrusting or Swo
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="06d4-fcf2-530d-1eaa" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -13048,7 +12952,6 @@ Vector Evasion: The model gains the Jink special rule, and when Thrusting or Swo
             </modifier>
           </modifiers>
         </entryLink>
-        <entryLink id="9cef-2766-1120-dcc5" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -13654,9 +13557,6 @@ Vector Evasion: The model gains the Jink special rule, and when Thrusting or Swo
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="e7d7-eb32-75c4-b137" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -13707,13 +13607,6 @@ Vector Evasion: The model gains the Jink special rule, and when Thrusting or Swo
       </costs>
     </selectionEntry>
     <selectionEntry id="30c7-d50a-37d8-3e4f" name="XV95 Ghostkeel Battlesuits" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <selectionEntries>
         <selectionEntry id="f275-a2c5-b939-cbc4" name="Bonding Knife Ritual" hidden="false" collective="false" import="true" type="upgrade">
           <modifiers>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="299f-605a-d3dd-5acd" name="Astra Militarum: IA04.2 - Elysian Detachment D-99 (2014)" revision="2009" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="299f-605a-d3dd-5acd" name="Astra Militarum: IA04.2 - Elysian Detachment D-99 (2014)" revision="2010" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="4d97de7d--pubN65859" name="Acheron.pdf"/>
     <publication id="4d97de7d--pubN66307" name="40k Castigator.pdf"/>
@@ -321,9 +321,6 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="ec9a-61cf-f49b-d67b" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="190"/>
       </costs>
@@ -644,7 +641,6 @@
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="b6e0bddb-7dec-8a3f-560f-00a6ed242e76" hidden="false" collective="false" import="true" targetId="4daf67c3-a62d-2b14-5a33-7e9640f03e4d" type="selectionEntry" name="Preferred Enemy"/>
-        <entryLink id="a49f-ad81-c184-9f3c" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="5"/>
@@ -967,7 +963,6 @@
       <entryLinks>
         <entryLink id="116e7bd3-410f-f91a-1b3e-77efb47595ff" hidden="false" collective="false" import="true" targetId="f6f63227-b4eb-f045-5967-3249f6dc46eb" type="selectionEntry" name="D-99 Valkyrie Airborne Assault Carrier"/>
         <entryLink id="61e0cad6-a65e-fd62-cdb4-8c4649ae33e4" hidden="false" collective="false" import="true" targetId="4daf67c3-a62d-2b14-5a33-7e9640f03e4d" type="selectionEntry" name="Preferred Enemy"/>
-        <entryLink id="9946-3f76-7001-e9af" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="15"/>
@@ -1380,7 +1375,6 @@
       <entryLinks>
         <entryLink id="3594b30a-d44d-0880-c541-fe1cbc9184e3" hidden="false" collective="false" import="true" targetId="f6f63227-b4eb-f045-5967-3249f6dc46eb" type="selectionEntry" name="D-99 Valkyrie Airborne Assault Carrier"/>
         <entryLink id="bdccc905-d054-a16c-5bae-79270a4a2d2e" hidden="false" collective="false" import="true" targetId="4daf67c3-a62d-2b14-5a33-7e9640f03e4d" type="selectionEntry" name="Preferred Enemy"/>
-        <entryLink id="8461-1544-2a1e-f7a3" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="17"/>
@@ -4607,20 +4601,12 @@
       <entryLinks>
         <entryLink id="c5ed1b7d-7cb9-d87e-48c6-a36c9f03eda9" hidden="false" collective="false" import="true" targetId="f6f63227-b4eb-f045-5967-3249f6dc46eb" type="selectionEntry" name="D-99 Valkyrie Airborne Assault Carrier"/>
         <entryLink id="2915564a-a768-b250-f123-bf081d413ae7" hidden="false" collective="false" import="true" targetId="4daf67c3-a62d-2b14-5a33-7e9640f03e4d" type="selectionEntry" name="Preferred Enemy"/>
-        <entryLink id="c4db-dbd8-11fa-cfcd" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="18"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="247f76cb-ed6f-3935-ac6d-86a35722fb8c" name="D-99 Vulture Gunship Squadron" publicationId="4d97de7d--pubN67657" page="108" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="247f76cb-ed6f-3935-ac6d-86a35722fb8c-abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" hidden="false" targetId="abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" primary="true" name="Heavy Support"/>
       </categoryLinks>
@@ -7741,22 +7727,8 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
   </entryLinks>
   <infoLinks>
     <infoLink id="682e65a6-f0fe-1336-8d5e-06a5f4ac86f1" hidden="false" targetId="75f46c65-7f3d-f7a2-0075-2cbdf9092ce1" type="rule" name="Defending Battle Force">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="24e27513-49ed-0118-1481-9f9bd700a4e2" hidden="false" targetId="979d1cc0-9ed5-22e8-101c-802e25393947" type="rule" name="Defensive Strategy">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="5b0b541b-8a4c-0482-560f-fc2b1f6b6b6e" hidden="false" targetId="852d2433-a276-7db9-d635-062c2691cb3e" type="rule" name="Ideal Mission Commander">
       <modifiers>
@@ -7764,9 +7736,7 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5374616e6461726423232344415441232323" type="instanceOf"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -7774,13 +7744,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </modifiers>
     </infoLink>
     <infoLink id="f0e9f1b8-20b8-1d63-c940-2ad78c90e7fe" hidden="false" targetId="596d8220-53fd-c63e-e0fc-d67cf1cf8977" type="rule" name="Invading Battle Force">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="0f516098-4a78-ab92-6d4a-e581dfa5e210" hidden="false" targetId="906a5f96-4c50-0fd6-c525-cd611e4ee811" type="rule" name="Objective Secured">
       <modifiers>
@@ -7797,13 +7760,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </modifiers>
     </infoLink>
     <infoLink id="a6effe63-acbd-ca15-b69f-60a75daf5e73" hidden="false" targetId="dfa2c1f9-0c3c-c276-6fd3-abdc60fc2657" type="rule" name="Offensive Strategy">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
   </infoLinks>
   <sharedSelectionEntries>
@@ -7819,13 +7775,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </costs>
     </selectionEntry>
     <selectionEntry id="f6f63227-b4eb-f045-5967-3249f6dc46eb" name="D-99 Valkyrie Airborne Assault Carrier" publicationId="4d97de7d--pubN67657" page="104" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
       </constraints>
@@ -7943,13 +7892,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </costs>
     </selectionEntry>
     <selectionEntry id="6b34f02d-aae9-52d4-a428-8c47a8ea0f3e" name="D-99 Valkyrie Sky Talon" publicationId="4d97de7d--pubN67657" page="106" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="minSelections" type="min"/>
         <constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
@@ -8039,13 +7981,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </costs>
     </selectionEntry>
     <selectionEntry id="aa358cdf-087a-1441-a54f-78b1d3076478" name="D-99 Vulture Gunship" publicationId="4d97de7d--pubN67657" page="108" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="parent" value="2" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
       </constraints>
@@ -8610,22 +8545,8 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       <infoLinks>
         <infoLink id="c5749ef0-d067-0766-2bb1-025ca5d6432a" hidden="false" targetId="e0387285-c637-31a0-e2d3-6b870c40f53a" type="rule" name="Warlord"/>
         <infoLink id="5a8c2801-ceb2-edd9-17cc-73146dadef50" hidden="false" targetId="c9d28c63-1a53-8878-f2a2-146ed01dc705" type="rule" name="Warlord Trait: Planetstrike Attacker">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
         <infoLink id="c8ddefc0-6f0f-a5b5-f3ee-a5297ea635b2" hidden="false" targetId="7fd4900f-cbd2-08dc-6966-d4fcfd445a28" type="rule" name="Warlord Trait: Planetstrike Defender">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
         <infoLink id="49eb28c2-1164-a56c-2035-3dac26e80c95" hidden="false" targetId="be35e109-ba91-4039-48ca-b84510f7b1cc" type="rule" name="Lords of War"/>
       </infoLinks>

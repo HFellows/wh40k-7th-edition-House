@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="2a7d-a6c0-9bde-41ef" name="Deathwatch: Codex (2016)" revision="2036" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="2a7d-a6c0-9bde-41ef" name="Deathwatch: Codex (2016)" revision="2037" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="ee8b-68c8-pubN65537" name="Codex: Adeptus Astartes Deathwatch"/>
     <publication id="ee8b-68c8-pubN65614" name="Codex: Deathwatch"/>
@@ -1853,9 +1853,6 @@ The Knight has a 4+ invulnerable save against all hits on that facing until the 
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="daf0-d86d-59c3-652a" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="35"/>
       </costs>
@@ -1959,7 +1956,6 @@ The Knight has a 4+ invulnerable save against all hits on that facing until the 
         <infoLink id="c2f3-f186-ab70-5201" hidden="false" targetId="2e56-6b02-4343-0e40" type="rule" name="And They Shall Know No Fear"/>
         <infoLink id="9d14-c28e-aa6d-4714" hidden="false" targetId="7b02-1818-2ddc-c09f" type="rule" name="Mission Tactics"/>
         <infoLink id="0de1-c657-939a-121f" hidden="false" targetId="d79e-5694-a42b-5168" type="rule" name="Skilled Rider"/>
-        <infoLink id="9fde-c843-0f9a-ebe0" hidden="false" targetId="1c72-b2a6-9ff3-8662" type="rule" name="Split Fire"/>
         <infoLink id="dd8b-750c-20cf-841b" hidden="false" targetId="cfec-9be0-3f59-c9f9" type="profile" name="Biker"/>
       </infoLinks>
       <selectionEntries>
@@ -2040,7 +2036,6 @@ The Knight has a 4+ invulnerable save against all hits on that facing until the 
             <constraint field="selections" scope="parent" value="5" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="78e3-f28f-f3ef-a73e" type="max"/>
           </constraints>
         </entryLink>
-        <entryLink id="bc19-710b-0bad-4740" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -2195,13 +2190,6 @@ The Knight has a 4+ invulnerable save against all hits on that facing until the 
       </costs>
     </selectionEntry>
     <selectionEntry id="5065-046e-d1b4-6d33" name="Corvus Blackstar" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="d39e-795f-59d1-74b9" hidden="false" targetId="8024-df0a-ec75-95c0" type="rule" name="Assault Vehicle"/>
         <infoLink id="cddd-b71e-3e37-fc6c" hidden="false" targetId="5a8d-5837-2a91-9d13" type="profile" name="Corvus Blackstar"/>
@@ -2462,13 +2450,6 @@ The Knight has a 4+ invulnerable save against all hits on that facing until the 
       </costs>
     </selectionEntry>
     <selectionEntry id="6562-3cb8-1de8-7ef4" name="Dreadnought" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="e383-397c-8847-88e2" name="Dreadnought" hidden="false" typeId="3dadd2ff-33f1-41dd-85c7-bee5a7dfa413" typeName="Walker">
           <characteristics>
@@ -2615,13 +2596,6 @@ The Knight has a 4+ invulnerable save against all hits on that facing until the 
       </costs>
     </selectionEntry>
     <selectionEntry id="5d68-5c89-c2ae-7bff" name="Drop Pod" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="8c7c-a59c-9281-d994" name="Drop Pod" hidden="false" typeId="725a358c-765b-498c-8de5-399fc0c0725f" typeName="Vehicle">
           <characteristics>
@@ -2747,9 +2721,6 @@ The Knight has a 4+ invulnerable save against all hits on that facing until the 
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="b2cc-2e67-4898-4e3b" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="35"/>
       </costs>
@@ -3084,13 +3055,6 @@ The Knight has a 4+ invulnerable save against all hits on that facing until the 
       </costs>
     </selectionEntry>
     <selectionEntry id="edd8-8c6f-486b-eb7f" name="Garran Branatar" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
       </constraints>
@@ -3206,7 +3170,6 @@ The Knight has a 4+ invulnerable save against all hits on that facing until the 
         <infoLink id="6182-eeb9-1f7a-42ad" hidden="false" targetId="1b52-f89b-6c9b-c3c2" type="rule" name="Hit and Run"/>
         <infoLink id="7fb8-4acb-fbf6-9481" hidden="false" targetId="d3e5-b43d-a89c-3bd8" type="rule" name="Jink"/>
         <infoLink id="3d78-ff4b-22df-e303" hidden="false" targetId="7674-690c-ab59-1444" type="rule" name="Relentless"/>
-        <infoLink id="51d4-92ba-a4a5-2746" hidden="false" targetId="1c72-b2a6-9ff3-8662" type="rule" name="Split Fire"/>
         <infoLink id="c31e-da10-fafa-6ec7" hidden="false" targetId="d79e-5694-a42b-5168" type="rule" name="Skilled Rider"/>
         <infoLink id="3595-eb79-2b00-e9dd" hidden="false" targetId="20e0-3f6c-f3ac-fda2" type="rule" name="Very Bulky"/>
         <infoLink id="c1c4-963b-4264-349a" hidden="false" targetId="b93c-fd95-929c-aedc" type="rule" name="Born in the Saddle"/>
@@ -3253,9 +3216,6 @@ The Knight has a 4+ invulnerable save against all hits on that facing until the 
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="955e-3c2c-d509-15d1" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="40"/>
       </costs>
@@ -4779,9 +4739,6 @@ This is NOT validated through BattleScribe.</description>
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="0c65-265e-c6a1-6367" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="175"/>
       </costs>
@@ -5135,13 +5092,6 @@ This is NOT validated through BattleScribe.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="71cb-e221-ca2d-9236" name="Terminator" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="0556-9b2b-ec10-f7ac" hidden="false" targetId="6ee86cdb-44ec-741f-32f4-3fbe935807cf" type="profile" name="Terminator Armour "/>
         <infoLink id="6607-2090-63a7-253f" hidden="false" targetId="8d37-2e47-4a04-58f7" type="rule" name="Fearless"/>
@@ -5360,13 +5310,6 @@ This is NOT validated through BattleScribe.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="d941-4753-2d3e-7009" name="Terminators" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <selectionEntryGroups>
         <selectionEntryGroup id="444a-429b-0ba3-543f" name="Terminators" hidden="false" collective="false" import="true" defaultSelectionEntryId="e754-4b94-6d00-07e5">
           <constraints>
@@ -5378,9 +5321,6 @@ This is NOT validated through BattleScribe.</description>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="c91e-582d-5b66-d1e0" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -5626,7 +5566,6 @@ This is NOT validated through BattleScribe.</description>
     </selectionEntry>
     <selectionEntry id="49bc-2c78-3c69-5149" name="Vanguard Veterans" hidden="false" collective="false" import="true" type="unit">
       <entryLinks>
-        <entryLink id="4e1b-9a71-cadf-65fb" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="76f1-46ee-f3e0-70b8" hidden="false" collective="false" import="true" targetId="d034-2424-f1d7-5e9d" type="selectionEntry" name="Vanguard Veteran">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="8eb2-d8a7-6ee8-481b" type="min"/>
@@ -5708,13 +5647,6 @@ This is NOT validated through BattleScribe.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="ab36-0763-8fa4-35b0" name="Venerable Dreadnought" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="5c2a-7e5c-d063-2f6e" name="Venerable Dreadnought" hidden="false" typeId="3dadd2ff-33f1-41dd-85c7-bee5a7dfa413" typeName="Walker">
           <characteristics>
@@ -5862,13 +5794,6 @@ This is NOT validated through BattleScribe.</description>
       </costs>
     </selectionEntry>
     <selectionEntry id="5c31-14c3-2cc8-88f7" name="Venerable Dreadnought Nihilus" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="maxInForce" type="max"/>
       </constraints>
@@ -6818,9 +6743,6 @@ This is NOT validated through BattleScribe.</description>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="5641-4d8f-7cfb-af6c" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>

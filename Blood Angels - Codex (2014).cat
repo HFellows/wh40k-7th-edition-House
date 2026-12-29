@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="23ce-d743-d911-b582" name="Blood Angels: Codex (2014)" revision="2025" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="23ce-d743-d911-b582" name="Blood Angels: Codex (2014)" revision="2026" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="6cacb5fc--pubN65537" name="Codex: Blood Angels"/>
     <publication id="6cacb5fc--pubN65850" name="Angel&apos;s Blade"/>
@@ -962,11 +962,6 @@
     <entryLink id="8ef3-7fb4-df1f-441a" hidden="false" collective="false" import="true" targetId="c7c5713c-69fa-7c72-551a-f3991ac0140a" type="selectionEntry" name="Whirlwind Scorpius">
       <categoryLinks>
         <categoryLink id="8ef3-7fb4-df1f-441a-abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" hidden="false" targetId="abf5fd55-9ac7-4263-8bc1-a9fb0a8fa6a6" primary="true" name="Heavy Support"/>
-      </categoryLinks>
-    </entryLink>
-    <entryLink id="dd1c-7154-3b29-5b7f" hidden="false" collective="false" import="true" targetId="16ce-53c3-dc9e-5628" type="selectionEntry" name="Kill Team Specialists">
-      <categoryLinks>
-        <categoryLink id="dd1c-7154-3b29-5b7f-ff36a6f3-19bf-4f48-8956-adacfd28fe74" hidden="false" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" primary="true" name="No Force Org Slot"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="dcb0-4a19-c5cd-28da" name="Roboute Guilliman, Primarch of the Ultramarines" hidden="false" collective="false" import="true" targetId="42fe-b322-a2a3-0ed8" type="selectionEntry">
@@ -3625,13 +3620,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="632934a9-fb2c-8887-8109-8fd99813a924" name="Cassor the Damned" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="maxInForce" type="max"/>
@@ -5263,13 +5251,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="deda8379-8487-6a2e-d4df-9b5dc8c5c2ac" name="Death Company Dreadnought" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="1f53cf0d-e783-232d-17f5-4c39bd6b085b" name="Death Company Dreadnought" page="0" hidden="false" typeId="3dadd2ff-33f1-41dd-85c7-bee5a7dfa413" typeName="Walker">
           <characteristics>
@@ -5813,13 +5794,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="33eef3e7-6898-3307-fdd2-6b6e6cc718c6" name="Dreadnought" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="89699708-d5c4-d114-c4f2-25691de4a3ce" name="Dreadnought" page="0" hidden="false" typeId="3dadd2ff-33f1-41dd-85c7-bee5a7dfa413" typeName="Walker">
           <characteristics>
@@ -5954,13 +5928,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="b63b03ff-b1d9-88ed-fb60-f353dd2831b9" name="Drop Pod" page="0" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="86e8a496-1f5c-865a-60f7-ac7a27364097" name="Drop Pod" page="0" hidden="false" typeId="725a358c-765b-498c-8de5-399fc0c0725f" typeName="Vehicle">
           <characteristics>
@@ -6090,13 +6057,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="624e9e8a-b1e2-17b6-12ff-101e065d94f3" name="Furioso Dreadnought" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="minSelections" type="min"/>
         <constraint field="selections" scope="parent" value="-1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
@@ -7140,7 +7100,6 @@
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="roster" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e40e2c77-0e1b-d3d0-93d8-a68d381b803c" type="greaterThan"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -9804,13 +9763,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="9cd5605b-cd8d-e7e9-0922-02fe9019330b" name="Sanguinary Guard Squad" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="780d9a61-52f0-f5ae-3183-d9a6235dd290" hidden="false" targetId="b6da-cce3-2346-9c27" type="rule" name="Furious Charge"/>
         <infoLink id="37e5b52e-ea65-7719-baf7-54071657576c" hidden="false" targetId="8d37-2e47-4a04-58f7" type="rule" name="Fearless"/>
@@ -11003,13 +10955,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="4857b222-1edc-eeae-ffac-3f49ff6a4e05" name="Squad Alphaeus" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
       </constraints>
@@ -12396,13 +12341,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="efd15599-a95e-dce6-e017-3450413c1908" name="Terminator Assault Squad" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="3ce77b8a-6fc1-b3ad-e5ba-64220639b76c" hidden="false" targetId="b6da-cce3-2346-9c27" type="rule" name="Furious Charge"/>
         <infoLink id="dadddc36-d6d9-0eda-4116-93b2778f2e3e" hidden="false" targetId="2e56-6b02-4343-0e40" type="rule" name="And They Shall Know No Fear"/>
@@ -12526,13 +12464,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="142a1204-d68d-e4dd-9365-b1a14136319b" name="Terminator Squad" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="6e9228be-f303-6de2-979d-dda365e07fac" hidden="false" targetId="b6da-cce3-2346-9c27" type="rule" name="Furious Charge"/>
         <infoLink id="75ef6688-278c-f7eb-68dc-79746d43da8c" hidden="false" targetId="2e56-6b02-4343-0e40" type="rule" name="And They Shall Know No Fear"/>
@@ -16324,7 +16255,6 @@
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
                 <condition field="selections" scope="roster" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e40e2c77-0e1b-d3d0-93d8-a68d381b803c" type="greaterThan"/>
               </conditions>
             </conditionGroup>
@@ -16796,7 +16726,6 @@
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
                 <condition field="selections" scope="roster" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e40e2c77-0e1b-d3d0-93d8-a68d381b803c" type="greaterThan"/>
               </conditions>
             </conditionGroup>
@@ -20004,7 +19933,7 @@
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
               </constraints>
               <infoLinks>
-                <infoLink id="2b555144-ff4c-af7c-bde2-4e8dfefed9a9" hidden="false" targetId="ccc3-cffe-e84e-abd0" type="profile" name="Vulcan Mega-bolter"/>
+                <infoLink id="2b555144-ff4c-af7c-bde2-4e8dfefed9a9" hidden="false" targetId="4750-7eb0-ff1e-6257" type="profile" name="Vulcan Mega-bolter"/>
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="points" value="0"/>
@@ -20305,13 +20234,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="5eeddd56-22e8-464d-c5ba-3ccb2bfa3152" name="Relics and Detachment-rules" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="minInForce" type="min"/>
         <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="maxInForce" type="max"/>
@@ -22544,7 +22466,7 @@
                 <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
               </constraints>
               <infoLinks>
-                <infoLink id="edd5c2ce-f868-f35a-15c2-20de62107e64" hidden="false" targetId="ccc3-cffe-e84e-abd0" type="profile" name="Vulcan Mega-bolter"/>
+                <infoLink id="edd5c2ce-f868-f35a-15c2-20de62107e64" hidden="false" targetId="4750-7eb0-ff1e-6257" type="profile" name="Vulcan Mega-bolter"/>
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="points" value="0"/>
@@ -23202,24 +23124,6 @@
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="125"/>
-      </costs>
-    </selectionEntry>
-    <selectionEntry id="16ce-53c3-dc9e-5628" name="Kill Team Specialists" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="notInstanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
-      <categoryLinks>
-        <categoryLink id="16ce-53c3-dc9e-5628-ff36a6f3-19bf-4f48-8956-adacfd28fe74" hidden="false" targetId="ff36a6f3-19bf-4f48-8956-adacfd28fe74" primary="true" name="No Force Org Slot"/>
-      </categoryLinks>
-      <entryLinks>
-        <entryLink id="7fb0-f320-22ee-ba57" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
-      <costs>
-        <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="a000-ae11-d402-1364" name="Carmine Host" publicationId="6cacb5fc--pubN191852" hidden="false" collective="false" import="true" type="upgrade">

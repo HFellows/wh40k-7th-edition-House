@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="99af-b25c-4012-bc1d" name="Harlequins: Codex (2015)" revision="2006" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="99af-b25c-4012-bc1d" name="Harlequins: Codex (2015)" revision="2007" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="220f-669d-pubN65537" name="Harlequins: Codex (2015), Death Masque (2016)"/>
     <publication id="220f-669d-pubN67249" name="Death Masque"/>
@@ -834,9 +834,6 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="e1f5-ca3b-f8c2-606f" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="155"/>
       </costs>
@@ -892,7 +889,6 @@
         <entryLink id="0e10-3415-f028-bbc7" hidden="false" collective="false" import="true" targetId="7246-0f49-9f43-466a" type="selectionEntry" name="Flip Belt"/>
         <entryLink id="2808-d5b9-e2c8-a4a3" hidden="false" collective="false" import="true" targetId="69b2-69e6-a277-4bde" type="selectionEntry" name="Haywire grenades"/>
         <entryLink id="cef6-e3d9-0728-4747" hidden="false" collective="false" import="true" targetId="f385-59b2-7bfa-2c8b" type="selectionEntry" name="Shrieker Cannon"/>
-        <entryLink id="6481-6590-6320-a149" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="60"/>
@@ -1199,9 +1195,6 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="19ce-0897-6fcb-7985" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="135"/>
       </costs>
@@ -1443,7 +1436,6 @@ A model cannot Run if it fired a Heavy weapon during the same Shooting phase unl
         <entryLink id="b919-7753-3e52-ba8c" hidden="false" collective="false" import="true" targetId="7246-0f49-9f43-466a" type="selectionEntry" name="Flip Belt"/>
         <entryLink id="440c-f43d-b25c-c9b8" hidden="false" collective="false" import="true" targetId="6c81-6306-887a-8b22" type="selectionEntry" name="Holo-suit"/>
         <entryLink id="42ba-c781-516c-9fb5" hidden="false" collective="false" import="true" targetId="f385-59b2-7bfa-2c8b" type="selectionEntry" name="Shrieker Cannon"/>
-        <entryLink id="e535-50c4-067b-a9c8" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="70"/>
@@ -1606,7 +1598,6 @@ A model cannot Run if it fired a Heavy weapon during the same Shooting phase unl
         <entryLink id="eb3e-fa17-2c1f-b64b" hidden="false" collective="false" import="true" targetId="69b2-69e6-a277-4bde" type="selectionEntry" name="Haywire grenades"/>
         <entryLink id="e457-38ca-f174-b852" hidden="false" collective="false" import="true" targetId="6c81-6306-887a-8b22" type="selectionEntry" name="Holo-suit"/>
         <entryLink id="c323-fa7d-905f-4c82" hidden="false" collective="false" import="true" targetId="7246-0f49-9f43-466a" type="selectionEntry" name="Flip Belt"/>
-        <entryLink id="d8a0-4762-4ee3-cef5" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="60"/>
@@ -1740,9 +1731,6 @@ A model cannot Run if it fired a Heavy weapon during the same Shooting phase unl
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="6f87-2b14-459c-b0d4" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -1847,7 +1835,6 @@ A model cannot Run if it fired a Heavy weapon during the same Shooting phase unl
         <entryLink id="83b9-5268-0caa-ffd4" hidden="false" collective="false" import="true" targetId="6c81-6306-887a-8b22" type="selectionEntry" name="Holo-suit"/>
         <entryLink id="f9bd-521e-108d-d3ad" hidden="false" collective="false" import="true" targetId="7246-0f49-9f43-466a" type="selectionEntry" name="Flip Belt"/>
         <entryLink id="3752-cf25-8c3d-8124" hidden="false" collective="false" import="true" targetId="69b2-69e6-a277-4bde" type="selectionEntry" name="Haywire grenades"/>
-        <entryLink id="0ab8-66be-cd18-c053" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="145"/>
@@ -1952,9 +1939,6 @@ A model cannot Run if it fired a Heavy weapon during the same Shooting phase unl
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="d5bb-7dcd-046e-2b8d" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="125"/>
       </costs>
@@ -2430,7 +2414,6 @@ A model cannot Run if it fired a Heavy weapon during the same Shooting phase unl
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="672d-398a-53b6-bcc1" type="max"/>
           </constraints>
         </entryLink>
-        <entryLink id="2dbe-764a-2329-09be" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>

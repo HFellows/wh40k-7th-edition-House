@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="d5e5-097e-c84a-9f03" name="Adeptus Mechanicus" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" revision="29" battleScribeVersion="2.03" authorName="Henry" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue library="false" id="d5e5-097e-c84a-9f03" name="Adeptus Mechanicus" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" revision="30" battleScribeVersion="2.03" authorName="Henry" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <categoryEntries>
     <categoryEntry name="Elites" id="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" hidden="false"/>
     <categoryEntry name="Fast Attack" id="c274d0b0-5866-44bc-9810-91c136ae7438" hidden="false"/>
@@ -582,7 +582,7 @@
         <infoLink name="Kastelan Robot" id="0e37-9eaf-7899-eced" hidden="false" targetId="0541-fef7-e381-550f" type="profile"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Carapace-mounted" id="751d-fbf2-a63a-d5f5" hidden="false" collective="false" import="true" defaultSelectionEntryId="d3a4-0256-8166-756b">
+        <selectionEntryGroup name="Carapace-mounted" id="751d-fbf2-a63a-d5f5" hidden="false" collective="false" import="true" defaultSelectionEntryId="8528-5b51-3e61-0db3">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="e751-ec46-d585-1279" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="91a2-939d-c124-5267" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -592,7 +592,7 @@
             <entryLink import="true" name="Heavy phosphor blaster" hidden="false" id="4850-df1d-1f93-92f0" collective="false" targetId="a4d3-917a-e96e-0811" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Arm-mounted" id="640c-3f09-9702-a2c1" hidden="false" collective="false" import="true" defaultSelectionEntryId="b616-545a-a807-f32b">
+        <selectionEntryGroup name="Arm-mounted" id="640c-3f09-9702-a2c1" hidden="false" collective="false" import="true" defaultSelectionEntryId="6b4a-5cb7-a1c9-fe04">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="8349-c1cc-8e3e-e232" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="682a-4872-f2ad-48c6" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -637,7 +637,7 @@
         <infoLink name="Kataphron Breacher" id="901a-8325-0ae0-6f27" hidden="false" targetId="8fe1-aff5-04dd-0dee" type="profile"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Left arm" id="7feb-2032-7ee3-b970" hidden="false" collective="false" import="true" defaultSelectionEntryId="fbf8-08a1-3b33-b466">
+        <selectionEntryGroup name="Left arm" id="7feb-2032-7ee3-b970" hidden="false" collective="false" import="true" defaultSelectionEntryId="6a35-f991-268f-8ab7">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="f484-1577-a23a-fd8d" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="65ba-8ae3-e8f8-49f8" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -647,7 +647,7 @@
             <entryLink import="true" name="Hydraulic claw" hidden="false" id="c472-0bb2-12b5-b2a6" collective="false" targetId="d6c6-0384-bb18-f045" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Right arm" id="5ab2-05e9-b0f0-5780" hidden="false" collective="false" import="true" defaultSelectionEntryId="747a-16d9-fb44-d708">
+        <selectionEntryGroup name="Right arm" id="5ab2-05e9-b0f0-5780" hidden="false" collective="false" import="true" defaultSelectionEntryId="2f3c-b1bd-1925-5268">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="5b58-7a80-c28c-e280" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="12c6-05b1-bbc3-c1fa" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -698,7 +698,7 @@
         <infoLink name="Kataphron Destroyer" id="f3ed-0397-463d-dd20" hidden="false" targetId="0cf8-db54-1f5b-e8c7" type="profile"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Right arm" id="b20f-86eb-67ec-82cc" hidden="false" collective="false" import="true" defaultSelectionEntryId="24b9-feb9-ad06-0afc">
+        <selectionEntryGroup name="Right arm" id="b20f-86eb-67ec-82cc" hidden="false" collective="false" import="true" defaultSelectionEntryId="419a-3b52-cf52-f0f8">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="f19f-ac0a-c4d7-485e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="3a50-18bc-e764-b47a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -708,7 +708,7 @@
             <entryLink import="true" name="Heavy grav-cannon" hidden="false" id="ff2f-ab26-56c4-71d7" collective="false" targetId="3e1b-4c38-08a9-9e53" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Left arm" id="33e4-9d88-9ab5-2a1b" hidden="false" collective="false" import="true" defaultSelectionEntryId="34e9-8f06-4fb8-52df">
+        <selectionEntryGroup name="Left arm" id="33e4-9d88-9ab5-2a1b" hidden="false" collective="false" import="true" defaultSelectionEntryId="69b1-4aa1-df13-6386">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="7e1e-30a0-359a-e505" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="43d5-5d75-a378-737b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -823,7 +823,7 @@
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Ordinatus-Minoris Macro Engine" hidden="true" id="07a1-4985-9e2d-a5ff" publicationId="4fe1-8588-pubN74443" page="62" collective="false">
       <selectionEntryGroups>
-        <selectionEntryGroup name="Ordinatus-Minoris Macro Engine" id="f1ac-9f52-6ff3-64f2" hidden="false" collective="false" import="true" defaultSelectionEntryId="0b31-80b6-3a1e-e69b">
+        <selectionEntryGroup name="Ordinatus-Minoris Macro Engine" id="f1ac-9f52-6ff3-64f2" hidden="false" collective="false" import="true" defaultSelectionEntryId="af62-d06f-4cc7-903d">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="759c-80db-23e3-1d22" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="abf6-a689-1746-d94f" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -844,7 +844,7 @@
                 <infoLink name="Anbaric Claw (Weapon)" id="f416-052a-ea2e-96c2" hidden="false" targetId="4b3a-d52d-5bd5-7c33" type="profile"/>
               </infoLinks>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Main Cannon" id="933e-faae-2e88-345d" hidden="false" collective="false" import="true" defaultSelectionEntryId="ba35-7126-1148-221d">
+                <selectionEntryGroup name="Main Cannon" id="933e-faae-2e88-345d" hidden="false" collective="false" import="true" defaultSelectionEntryId="3a4c-8be6-2558-10f5">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="c6b8-7e96-6f5d-7c47" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="f721-b1d1-5649-353e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -865,7 +865,7 @@
                     </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
-                <selectionEntryGroup name="Turret-Mounted Weapons" id="8596-3e02-3ff7-cd16" hidden="false" collective="false" import="true" defaultSelectionEntryId="957f-2563-6923-ca94">
+                <selectionEntryGroup name="Turret-Mounted Weapons" id="8596-3e02-3ff7-cd16" hidden="false" collective="false" import="true" defaultSelectionEntryId="c9be-3b70-1aa9-ed3f">
                   <constraints>
                     <constraint type="min" value="3" field="selections" scope="parent" shared="false" id="81ff-8144-973e-d07a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="3" field="selections" scope="parent" shared="false" id="39bf-6093-d3b2-a705" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -1080,7 +1080,7 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
         </rule>
       </rules>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Weapons" id="e1e7-0d41-7ed9-55ac" hidden="false" collective="false" import="true" defaultSelectionEntryId="892e-42bd-4249-2610">
+        <selectionEntryGroup name="Weapons" id="e1e7-0d41-7ed9-55ac" hidden="false" collective="false" import="true" defaultSelectionEntryId="fa83-df2e-5122-b7a7">
           <modifiers>
             <modifier type="increment" value="1" field="72de-4927-522b-3d8e">
               <repeats>
@@ -1188,7 +1188,7 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
         <infoLink name="Relentless" id="4746-4bde-5634-52f6" hidden="false" targetId="7674-690c-ab59-1444" type="rule"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Main Weapon" id="b67c-a0ec-f1df-49a5" hidden="false" collective="false" import="true" defaultSelectionEntryId="f985-852d-8ea8-d395">
+        <selectionEntryGroup name="Main Weapon" id="b67c-a0ec-f1df-49a5" hidden="false" collective="false" import="true" defaultSelectionEntryId="3fb0-d15a-bfa3-8603">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="50b0-106d-f1b0-2be3" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="03d9-ebb7-063a-d179" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -1198,7 +1198,7 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
             <entryLink import="true" name="Volkite blaster" hidden="false" id="3fb0-d15a-bfa3-8603" collective="false" targetId="5723-5524-90f6-55b8" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Side Weapon" id="76ae-e756-5580-b6e9" hidden="false" collective="false" import="true" defaultSelectionEntryId="0a47-9e14-63e7-ed4d">
+        <selectionEntryGroup name="Side Weapon" id="76ae-e756-5580-b6e9" hidden="false" collective="false" import="true" defaultSelectionEntryId="80ac-9516-a32c-0fe1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="b29d-288a-3510-ea9b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="8eea-dfb2-2819-0c80" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -1528,7 +1528,7 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
             <entryLink import="true" name="Phosphor Hand Cannon" hidden="false" id="359c-b5ac-04e7-c820" collective="false" targetId="ff68-e777-ddef-36c2" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Melee Weapons" id="1d85-2d70-2ea9-77ea" hidden="false" collective="false" import="true" defaultSelectionEntryId="35fa-8f92-ce8f-f1bd">
+        <selectionEntryGroup name="Melee Weapons" id="1d85-2d70-2ea9-77ea" hidden="false" collective="false" import="true" defaultSelectionEntryId="935c-0462-9be4-c069">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="3547-72ca-6ed4-0d56" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
           </constraints>
@@ -1610,7 +1610,7 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
         <infoLink name="Ironstrider Ballistarius" id="9be3-623f-56aa-cdd7" hidden="false" targetId="279a-0bb5-ce0e-cd39" type="profile"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Ironstrider Weapon" id="47a8-d78e-6496-bdc7" hidden="false" collective="false" import="true" defaultSelectionEntryId="907d-24ec-0f82-b78e">
+        <selectionEntryGroup name="Ironstrider Weapon" id="47a8-d78e-6496-bdc7" hidden="false" collective="false" import="true" defaultSelectionEntryId="0af5-9817-cbff-4ecd">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="401c-10b1-1ed4-0f36" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="f1c9-94cc-5f89-7002" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -1705,7 +1705,7 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
         <infoLink name="Doctrina Imperatives" id="506e-7eb6-133d-2e72" hidden="false" targetId="a816-e86a-b5d0-8037" type="rule"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Dunecrawler Weapons" id="0f0b-eb62-3473-0e34" hidden="false" collective="false" import="true" defaultSelectionEntryId="61a5-b11c-99bb-bda1">
+        <selectionEntryGroup name="Dunecrawler Weapons" id="0f0b-eb62-3473-0e34" hidden="false" collective="false" import="true" defaultSelectionEntryId="5d45-5337-dcda-3b1d">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="e025-4b1c-8551-3ca2" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="3872-68f1-2dc8-021c" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2118,7 +2118,7 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Infiltrator Weapons" id="7dfe-d560-e8ec-93b4" hidden="false" collective="false" import="true" defaultSelectionEntryId="e9ad-464c-d66b-7798">
+        <selectionEntryGroup name="Infiltrator Weapons" id="7dfe-d560-e8ec-93b4" hidden="false" collective="false" import="true" defaultSelectionEntryId="c2c7-3802-d5af-cc11">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="1fac-ab85-a28a-a1b8" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="2c75-0dc8-3664-18b0" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2161,7 +2161,7 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
             <entryLink import="true" name="Prehensile Dataspike" hidden="false" id="3678-b6a8-b970-6d3a" collective="false" targetId="3eed-fde1-bfed-56a9" type="selectionEntry"/>
             <entryLink import="true" name="Chordclaw" hidden="false" id="968e-2cfe-5fba-7a47" collective="false" targetId="f0de-c8c9-4d9c-d0bb" type="selectionEntry">
               <modifiers>
-                <modifier type="set" value="0" field="3566-1cef-0a7b-5943">
+                <modifier type="set" value="0" field="26f1-d27e-7aa6-f510">
                   <conditions>
                     <condition type="atLeast" value="1" field="selections" scope="335e-5ceb-a016-a69e" childId="67ce-6090-bfa8-5d8f" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                   </conditions>
@@ -2175,7 +2175,7 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Ruststalker Weapons" id="e7c3-1c97-e3c3-b63a" hidden="false" collective="false" import="true" defaultSelectionEntryId="8883-6e7b-4a51-5724">
+        <selectionEntryGroup name="Ruststalker Weapons" id="e7c3-1c97-e3c3-b63a" hidden="false" collective="false" import="true" defaultSelectionEntryId="1383-2b6e-d0fe-ab02">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="6cfc-4b2f-4e79-cf95" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="7461-c67f-72ac-f6a0" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2312,7 +2312,7 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
         <entryLink import="true" name="Skitarii Vanguard" hidden="false" id="aa7a-db79-f95d-d286" collective="true" targetId="4df3-e84c-cffb-c72d" type="selectionEntry" defaultAmount="4" sortIndex="2" collapsible="true"/>
         <entryLink import="true" name="Skitarii Vanguard Alpha" hidden="false" id="87bc-c622-0fa4-cd46" collective="false" targetId="b177-a42d-8df2-2cf5" type="selectionEntry" sortIndex="1" collapsible="true">
           <selectionEntryGroups>
-            <selectionEntryGroup name="Melee Weapons" id="7b1f-4df3-6801-6767" hidden="false" collective="false" import="true" defaultSelectionEntryId="35fa-8f92-ce8f-f1bd">
+            <selectionEntryGroup name="Melee Weapons" id="7b1f-4df3-6801-6767" hidden="false" collective="false" import="true">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="d90d-7acc-df3e-92ba" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </constraints>
@@ -2361,7 +2361,7 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
         <infoLink name="Sydonian Dragoon" id="f8ca-72fe-ed3a-97b1" hidden="false" targetId="ba02-91f9-f497-e536" type="profile"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Dragoon Weapon" id="f006-2ea3-b494-2fb9" hidden="false" collective="false" import="true" defaultSelectionEntryId="3d41-1506-883f-db17">
+        <selectionEntryGroup name="Dragoon Weapon" id="f006-2ea3-b494-2fb9" hidden="false" collective="false" import="true" defaultSelectionEntryId="75f9-ece7-2c57-eaf2">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="ef66-4347-ff21-ed85" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="7c98-2e91-8db7-9fa4" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2715,7 +2715,7 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
         <infoLink name="Feel No Pain" id="fc2d-0696-a8f5-ecc1" hidden="false" targetId="3c7d-11d6-e265-abb4" type="rule"/>
       </infoLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Main Weapon" id="8806-1378-a3c8-753b" hidden="false" collective="false" import="true" defaultSelectionEntryId="f985-852d-8ea8-d395">
+        <selectionEntryGroup name="Main Weapon" id="8806-1378-a3c8-753b" hidden="false" collective="false" import="true">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="b8d3-3da2-b372-b3bc" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b901-4537-8f01-02b1" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2806,9 +2806,6 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
       <categoryLinks>
         <categoryLink targetId="c274d0b0-5866-44bc-9810-91c136ae7438" id="e834-5c00-79d7-8adc" primary="true" name="Fast Attack"/>
       </categoryLinks>
-      <costs>
-        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-      </costs>
       <entryLinks>
         <entryLink import="true" name="Vorax Battle-Automata" hidden="false" id="e8da-690b-bcca-bfb8" type="selectionEntry" targetId="1307-096e-8283-89a2">
           <constraints>
@@ -2840,7 +2837,7 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
         </entryLink>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="1 in 3 may exchange Lightning Gun for Irad Cleanser" id="3ffe-438d-d2a8-8d7f" hidden="false" collective="false" import="true" defaultSelectionEntryId="4f2a-53f2-7067-b3ce">
+        <selectionEntryGroup name="1 in 3 may exchange Lightning Gun for Irad Cleanser" id="3ffe-438d-d2a8-8d7f" hidden="false" collective="false" import="true">
           <constraints>
             <constraint type="min" value="0" field="selections" scope="parent" shared="true" id="8329-9ce0-5f32-eeb5-min" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="8329-9ce0-5f32-eeb5-max" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2854,7 +2851,6 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="points" value="10"/>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
             </selectionEntry>
           </selectionEntries>
@@ -2899,9 +2895,6 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
             <infoLink name="Lightning Gun (Arc)" id="8f88-0950-8bef-47c5" hidden="false" type="profile" targetId="2acc-ded9-0acc-e93b"/>
             <infoLink name="Lightning Gun (Strike)" id="6d0d-0804-f38b-a1d4" hidden="false" type="profile" targetId="5478-0083-9a4a-5c6b"/>
           </infoLinks>
-          <costs>
-            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-          </costs>
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3bac-85a9-c12c-5f9f" includeChildSelections="false"/>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a870-1d3c-f99b-15de"/>
@@ -3326,9 +3319,6 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
               </modifiers>
             </infoLink>
           </infoLinks>
-          <costs>
-            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-          </costs>
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2294-87e2-fa8c-31a0" includeChildSelections="false"/>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9938-2354-e09d-0006"/>
@@ -3413,7 +3403,6 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="points" value="10"/>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
               <modifiers>
                 <modifier type="increment" value="1" field="47bc-d74a-5ad5-58a2">
@@ -3432,7 +3421,6 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="points" value="5"/>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
               <modifiers>
                 <modifier type="increment" value="1" field="2723-e183-f59a-f460">
@@ -3451,7 +3439,6 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="points" value="25"/>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
               <modifiers>
                 <modifier type="increment" value="1" field="e22b-9c8e-bb73-b1ee">
@@ -3472,7 +3459,6 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="points" value="25"/>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
               <modifiers>
                 <modifier type="increment" value="1" field="52c7-1360-6d7f-0941">
@@ -3502,7 +3488,6 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="points" value="10"/>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
               <modifiers>
                 <modifier type="increment" value="1" field="d2fa-02c6-4e06-4c45">
@@ -4077,7 +4062,6 @@ A mindlocked unit may not voluntarily move, shoot or charge. A mindlocked unit m
               </infoLinks>
               <costs>
                 <cost name="pts" typeId="points" value="10"/>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
               <modifiers>
                 <modifier type="increment" value="2" field="250a-c908-80b4-ee31">
@@ -7497,7 +7481,7 @@ as described in the Allies section of Warhammer 40,000: The Rules.</description>
           <modifiers>
             <modifier type="set" value="true" field="hidden">
               <conditions>
-                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="0909-cd10-dc33-e5ef" shared="false" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="042b-52e7-b5a8-23e8" shared="false" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
             </modifier>
             <modifier type="set" value="0" field="points">
@@ -7549,7 +7533,7 @@ as described in the Allies section of Warhammer 40,000: The Rules.</description>
           <modifiers>
             <modifier type="set" value="true" field="hidden">
               <conditions>
-                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="0909-cd10-dc33-e5ef" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="042b-52e7-b5a8-23e8" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -7633,9 +7617,9 @@ as described in the Allies section of Warhammer 40,000: The Rules.</description>
         </entryLink>
       </entryLinks>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Special Issue Wargear" id="37a4-769d-a261-c43d" hidden="false" collective="false" import="true" defaultSelectionEntryId="none">
+    <selectionEntryGroup name="Special Issue Wargear" id="37a4-769d-a261-c43d" hidden="false" collective="false" import="true">
       <selectionEntryGroups>
-        <selectionEntryGroup name="Protection Fields" id="7656-00a0-8aac-5caa" hidden="false" collective="false" import="true" defaultSelectionEntryId="6f1f-ef07-c41d-2d37" flatten="true">
+        <selectionEntryGroup name="Protection Fields" id="7656-00a0-8aac-5caa" hidden="false" collective="false" import="true" defaultSelectionEntryId="0818-370f-1fd1-e1a9" flatten="true">
           <modifiers>
             <modifier type="set" value="1" field="b19c-7118-6790-cd51">
               <conditionGroups>
@@ -7716,7 +7700,7 @@ as described in the Allies section of Warhammer 40,000: The Rules.</description>
         <entryLink import="true" name="Omnispex" hidden="false" id="2784-f9c4-c418-475e" collective="false" targetId="40ee-f768-52d0-78f2" type="selectionEntry"/>
       </entryLinks>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Relics of Mars" id="6963-eb80-f96c-d588" hidden="false" collective="false" import="true" collapsible="true" defaultSelectionEntryId="none">
+    <selectionEntryGroup name="Relics of Mars" id="6963-eb80-f96c-d588" hidden="false" collective="false" import="true" collapsible="true">
       <constraints>
         <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="fd23-5ac1-f8c6-eb11" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
       </constraints>
@@ -7795,7 +7779,7 @@ as described in the Allies section of Warhammer 40,000: The Rules.</description>
           <modifiers>
             <modifier type="set" value="true" field="hidden">
               <conditions>
-                <condition type="instanceOf" value="1" field="selections" scope="parent" childId="f92d-33a5-7235-3fb1" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+                <condition type="instanceOf" value="1" field="selections" scope="parent" childId="3854-7218-afa6-9535" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
             </modifier>
           </modifiers>

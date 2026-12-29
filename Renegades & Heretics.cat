@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="b91b-7066-0d0d-62c3" name="Renegades &amp; Heretics: IA13 / IA:SoV" revision="2012" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="b91b-7066-0d0d-62c3" name="Renegades &amp; Heretics: IA13 / IA:SoV" revision="2013" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="ca4c-9142-pubN70953" name="Shield of Baal: Leviathan"/>
     <publication id="ca4c-9142-pubN71990" name="Imperial Armour 13"/>
@@ -2521,9 +2521,6 @@
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="1298-aa83-daee-3bed" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -2908,22 +2905,8 @@
       <infoLinks>
         <infoLink id="6bf9428b-15e7-8406-107d-a9200cb5d51f" hidden="false" targetId="e0387285-c637-31a0-e2d3-6b870c40f53a" type="rule" name="Warlord"/>
         <infoLink id="7c6a4b6f-9c77-ca43-4a18-c839b72d38be" hidden="false" targetId="c9d28c63-1a53-8878-f2a2-146ed01dc705" type="rule" name="Warlord Trait: Planetstrike Attacker">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
         <infoLink id="20df70f8-f439-ab1c-82a3-e76c851e153b" hidden="false" targetId="7fd4900f-cbd2-08dc-6966-d4fcfd445a28" type="rule" name="Warlord Trait: Planetstrike Defender">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
         <infoLink id="d72857e5-0a5b-c522-1ea6-b72b95730a1f" hidden="false" targetId="3da3-04d8-ccc0-334b" type="rule" name="Warlord Trait: Renegades of Vraks"/>
       </infoLinks>
@@ -4668,7 +4651,6 @@
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="roster" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c00d-aecf-cfe2-159f" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -6254,9 +6236,6 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="01f5-b0b3-8c84-ea3a" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -6385,7 +6364,6 @@
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="roster" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f05a-c8c7-5f9e-55f3" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -6457,7 +6435,6 @@
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="roster" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b75b-2b28-848a-4835" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -8496,7 +8473,6 @@
       <entryLinks>
         <entryLink id="f198aa6b-6712-353e-038c-357cd458ed01" hidden="false" collective="false" import="true" targetId="c38ab16e-45a2-6ce0-085a-20430af8ac73" type="selectionEntry" name="Renegade Chimera"/>
         <entryLink id="153c-ecee-791f-8e89" hidden="false" collective="false" import="true" targetId="ae1e-7355-17bb-c92c" type="selectionEntry" name="Feel No Pain (6+)"/>
-        <entryLink id="fd59-4a21-1f08-ff96" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="-5"/>
@@ -8782,13 +8758,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="deceb506-11ba-d320-0105-9ff78d7c1b07" name="Renegade Hellhound Squadron" publicationId="ca4c-9142-pubN73886" page="254" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="deceb506-11ba-d320-0105-9ff78d7c1b07-c274d0b0-5866-44bc-9810-91c136ae7438" hidden="false" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true" name="Fast Attack"/>
       </categoryLinks>
@@ -11090,9 +11059,6 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="acf4-fb92-4269-07ef" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -11593,7 +11559,6 @@
       <entryLinks>
         <entryLink id="a7fc5116-89c6-eba4-c3b5-18b44a10b795" hidden="false" collective="false" import="true" targetId="c38ab16e-45a2-6ce0-085a-20430af8ac73" type="selectionEntry" name="Renegade Chimera"/>
         <entryLink id="d43dd9e8-36c0-44ff-0208-b2761a7f9a71" hidden="false" collective="false" import="true" targetId="9ba8d6b8-8700-5d3a-72ec-7f85f484028e" type="selectionEntry" name="Fanatic"/>
-        <entryLink id="e593-f902-3002-bfff" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="-15"/>
@@ -12596,9 +12561,6 @@
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="c279-44a5-8c88-e827" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="15"/>
       </costs>
@@ -12895,7 +12857,6 @@
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="de35-4e66-8edd-022f" hidden="false" collective="false" import="true" targetId="2486-d34a-4790-b628" type="selectionEntry" name="Flak Armour"/>
-        <entryLink id="af8b-e8cf-e6bc-150c" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -15471,7 +15432,6 @@
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a5d6-57e4-cb0e-0bd6" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -15600,7 +15560,6 @@
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a5d6-57e4-cb0e-0bd6" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>

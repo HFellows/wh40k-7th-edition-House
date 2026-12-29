@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="3e09-cab2-8d10-14ff" name="Chaos Daemons: Codex" revision="2011" battleScribeVersion="2.03" authorName="BSData Developers" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="3e09-cab2-8d10-14ff" name="Chaos Daemons: Codex" revision="2012" battleScribeVersion="2.03" authorName="BSData Developers" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="83d27dcf--pubN71948" name="Imperial Armout 13"/>
     <publication id="83d27dcf--pubN72389" name="IA Apoc (2013)"/>
@@ -2233,7 +2233,6 @@ Note that this special counter-charge can only be done in the enemy Charge sub-p
       <entryLinks>
         <entryLink id="40b7-d997-900c-d3a4" hidden="false" collective="false" import="true" targetId="f18931f3-81ef-799f-eaa3-07c0067183b9" type="selectionEntry" name="Daemon of Khorne"/>
         <entryLink id="ef0e-d83c-b832-1159" hidden="false" collective="false" import="true" targetId="1cd321b1-b131-875d-9d25-9929053cfd50" type="selectionEntry" name="Instrument of Chaos"/>
-        <entryLink id="6e6c-5f02-e77d-d673" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -2323,7 +2322,6 @@ Note that this special counter-charge can only be done in the enemy Charge sub-p
       <entryLinks>
         <entryLink id="4b0e-9314-cce1-6158" hidden="false" collective="false" import="true" targetId="f18931f3-81ef-799f-eaa3-07c0067183b9" type="selectionEntry" name="Daemon of Khorne"/>
         <entryLink id="4f48-7577-6172-f66e" hidden="false" collective="false" import="true" targetId="1cd321b1-b131-875d-9d25-9929053cfd50" type="selectionEntry" name="Instrument of Chaos"/>
-        <entryLink id="4ed8-6016-8c24-6b50" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -2719,9 +2717,6 @@ Furthermore, Screamers from a Burning Skyhost cause D3+1 S4 AP- hits when making
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="a157-a251-990c-f810" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="5"/>
       </costs>
@@ -3465,7 +3460,6 @@ Furthermore, Screamers from a Burning Skyhost cause D3+1 S4 AP- hits when making
       <entryLinks>
         <entryLink id="765d-ec98-cb0f-fa9a" hidden="false" collective="false" import="true" targetId="0c1bfed3-f6ff-c810-fa80-9494794a1bdd" type="selectionEntry" name="Daemon of Slaanesh"/>
         <entryLink id="21e8-b8dd-370f-7ac1" hidden="false" collective="false" import="true" targetId="1cd321b1-b131-875d-9d25-9929053cfd50" type="selectionEntry" name="Instrument of Chaos"/>
-        <entryLink id="e1ed-c7f6-64c3-5e2f" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -3954,7 +3948,6 @@ Wounds / Effect
       </selectionEntries>
       <entryLinks>
         <entryLink id="7ddd-a920-85ee-91b2" hidden="false" collective="false" import="true" targetId="a567e325-4907-1e0f-0a93-b2e3f562a1f8" type="selectionEntry" name="Daemon of Tzeentch"/>
-        <entryLink id="1990-b5de-81b0-c81e" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -5774,7 +5767,6 @@ Super-heavy vehicle, but it may not make Stomp attacks.</description>
       </selectionEntries>
       <entryLinks>
         <entryLink id="a073-1fcc-e7fa-bb4c" hidden="false" collective="false" import="true" targetId="bc47ebb1-051d-12f5-85f9-a2520a661c51" type="selectionEntry" name="Daemon of Nurgle"/>
-        <entryLink id="26c6-4834-b139-7602" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -5908,7 +5900,6 @@ Super-heavy vehicle, but it may not make Stomp attacks.</description>
       <entryLinks>
         <entryLink id="5202-377e-7eae-d7c7" hidden="false" collective="false" import="true" targetId="a567e325-4907-1e0f-0a93-b2e3f562a1f8" type="selectionEntry" name="Daemon of Tzeentch"/>
         <entryLink id="b1c0-404a-53c1-adcb" hidden="false" collective="false" import="true" targetId="1cd321b1-b131-875d-9d25-9929053cfd50" type="selectionEntry" name="Instrument of Chaos"/>
-        <entryLink id="36be-c170-2389-d640" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -6095,7 +6086,6 @@ Super-heavy vehicle, but it may not make Stomp attacks.</description>
       <entryLinks>
         <entryLink id="e12b-6f87-2c23-1837" hidden="false" collective="false" import="true" targetId="bc47ebb1-051d-12f5-85f9-a2520a661c51" type="selectionEntry" name="Daemon of Nurgle"/>
         <entryLink id="e375-992b-347e-3138" hidden="false" collective="false" import="true" targetId="1cd321b1-b131-875d-9d25-9929053cfd50" type="selectionEntry" name="Instrument of Chaos"/>
-        <entryLink id="99e4-2e89-3910-d4a7" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -6185,7 +6175,6 @@ Super-heavy vehicle, but it may not make Stomp attacks.</description>
       <entryLinks>
         <entryLink id="465b-8c3f-d821-7d3d" hidden="false" collective="false" import="true" targetId="bc47ebb1-051d-12f5-85f9-a2520a661c51" type="selectionEntry" name="Daemon of Nurgle"/>
         <entryLink id="a2b7-0b75-f797-9378" hidden="false" collective="false" import="true" targetId="1cd321b1-b131-875d-9d25-9929053cfd50" type="selectionEntry" name="Instrument of Chaos"/>
-        <entryLink id="55e7-e6f3-20fb-78fd" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -6398,7 +6387,6 @@ Super-heavy vehicle, but it may not make Stomp attacks.</description>
       </selectionEntries>
       <entryLinks>
         <entryLink id="6d3c-34d2-8beb-6d35" hidden="false" collective="false" import="true" targetId="a567e325-4907-1e0f-0a93-b2e3f562a1f8" type="selectionEntry" name="Daemon of Tzeentch"/>
-        <entryLink id="6232-e089-0e77-6270" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -6544,7 +6532,6 @@ Super-heavy vehicle, but it may not make Stomp attacks.</description>
       <entryLinks>
         <entryLink id="f630-4378-4e9e-ecf6" hidden="false" collective="false" import="true" targetId="0c1bfed3-f6ff-c810-fa80-9494794a1bdd" type="selectionEntry" name="Daemon of Slaanesh"/>
         <entryLink id="6758-9125-11a6-66ab" hidden="false" collective="false" import="true" targetId="1cd321b1-b131-875d-9d25-9929053cfd50" type="selectionEntry" name="Instrument of Chaos"/>
-        <entryLink id="9333-ca95-56d4-3c0f" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -7995,13 +7982,6 @@ Any non-Fearless unit in CC with this unit must pass a leadership check or be un
       </costs>
     </selectionEntry>
     <selectionEntry id="fbcb-3de0-566f-2bbe" name="[FW] Chaos Decimator Daemon Engine" publicationId="83d27dcf--pubN73156" page="0" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="32f0-b050-172b-0d0c" name="Chaos Decimator Daemon Engine" page="0" hidden="false" typeId="3dadd2ff-33f1-41dd-85c7-bee5a7dfa413" typeName="Walker">
           <modifiers>
@@ -8534,7 +8514,6 @@ On a roll of a 2-5, it remains wrecked but the controlling player may attempt to
       </selectionEntries>
       <entryLinks>
         <entryLink id="eb1c-d321-ca9f-474f" name="Daemon of Tzeentch" hidden="false" collective="false" import="true" targetId="a567e325-4907-1e0f-0a93-b2e3f562a1f8" type="selectionEntry"/>
-        <entryLink id="b666-ff3d-2d46-5010" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -8657,7 +8636,6 @@ On a roll of a 2-5, it remains wrecked but the controlling player may attempt to
       </selectionEntries>
       <entryLinks>
         <entryLink id="47f7-ad9d-caf4-a700" name="Daemon of Tzeentch" hidden="false" collective="false" import="true" targetId="a567e325-4907-1e0f-0a93-b2e3f562a1f8" type="selectionEntry"/>
-        <entryLink id="668e-3847-7775-b437" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>

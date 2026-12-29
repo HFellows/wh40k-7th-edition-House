@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="b383-1219-8a28-b6e4" name="Necrons: FW IA12 - Dark Harvest (2014)" revision="2002" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="b383-1219-8a28-b6e4" name="Necrons: FW IA12 - Dark Harvest (2014)" revision="2003" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="9880da7d--pubN65946" name="Codex: Necrons"/>
     <publication id="9880da7d--pubN66151" name="IA: Volume 12"/>
@@ -161,9 +161,6 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="2fd4-7e0d-0a74-40dd" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -260,13 +257,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="dc317d46-a693-4b8e-16e9-ddbc5d7400d5" name="Canoptek Tomb Sentinel [FW]" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="38849d23-e05b-c5e2-39e5-21842c3ce664" name="Canoptek Tomb Sentinel" publicationId="9880da7d--pubN66151" hidden="false" typeId="2d6001b0-980e-46d2-bcc2-a9fc60109afd" typeName="Unit">
           <characteristics>
@@ -357,13 +347,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="091445d9-66e7-f242-4fa5-64d77d9e60dc" name="Canoptek Tomb Stalker [FW]" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="4bfc2b6e-334e-e9f7-3e85-a570ec1e5b1a" name="Canoptek Tomb Stalker" publicationId="9880da7d--pubN66151" hidden="false" typeId="2d6001b0-980e-46d2-bcc2-a9fc60109afd" typeName="Unit">
           <characteristics>
@@ -538,9 +521,6 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="d858-9769-9563-c8b8" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -555,11 +535,6 @@
         <modifier type="set" field="maxInRoster" value="2">
           <conditions>
             <condition field="selections" scope="roster" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="394970a7-d2c1-438c-b780-4f52ff24269b" type="equalTo"/>
-          </conditions>
-        </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -720,7 +695,6 @@
       </selectionEntries>
       <entryLinks>
         <entryLink id="cbcc605d-6bb4-e0ec-bbfd-377053109272" hidden="false" collective="false" import="true" targetId="58a58910-eaff-f4fa-8225-677cc74c8d6a" type="selectionEntry" name="Night Scythe"/>
-        <entryLink id="cc3b-ec74-9f13-4cbd" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -1238,9 +1212,6 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="5318-1a4b-df43-a403" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -1350,7 +1321,6 @@
       </selectionEntries>
       <entryLinks>
         <entryLink id="74b75e62-746e-cc60-91dd-45a2a4c2fd32" hidden="false" collective="false" import="true" targetId="58a58910-eaff-f4fa-8225-677cc74c8d6a" type="selectionEntry" name="Night Scythe"/>
-        <entryLink id="1e99-3f12-866f-4799" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -1502,13 +1472,6 @@
       </selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="e1228ba1-77b9-c820-1bb6-fc089dcc9ab7" name="Transport" hidden="false" collective="false" import="true">
-          <modifiers>
-            <modifier type="set" field="hidden" value="true">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
           </constraints>
@@ -1568,9 +1531,6 @@
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="9d3b-b5d0-b84e-af9c" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -1875,9 +1835,6 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="73d0-0210-6fa6-c227" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -2779,9 +2736,6 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="a8f1-5eed-0feb-2ca9" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -2869,9 +2823,6 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="bb10-75ad-1a28-ef4b" name="Specialists" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -3108,13 +3059,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="58a58910-eaff-f4fa-8225-677cc74c8d6a" name="Night Scythe" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="ccf08a95-2d3e-983d-6b7c-a982978ec20b" name="Night Scythe" publicationId="9880da7d--pubN65946" hidden="false" typeId="3a08-ea03-a598-8615" typeName="Flyer">
           <characteristics>

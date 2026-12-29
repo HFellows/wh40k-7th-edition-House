@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="009d-680a-8610-9388" name="Astra Militarum: IA01.2 - Armoured Battle Group (2012)" revision="2008" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="009d-680a-8610-9388" name="Astra Militarum: IA01.2 - Armoured Battle Group (2012)" revision="2009" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="b5703e9d--pubN65858" name="IA1 2nd Ed"/>
     <publication id="b5703e9d--pubN68300" name="Codex: Imperial Guard"/>
@@ -1139,7 +1139,6 @@
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="e96bd0bd-288a-7fc2-4175-aa5c54335065" hidden="false" collective="false" import="true" targetId="803f28d1-7d1d-1053-eb3d-149a715508b1" type="selectionEntry" name="Chimera AF"/>
-        <entryLink id="8ed6-ca0f-86de-dab4" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="105"/>
@@ -1472,7 +1471,6 @@
       </selectionEntryGroups>
       <entryLinks>
         <entryLink id="2617e921-cba9-e92f-cfd2-4e76e84d6699" hidden="false" collective="false" import="true" targetId="803f28d1-7d1d-1053-eb3d-149a715508b1" type="selectionEntry" name="Chimera AF"/>
-        <entryLink id="f523-3a56-1fee-992e" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="76"/>
@@ -2297,9 +2295,6 @@
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="f748-0f10-0720-b006" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="46"/>
       </costs>
@@ -2474,13 +2469,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="fb7c0971-ea22-6a48-9dd1-42532dd2c80c" name="Atlas Recovery Tank" publicationId="b5703e9d--pubN65858" page="251" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="d9a47103-bb51-ec6c-43a9-d8da51c8aca3" hidden="false" targetId="0816ae3f-f359-e99b-c23b-ee8404fca9ac" type="profile" name="Atlas Recovery Tank"/>
         <infoLink id="99f9b418-3601-7d59-ee8c-a11ec188eb0d" hidden="false" targetId="25d6d4f6-7168-e7b6-22e6-6c21aa6fe27c" type="rule" name="Recovery Vehicle"/>
@@ -2517,13 +2505,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="5ac7dcaf-e92c-aad7-cab7-5eb3cf109867" name="Battle Tank Squadron" publicationId="b5703e9d--pubN73611" page="254" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="5ac7dcaf-e92c-aad7-cab7-5eb3cf109867-5d76b6f5-20ae-4d70-8f59-ade72a2add3a" hidden="false" targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" primary="true" name="Troops"/>
       </categoryLinks>
@@ -3087,13 +3068,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="5903a2eb-5885-1253-5048-436488cc3016" name="Commissar Tank" publicationId="b5703e9d--pubN65858" page="250" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="1b37ceb9-324b-70cb-19bc-5c7701f4fb25" hidden="false" targetId="36088b48-f782-c692-bb97-aedac2786e2a" type="rule" name="Commissariat Crew"/>
       </infoLinks>
@@ -3918,13 +3892,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="7ce7dd42-91eb-e6fc-e0af-0196e3121951" name="Cypher" publicationId="b5703e9d--pubN90174" page="0" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="maxSelections" type="max"/>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="maxInRoster" type="max"/>
@@ -4001,21 +3968,11 @@
           </costs>
         </selectionEntry>
       </selectionEntries>
-      <entryLinks>
-        <entryLink id="12fc-7eda-0c70-5f48" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="190"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="5b1ca0c2-7d2c-42ad-6daf-031aec2bd0ff" name="Destroyer Tank Hunter Squadron" publicationId="b5703e9d--pubN65858" page="251" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="5b1ca0c2-7d2c-42ad-6daf-031aec2bd0ff-638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" hidden="false" targetId="638d74c6-bd97-4de5-b65a-6aaa24e9f4b2" primary="true" name="Elites"/>
       </categoryLinks>
@@ -4247,13 +4204,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="f3ca15b3-4c95-a633-5d39-c029c7a23efe" name="Hellhound Squadron" publicationId="b5703e9d--pubN65858" page="262" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="f3ca15b3-4c95-a633-5d39-c029c7a23efe-c274d0b0-5866-44bc-9810-91c136ae7438" hidden="false" targetId="c274d0b0-5866-44bc-9810-91c136ae7438" primary="true" name="Fast Attack"/>
       </categoryLinks>
@@ -4687,13 +4637,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="93682b7e-2ca5-5d26-a73f-dc3b9d02eeea" name="Imperial Navy Gunship Support" publicationId="b5703e9d--pubN65858" page="260" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="roster" value="1" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="maxInRoster" type="max"/>
       </constraints>
@@ -5901,13 +5844,6 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="bcb7d7b2-83b4-a80b-91ef-2ca076bdcb1e" name="Siege Tank Squadron" publicationId="b5703e9d--pubN65858" page="255" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <categoryLinks>
         <categoryLink id="bcb7d7b2-83b4-a80b-91ef-2ca076bdcb1e-5d76b6f5-20ae-4d70-8f59-ade72a2add3a" hidden="false" targetId="5d76b6f5-20ae-4d70-8f59-ade72a2add3a" primary="true" name="Troops"/>
       </categoryLinks>
@@ -6533,7 +6469,6 @@
         <entryLink id="38a05d67-6557-34a0-bdf7-c872f1ec200d" hidden="false" collective="false" import="true" targetId="e2beb4ff-2117-ad18-eb26-91a10181fc36" type="selectionEntry" name="Krak Grenades"/>
         <entryLink id="d2c9a1e5-298f-b38b-8019-6aa040e6ce53" hidden="false" collective="false" import="true" targetId="817d1d89-a150-658d-837c-02417b24437b" type="selectionEntry" name="Melta Bombs"/>
         <entryLink id="497d81e4-d687-e3ae-571b-c6adadcfa33b" hidden="false" collective="false" import="true" targetId="f3aee269-2f69-f57e-eaea-6a91ac502357" type="selectionEntry" name="Warlord"/>
-        <entryLink id="ded9-fc06-7c40-832c" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="45"/>
@@ -7062,22 +6997,8 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
   </entryLinks>
   <infoLinks>
     <infoLink id="79517d3d-5048-75fd-8b18-a911f38311bb" hidden="false" targetId="75f46c65-7f3d-f7a2-0075-2cbdf9092ce1" type="rule" name="Defending Battle Force">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="688cb5a8-7ecf-6799-7385-4b7d1a66524e" hidden="false" targetId="979d1cc0-9ed5-22e8-101c-802e25393947" type="rule" name="Defensive Strategy">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="8207373b-3cc5-a198-7247-063e0c78518f" hidden="false" targetId="852d2433-a276-7db9-d635-062c2691cb3e" type="rule" name="Ideal Mission Commander">
       <modifiers>
@@ -7085,9 +7006,7 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
           <conditionGroups>
             <conditionGroup type="or">
               <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5374616e6461726423232344415441232323" type="instanceOf"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -7095,13 +7014,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </modifiers>
     </infoLink>
     <infoLink id="26807615-5549-cd20-e428-538d2b857986" hidden="false" targetId="596d8220-53fd-c63e-e0fc-d67cf1cf8977" type="rule" name="Invading Battle Force">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
     <infoLink id="c70cc959-df5d-7223-d6dd-2cc39dba2237" hidden="false" targetId="906a5f96-4c50-0fd6-c525-cd611e4ee811" type="rule" name="Objective Secured">
       <modifiers>
@@ -7118,13 +7030,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </modifiers>
     </infoLink>
     <infoLink id="b5d6c793-1757-9f04-d847-ba25fba8c4a4" hidden="false" targetId="dfa2c1f9-0c3c-c276-6fd3-abdc60fc2657" type="rule" name="Offensive Strategy">
-      <modifiers>
-        <modifier type="set" field="hidden" value="false">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
     </infoLink>
   </infoLinks>
   <sharedSelectionEntries>
@@ -9879,22 +9784,8 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       <infoLinks>
         <infoLink id="523d1711-7b1b-683b-ffd4-a20b74cfcc82" hidden="false" targetId="e0387285-c637-31a0-e2d3-6b870c40f53a" type="rule" name="Warlord"/>
         <infoLink id="c48d7c50-b7f3-7bb3-4daa-03d046ab37ed" hidden="false" targetId="c9d28c63-1a53-8878-f2a2-146ed01dc705" type="rule" name="Warlord Trait: Planetstrike Attacker">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4a305c84-80cf-9722-7d7f-5ecd9dd2f6de" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
         <infoLink id="84293575-eb15-e98e-354e-18926457363c" hidden="false" targetId="7fd4900f-cbd2-08dc-6966-d4fcfd445a28" type="rule" name="Warlord Trait: Planetstrike Defender">
-          <modifiers>
-            <modifier type="set" field="hidden" value="false">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1ac30c14-b42d-637f-fe93-7b29d5ca3d6b" type="instanceOf"/>
-              </conditions>
-            </modifier>
-          </modifiers>
         </infoLink>
       </infoLinks>
       <selectionEntryGroups>
@@ -9991,13 +9882,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
       </costs>
     </selectionEntry>
     <selectionEntry id="de58-cb23-2c63-45be" name="Vendetta Gunship Squadron (DftS)" publicationId="b5703e9d--pubN123906" page="4" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <selectionEntries>
         <selectionEntry id="8217-59ec-57ea-44b8" name="Vendetta Gunship (DftS)" publicationId="b5703e9d--pubN123906" page="0" hidden="false" collective="false" import="true" type="model">
           <constraints>

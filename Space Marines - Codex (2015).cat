@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="ec61-e78c-bf86-b1af" name="Space Marines: Codex (2015)" revision="2052" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="ec61-e78c-bf86-b1af" name="Space Marines: Codex (2015)" revision="2053" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="7ab0-ceb9-pubN65665" name="Supplement: Angels of Death"/>
     <publication id="7ab0-ceb9-pubN65751" name="Codex: Space Marines"/>
@@ -504,7 +504,6 @@
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" childId="5374616e6461726423232344415441232323" type="notInstanceOf"/>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" childId="416c6c696564204465746163686d656e7423232344415441232323" type="notInstanceOf"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="notInstanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -530,7 +529,6 @@
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" childId="5374616e6461726423232344415441232323" type="notInstanceOf"/>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" childId="416c6c696564204465746163686d656e7423232344415441232323" type="notInstanceOf"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" childId="2fadceb5-5601-9e03-9a46-41c3aa1a24c5" type="notInstanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -5072,25 +5070,11 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
       </costs>
     </selectionEntry>
     <selectionEntry id="d9e9-c834-75d2-b761" name="Detachment: Clan Raunkaan" publicationId="7ab0-ceb9-pubN95554" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="12bf-c517-88c0-2aa6" name="Detachment: Sentinels of Terra" publicationId="7ab0-ceb9-pubN95612" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -5154,13 +5138,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
       </costs>
     </selectionEntry>
     <selectionEntry id="801e-f41e-be72-5e0b" name="Cataphractii Terminator Squad" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="ae26-35ef-ae49-c177" hidden="false" targetId="2e56-6b02-4343-0e40" type="rule" name="And They Shall Know No Fear"/>
         <infoLink id="fe7a-60bd-6f89-a2d8" hidden="false" targetId="7e2f-8a72-6606-5b2d" type="rule" name="Combat Squads"/>
@@ -7312,7 +7289,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="bc50-0c23-c9ca-f863" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="ab86-234f-f30d-db36" name="Troops" hidden="false" collective="false" import="true" targetId="4a94-2847-e6c2-df4c" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="9dcf-dbdc-ced5-40d4" value="4">
@@ -7507,13 +7483,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
       </costs>
     </selectionEntry>
     <selectionEntry id="d74c-c4ca-6e6e-1ac9" name="Drop Pod" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="fb0e-632f-05c8-9bb5" name="Drop Pod (Transport)" publicationId="7ab0-ceb9-pubN65751" hidden="false" typeId="b3a8-0452-7436-44d1" typeName="Transport">
           <characteristics>
@@ -7612,13 +7581,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
       </costs>
     </selectionEntry>
     <selectionEntry id="377a-0a03-b1eb-c66a" name="Stormhawk Interceptor" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="9328-1439-2144-5b49" name="Stormhawk Interceptor" publicationId="7ab0-ceb9-pubN109967" hidden="false" typeId="3a08-ea03-a598-8615" typeName="Flyer">
           <characteristics>
@@ -7861,13 +7823,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
       </costs>
     </selectionEntry>
     <selectionEntry id="b039-8017-6f97-5f77" name="Stormtalon Gunship Wing" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <entryLinks>
         <entryLink id="63cd-1e18-1618-8187" hidden="false" collective="false" import="true" targetId="8c23-e9a1-08a5-5b49" type="selectionEntry" name="Stormtalon Gunship">
           <constraints>
@@ -8074,13 +8029,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
       </costs>
     </selectionEntry>
     <selectionEntry id="8c23-e9a1-08a5-5b49" name="Stormtalon Gunship" hidden="false" collective="false" import="true" type="model">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <profiles>
         <profile id="6e35-c5f6-019b-331a" name="Stormtalon Gunship" publicationId="7ab0-ceb9-pubN109967" hidden="false" typeId="3a08-ea03-a598-8615" typeName="Flyer">
           <characteristics>
@@ -9464,7 +9412,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="1ffe-7c3c-a4dc-3bbf" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="9bbf-a106-9d51-a8a5" name="Troops" hidden="false" collective="false" import="true" targetId="4a94-2847-e6c2-df4c" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="9cda-4ffa-5830-afaa" value="4">
@@ -10856,7 +10803,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="c40b-7e9e-c3e2-6132" type="max"/>
           </constraints>
         </entryLink>
-        <entryLink id="c7df-d485-74ba-ce52" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="e789-9b36-60c8-81b3" name="Elite" hidden="false" collective="false" import="true" targetId="c6e2-f98a-521e-3114" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="c857-bbfa-498a-2d29" value="6">
@@ -10903,13 +10849,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
       </costs>
     </selectionEntry>
     <selectionEntry id="638b-2384-da7e-6dd1" name="Honour Guard" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="cea0-76e0-a317-58bc" hidden="false" targetId="2e56-6b02-4343-0e40" type="rule" name="And They Shall Know No Fear"/>
         <infoLink id="054a-4928-29dd-51b7" hidden="false" targetId="894f-81b4-7aca-8eda" type="rule" name="Chapter Tactics"/>
@@ -11282,13 +11221,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
       </costs>
     </selectionEntry>
     <selectionEntry id="26d6-4c1c-d787-d28f" name="Venerable Dreadnoughts" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <selectionEntryGroups>
         <selectionEntryGroup id="ef5d-e939-90cd-f00c" name="Dedicated Transport" hidden="false" collective="false" import="true">
           <modifiers>
@@ -11457,13 +11389,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
       </costs>
     </selectionEntry>
     <selectionEntry id="0ea4-8a62-96b6-77d0" name="Dreadnoughts" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <selectionEntryGroups>
         <selectionEntryGroup id="c1ff-631d-4ff1-0c0e" name="Dedicated Transport" hidden="false" collective="false" import="true">
           <modifiers>
@@ -11688,13 +11613,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
       </costs>
     </selectionEntry>
     <selectionEntry id="fb1b-d00b-3c7b-605e" name="Ironclad Dreadnoughts" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <selectionEntryGroups>
         <selectionEntryGroup id="5098-8f58-9da9-976d" name="Dedicated Transport" hidden="false" collective="false" import="true">
           <modifiers>
@@ -11768,13 +11686,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
       </costs>
     </selectionEntry>
     <selectionEntry id="a100-6a6a-3b17-268e" name="Centurion Assault Squad" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="bd12-e129-b8eb-8f31" hidden="false" targetId="2e56-6b02-4343-0e40" type="rule" name="And They Shall Know No Fear"/>
         <infoLink id="2b1a-47b6-3366-d1d7" hidden="false" targetId="e6bc-ea23-502f-5042" type="rule" name="Slow and Purposeful"/>
@@ -12003,20 +11914,12 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
       <infoLinks>
         <infoLink id="6e06-cafa-e54d-9e04" hidden="false" targetId="3bf7-72d3-b0af-43e2" type="profile" name="Omniscope"/>
         <infoLink id="0e65-c853-fad2-206f" hidden="false" targetId="218a-1cc5-0a99-4b7d" type="rule" name="Night Vision"/>
-        <infoLink id="eb42-b617-d7d4-6f2b" hidden="false" targetId="1c72-b2a6-9ff3-8662" type="rule" name="Split Fire"/>
       </infoLinks>
       <costs>
         <cost name="pts" typeId="points" value="10"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="4b65-f1d6-c438-aba1" name="Centurion Devastator Squad" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="45ee-3033-1e6e-98bc" hidden="false" targetId="2e56-6b02-4343-0e40" type="rule" name="And They Shall Know No Fear"/>
         <infoLink id="bddc-3a29-ffb6-b9cf" hidden="false" targetId="e6bc-ea23-502f-5042" type="rule" name="Slow and Purposeful"/>
@@ -12433,21 +12336,11 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <entryLinks>
-        <entryLink id="91de-54f1-3840-53cc" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
-      </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="b5e9-0208-9699-7ed2" name="Terminator Squad" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="0353-8914-b1c6-7b88" hidden="false" targetId="2e56-6b02-4343-0e40" type="rule" name="And They Shall Know No Fear"/>
         <infoLink id="7e5c-0368-b30d-7910" hidden="false" targetId="7e2f-8a72-6606-5b2d" type="rule" name="Combat Squads"/>
@@ -12745,13 +12638,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
       </costs>
     </selectionEntry>
     <selectionEntry id="8f57-bb5b-91fe-bc82" name="Terminator Assault Squad" hidden="false" collective="false" import="true" type="unit">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
-          </conditions>
-        </modifier>
-      </modifiers>
       <infoLinks>
         <infoLink id="e915-000f-ef5b-7d7d" hidden="false" targetId="2e56-6b02-4343-0e40" type="rule" name="And They Shall Know No Fear"/>
         <infoLink id="d0c1-51b0-bc36-ca20" hidden="false" targetId="7e2f-8a72-6606-5b2d" type="rule" name="Combat Squads"/>
@@ -13301,7 +13187,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
             <constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="2938-28c4-b6d1-cd69" type="min"/>
           </constraints>
         </entryLink>
-        <entryLink id="bded-dd14-81dc-7898" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="e520-e1c8-d69f-88bb" name="Fast Attack" hidden="false" collective="false" import="true" targetId="4acc-8e07-b1d5-49ac" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="a81a-05fb-f4ae-b9d6" value="6">
@@ -13557,7 +13442,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
             <constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="aaab-af12-7d82-bd28" type="min"/>
           </constraints>
         </entryLink>
-        <entryLink id="5c5f-db09-6fb6-c252" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="7612-9e33-cd5e-e54a" name="Fast Attack" hidden="false" collective="false" import="true" targetId="4acc-8e07-b1d5-49ac" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="2e4c-88b6-1d6b-5d76" value="6">
@@ -13683,7 +13567,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="6902-ef6f-e917-72a7" type="min"/>
           </constraints>
         </entryLink>
-        <entryLink id="4c5b-8605-56a8-683c" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="66f2-ce0a-c1bf-c8b9" name="Fast Attack" hidden="false" collective="false" import="true" targetId="4acc-8e07-b1d5-49ac" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="593a-b50e-c374-6886" value="6">
@@ -13940,7 +13823,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="cf4f-c8f3-7a51-bba4" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="2bf4-d437-d478-1869" name="Fast Attack" hidden="false" collective="false" import="true" targetId="4acc-8e07-b1d5-49ac" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="9cda-4ac6-b19e-d42d" value="6">
@@ -14652,7 +14534,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
             <constraint field="selections" scope="parent" value="0" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="a99f-9718-0d1d-ba4f" type="min"/>
           </constraints>
         </entryLink>
-        <entryLink id="c649-b845-c0ac-6901" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
       </entryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
@@ -14976,7 +14857,6 @@ If the tank is Wrecked or suffers an Explodes! result, Sergeant Chronus is treat
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink id="1bfd-b77a-db81-eb30" hidden="false" collective="false" import="true" targetId="6fce-9698-40be-cf5e" type="selectionEntryGroup" name="Specialists"/>
         <entryLink id="05af-5b5b-e4e3-bce6" hidden="false" collective="false" import="true" targetId="979b-7bd3-f75f-7837" type="selectionEntry" name="Special Issue Ammunition">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4a6e-2d66-2dec-9193" type="min"/>
@@ -17663,7 +17543,6 @@ Harassing Fire: Any unit that suffers one or more unsaved Wounds from a unit tha
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -17788,7 +17667,6 @@ Harassing Fire: Any unit that suffers one or more unsaved Wounds from a unit tha
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -17896,7 +17774,6 @@ Harassing Fire: Any unit that suffers one or more unsaved Wounds from a unit tha
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -18347,7 +18224,6 @@ Harassing Fire: Any unit that suffers one or more unsaved Wounds from a unit tha
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -18489,7 +18365,6 @@ Harassing Fire: Any unit that suffers one or more unsaved Wounds from a unit tha
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -19452,7 +19327,6 @@ The Knight has a 4+ invulnerable save against all hits on that facing until the 
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -22878,7 +22752,6 @@ Note that if this attack scatters, it will always scatter the full 2D6&quot; - L
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -23084,7 +22957,6 @@ In subsequent turns the Deathstorm may continue to fire, picking a single enemy 
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -23367,7 +23239,6 @@ In subsequent turns the Deathstorm may continue to fire, picking a single enemy 
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -23714,7 +23585,6 @@ In subsequent turns the Deathstorm may continue to fire, picking a single enemy 
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -23899,7 +23769,6 @@ In subsequent turns the Deathstorm may continue to fire, picking a single enemy 
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -23996,7 +23865,6 @@ In subsequent turns the Deathstorm may continue to fire, picking a single enemy 
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -24815,7 +24683,6 @@ If a unit of Automated Artillery loses an assault, nothing happens - there are n
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -25517,7 +25384,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5870-f49d-432a-20e0" type="lessThan"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -26605,7 +26471,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -26631,7 +26496,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>
@@ -26657,7 +26521,6 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
             <conditionGroup type="or">
               <conditions>
                 <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="2f3f-0846-de83-57d5" type="equalTo"/>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f1c4-09e2-1971-7362" type="instanceOf"/>
               </conditions>
             </conditionGroup>
           </conditionGroups>

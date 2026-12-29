@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="7eaa-4b71-7211-37ba" name="Astra Militarum: IA03.2 - Elysian Regiment Drop Troops (2013)" revision="2016" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="7eaa-4b71-7211-37ba" name="Astra Militarum: IA03.2 - Elysian Regiment Drop Troops (2013)" revision="2017" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="d5d7c4c4--pubN65858" name="Acheron.pdf"/>
     <publication id="d5d7c4c4--pubN66249" name="40k Castigator.pdf"/>
@@ -7276,7 +7276,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Veterans" id="1129-bfde-f03f-0d9e" hidden="false" collective="false" import="true" defaultSelectionEntryId="fe0e4a47-2c11-1b2c-62f5-6602c068429c">
+        <selectionEntryGroup name="Veterans" id="1129-bfde-f03f-0d9e" hidden="false" collective="false" import="true" defaultSelectionEntryId="2c8c-516f-82f5-b04a">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="9960-a589-5cfc-fc5c" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="4" field="selections" scope="parent" shared="false" id="7623-2951-c66a-6883" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -7624,7 +7624,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Veterans" id="6624-6bf2-c241-7a8b" hidden="false" collective="false" import="true" defaultSelectionEntryId="078130a4-5160-408c-4345-e2d5fdf3cfba">
+        <selectionEntryGroup name="Veterans" id="6624-6bf2-c241-7a8b" hidden="false" collective="false" import="true" defaultSelectionEntryId="c3a4-1850-ad6c-dace">
           <constraints>
             <constraint type="min" value="4" field="selections" scope="parent" shared="false" id="e34b-2988-6c54-ac72" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="9" field="selections" scope="parent" shared="false" id="2e75-614f-7d77-a699" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -7677,7 +7677,7 @@
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Weapon, XS" id="d6de-6f8c-2259-dce7" hidden="false" collective="false" import="true" defaultSelectionEntryId="b766c8d3-8770-cb2a-9951-b7b724c3fe17">
+                <selectionEntryGroup name="Weapon, XS" id="d6de-6f8c-2259-dce7" hidden="false" collective="false" import="true" defaultSelectionEntryId="ae2e-9eb9-53cf-4c18">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="c15f-4edb-3fa6-20de" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="dfa5-eae8-8173-25b4" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -7982,7 +7982,7 @@
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Veterans" id="1f62-021f-faab-4402" hidden="false" collective="false" import="true" defaultSelectionEntryId="3ff42833-25fc-4401-c629-a577ad308bc2">
+        <selectionEntryGroup name="Veterans" id="1f62-021f-faab-4402" hidden="false" collective="false" import="true" defaultSelectionEntryId="29de-d273-ffa3-2ac9">
           <constraints>
             <constraint type="min" value="4" field="selections" scope="parent" shared="false" id="e88c-d036-e1b7-2dd6" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="9" field="selections" scope="parent" shared="false" id="a924-bc47-11b8-b660" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -8094,7 +8094,7 @@
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Weapon, ES" id="1468-af7b-e615-b086" hidden="false" collective="false" import="true" defaultSelectionEntryId="02a3088c-0936-8d2a-3f2a-6fb3f96dec2b">
+                <selectionEntryGroup name="Weapon, ES" id="1468-af7b-e615-b086" hidden="false" collective="false" import="true" defaultSelectionEntryId="88ae-9503-4e73-f98e">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="03cd-eb96-f143-ac5d" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="775c-e584-94eb-68a1" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -8180,7 +8180,7 @@
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Weapon, ES" id="21c2-1aaa-0e30-b090" hidden="false" collective="true" import="true" defaultSelectionEntryId="67733404-6695-84ee-20c2-80ab85921ff5">
+                <selectionEntryGroup name="Weapon, ES" id="21c2-1aaa-0e30-b090" hidden="false" collective="true" import="true" defaultSelectionEntryId="43c9-6ac8-a6b9-6ac4">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="1ff4-38ec-a38d-2c87" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="6c19-5ca4-3764-bacd" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -8378,12 +8378,12 @@
       <selectionEntryGroups>
         <selectionEntryGroup name="Veterans" id="fdfe-4c84-1a1a-23fb" hidden="false" collective="false" import="true" defaultSelectionEntryId="0ab7edac-f9a9-d02f-ed5b-0701e7fa4e7f">
           <modifiers>
-            <modifier type="decrement" value="1" field="054c-ed31-b65a-6dd1">
+            <modifier type="decrement" value="1" field="6b83-34c2-83df-8b21">
               <conditions>
                 <condition type="equalTo" value="1" field="selections" scope="6fd0-3191-5357-edb6" childId="f54f-6641-3a44-a06a" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
             </modifier>
-            <modifier type="decrement" value="1" field="0f58-c285-f306-07f4">
+            <modifier type="decrement" value="1" field="9845-b1af-299a-5ce1">
               <conditions>
                 <condition type="equalTo" value="1" field="selections" scope="6fd0-3191-5357-edb6" childId="f54f-6641-3a44-a06a" shared="true" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
               </conditions>
@@ -9495,7 +9495,7 @@
             </selectionEntryGroup>
           </selectionEntryGroups>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Commander" id="b67e-8436-4ac4-ffa1" hidden="false" collective="false" import="true" defaultSelectionEntryId="01ece883-0f85-2cd3-9698-f3a96c625498">
+        <selectionEntryGroup name="Commander" id="b67e-8436-4ac4-ffa1" hidden="false" collective="false" import="true" defaultSelectionEntryId="a7f6-b571-8295-beb2">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="434f-fa7f-1520-4b04" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="c6de-be28-f5b4-57e1" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -9577,7 +9577,7 @@
                 </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
-                <selectionEntryGroup name="Close Combat Weapon" id="07a4-e495-10d6-2254" hidden="false" collective="false" import="true" defaultSelectionEntryId="f06eefec-bd6b-3ebc-aaea-e4dc5580dfe9">
+                <selectionEntryGroup name="Close Combat Weapon" id="07a4-e495-10d6-2254" hidden="false" collective="false" import="true" defaultSelectionEntryId="8718-7479-9b59-ba79">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="85e4-9c48-9869-135a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="2ace-7213-c0c8-87d4" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -9925,7 +9925,7 @@
         <entryLink import="true" name="Vehicle Equipment List" hidden="false" id="f840-ea92-0b06-a603" type="selectionEntryGroup" targetId="45f2-8a45-c1e6-ea70"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Hull-mounted Weapon" id="f44e-88a8-2920-96b4" hidden="false" collective="false" import="true" defaultSelectionEntryId="395a6689-095f-540c-704f-240480f390f4">
+        <selectionEntryGroup name="Hull-mounted Weapon" id="f44e-88a8-2920-96b4" hidden="false" collective="false" import="true" defaultSelectionEntryId="f11e-d60f-aadb-83c8">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="11db-060e-f06c-1015" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="7626-c2a8-d0b3-86b9" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -9955,7 +9955,7 @@
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Turret-mounted Weapon" id="403d-2f8f-1ed1-2f37" hidden="false" collective="false" import="true" defaultSelectionEntryId="cd2bc2a7-c5af-90af-25e8-d38c591f6ba2">
+        <selectionEntryGroup name="Turret-mounted Weapon" id="403d-2f8f-1ed1-2f37" hidden="false" collective="false" import="true">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="da97-ffc6-22c3-e50b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="81fc-960b-90ed-b0fe" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -10445,7 +10445,7 @@
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Laspistol" id="e3f9-6896-a6c1-9ded" hidden="false" collective="false" import="true" defaultSelectionEntryId="daf551c9-8324-7d4e-4067-9fc6e6353494">
+    <selectionEntryGroup name="Laspistol" id="e3f9-6896-a6c1-9ded" hidden="false" collective="false" import="true" defaultSelectionEntryId="033c-328f-c34c-37e3">
       <constraints>
         <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="95cb-64cc-5848-db47" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
         <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="f508-926f-ad11-b27d" percentValue="false" includeChildSelections="false" includeChildForces="false"/>

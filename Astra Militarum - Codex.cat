@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="0356-0150-1bee-07c2" name="Astra Militarum: Codex (2014)" revision="2045" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="0356-0150-1bee-07c2" name="Astra Militarum: Codex (2014)" revision="2046" battleScribeVersion="2.03" authorName="BSData Developers" authorUrl="https://discord.gg/KqPVhds" library="false" gameSystemId="9e00-0436-148e-24c2" gameSystemRevision="2041" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="2be8d152--pubN71923" name="IA Aeronautica"/>
     <publication id="2be8d152--pubN72426" name="Codex: Astra Militarum"/>
@@ -19303,7 +19303,7 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
         <entryLink import="true" name="Vehicle Equipment List" hidden="false" id="4828-9584-936d-cb6c" type="selectionEntryGroup" targetId="37b794d7-0eae-7b05-9ba5-042be742da28"/>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Hull-mounted Weapon" id="3e63-9c39-0371-2d06" hidden="false" collective="false" import="true" defaultSelectionEntryId="395a6689-095f-540c-704f-240480f390f4">
+        <selectionEntryGroup name="Hull-mounted Weapon" id="3e63-9c39-0371-2d06" hidden="false" collective="false" import="true" defaultSelectionEntryId="dd16-2c38-df27-baff">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="37d6-89b9-29e3-3ce5" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="b474-5407-dca1-ebe8" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -19333,7 +19333,7 @@ The Warlord Titan&apos;s carapace-mounted weapons may not target models closer t
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Turret-mounted Weapon" id="2ff4-faf3-ddd0-2b1a" hidden="false" collective="false" import="true" defaultSelectionEntryId="cd2bc2a7-c5af-90af-25e8-d38c591f6ba2">
+        <selectionEntryGroup name="Turret-mounted Weapon" id="2ff4-faf3-ddd0-2b1a" hidden="false" collective="false" import="true">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="3934-3f13-aff0-0316" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="881c-b2dc-25d3-46e4" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
